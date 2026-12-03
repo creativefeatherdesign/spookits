@@ -1,0 +1,14 @@
+id: football/competition/srb/superliga
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/srb
+names:
+  en: Serbian SuperLiga
+  sr-Latn: Superliga Srbije
+  sr-Cyrl: Суперлига Србије
+short: SuperLiga
+colours:
+  primary: '#0C4076'
+  secondary: '#C6363C'

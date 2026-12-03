@@ -1,0 +1,28 @@
+team: football/team/srb/radnik-surdulica
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1D4FC4'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#1D4FC4'
+    socks:
+      colour: '#1D4FC4'
+  away:
+    shirt:
+      colour: '#800000'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#800000'
+    socks:
+      colour: '#800000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Radnik_Surdulica
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

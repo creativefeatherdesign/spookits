@@ -1,0 +1,30 @@
+team: football/team/eng/fulham
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#111111'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#C8102E'
+      pattern: checks
+      patternColour: '#111111'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

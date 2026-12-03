@@ -1,0 +1,30 @@
+id: football/club/eng/hull-city
+country: football/country/eng
+names:
+  en: Hull City
+short: Hull City
+aliases:
+- Hull
+- Tigers
+city: Hull
+colours:
+  primary: '#F5A12D'
+  secondary: '#111111'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#F5A12D'
+  - '#111111'
+  initials: HCFC
+teams:
+- id: football/team/eng/hull-city
+  category: men
+  names:
+    en: Hull City
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

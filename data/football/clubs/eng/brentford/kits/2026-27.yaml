@@ -1,0 +1,33 @@
+team: football/team/eng/brentford
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#E30613'
+      collar: '#111111'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#E30613'
+  away:
+    shirt:
+      colour: '#14213D'
+      pattern: pinstripes
+      patternColour: '#EDE3C8'
+      collar: '#EDE3C8'
+    shorts:
+      colour: '#14213D'
+    socks:
+      colour: '#14213D'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

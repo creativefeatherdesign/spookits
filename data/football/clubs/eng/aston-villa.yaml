@@ -1,0 +1,29 @@
+id: football/club/eng/aston-villa
+country: football/country/eng
+names:
+  en: Aston Villa
+short: Aston Villa
+aliases:
+- Villa
+city: Birmingham
+colours:
+  primary: '#670E36'
+  secondary: '#95BFE5'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#670E36'
+  - '#95BFE5'
+  initials: AVFC
+teams:
+- id: football/team/eng/aston-villa
+  category: men
+  names:
+    en: Aston Villa
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

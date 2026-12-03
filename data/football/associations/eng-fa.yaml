@@ -1,0 +1,30 @@
+id: football/association/eng-fa
+country: football/country/eng
+short: FA
+names:
+  en: The Football Association
+colours:
+  primary: '#FFFFFF'
+  secondary: '#000040'
+  accent: '#E8131A'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#FFFFFF'
+  border: '#1D2D5C'
+  initials: ENG
+teams:
+- id: football/team/eng/england-men
+  category: men
+  names:
+    en: England
+- id: football/team/eng/england-women
+  category: women
+  names:
+    en: England women
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/England_national_football_team
+  checked: '2026-12-03'
+  basis: wikipedia

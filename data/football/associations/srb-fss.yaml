@@ -1,0 +1,37 @@
+id: football/association/srb-fss
+country: football/country/srb
+short: FSS
+names:
+  en: Football Association of Serbia
+  sr-Latn: Fudbalski savez Srbije
+  sr-Cyrl: Фудбалски савез Србије
+colours:
+  primary: '#1D3FB8'
+  secondary: '#FFFFFF'
+  accent: '#C6363C'
+badge:
+  shape: shield-b
+  pattern: hoops
+  colours:
+  - '#C6363C'
+  - '#1D3FB8'
+  - '#FFFFFF'
+  initials: SRB
+teams:
+- id: football/team/srb/serbia-men
+  category: men
+  names:
+    en: Serbia
+    sr-Latn: Srbija
+    sr-Cyrl: Србија
+- id: football/team/srb/serbia-women
+  category: women
+  names:
+    en: Serbia women
+    sr-Latn: Srbija (žene)
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Serbia_national_football_team
+  note: Kit colours from the current Wikipedia infobox; badge uses the flag's red-blue-white.
+  checked: '2026-12-03'
+  basis: wikipedia

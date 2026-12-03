@@ -1,0 +1,31 @@
+id: football/club/srb/vojvodina
+country: football/country/srb
+names:
+  en: Vojvodina
+  sr-Latn: Vojvodina
+  sr-Cyrl: Војводина
+short: Vojvodina
+aliases:
+- Vojvodina Novi Sad
+city: Novi Sad
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#FFFFFF'
+  - '#E30613'
+  initials: FKV
+teams:
+- id: football/team/srb/vojvodina
+  category: men
+  names:
+    en: Vojvodina
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Vojvodina
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

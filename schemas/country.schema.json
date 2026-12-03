@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/country.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "iso",
+    "names",
+    "continent",
+    "confederation"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "iso": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[a-z]{3})?$",
+      "description": "ISO 3166-1 alpha-2, or a subdivision like gb-eng; also the flag code"
+    },
+    "names": {
+      "$ref": "common.schema.json#/$defs/names"
+    },
+    "continent": {
+      "enum": [
+        "europe",
+        "asia",
+        "africa",
+        "north-america",
+        "south-america",
+        "oceania"
+      ]
+    },
+    "confederation": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+team: football/team/eng/leeds-united
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#1D428A'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFE14D'
+      collar: '#1B2A4E'
+    shorts:
+      colour: '#1B2A4E'
+    socks:
+      colour: '#FFE14D'
+source:
+  verified: true
+  url: https://footballfashion.org/wordpress/2026/07/31/leeds-united-2026-27-jersey-home-kit-release/
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

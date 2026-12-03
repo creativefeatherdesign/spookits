@@ -1,0 +1,33 @@
+team: football/team/srb/partizan
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#111111'
+      collar: '#C9A227'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+  away:
+    shirt:
+      colour: '#1E3F8F'
+      pattern: halves
+      patternColour: '#7A1F3D'
+      collar: '#7A1F3D'
+    shorts:
+      colour: '#1E3F8F'
+    socks:
+      colour: '#1E3F8F'
+source:
+  verified: true
+  url: https://www.b92.net/sport/fudbal/srpski-fudbal/250992/nasledje-iz-humske-ulice-partizan-predstavio-nove-dresove-foto/vest
+  note: 'Home: black-white stripes with gold details; away: blue-claret, blue dominant (FK Partizan via B92). Shorts and socks are usual colours.'
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

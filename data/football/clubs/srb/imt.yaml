@@ -1,0 +1,32 @@
+id: football/club/srb/imt
+country: football/country/srb
+names:
+  en: IMT
+  sr-Latn: IMT
+  sr-Cyrl: ИМТ
+short: IMT
+aliases:
+- IMT Novi Beograd
+city: Belgrade
+colours:
+  primary: '#E30613'
+  secondary: '#1D4FC4'
+  accent: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#E30613'
+  - '#1D4FC4'
+  initials: IMT
+teams:
+- id: football/team/srb/imt
+  category: men
+  names:
+    en: IMT
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_IMT
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

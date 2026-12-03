@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/sport.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "names"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "names": {
+      "$ref": "common.schema.json#/$defs/names"
+    }
+  }
+}

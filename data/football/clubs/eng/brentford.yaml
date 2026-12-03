@@ -1,0 +1,29 @@
+id: football/club/eng/brentford
+country: football/country/eng
+names:
+  en: Brentford
+short: Brentford
+aliases:
+- Bees
+city: London
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: stripes
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: BFC
+teams:
+- id: football/team/eng/brentford
+  category: men
+  names:
+    en: Brentford
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

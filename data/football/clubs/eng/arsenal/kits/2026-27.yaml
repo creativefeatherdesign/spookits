@@ -1,0 +1,32 @@
+team: football/team/eng/arsenal
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#DB0007'
+      sleeves: '#FFFFFF'
+      collar: '#7A1020'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#1B2A4E'
+      pattern: chevron
+      patternColour: '#F2C230'
+      collar: '#DB0007'
+    shorts:
+      colour: '#1B2A4E'
+    socks:
+      colour: '#1B2A4E'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

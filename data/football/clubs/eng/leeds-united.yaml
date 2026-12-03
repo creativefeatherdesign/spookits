@@ -1,0 +1,29 @@
+id: football/club/eng/leeds-united
+country: football/country/eng
+names:
+  en: Leeds United
+short: Leeds United
+aliases:
+- Leeds
+city: Leeds
+colours:
+  primary: '#FFFFFF'
+  secondary: '#1D428A'
+badge:
+  shape: shield-a
+  pattern: sash
+  colours:
+  - '#FFFFFF'
+  - '#1D428A'
+  initials: LUFC
+teams:
+- id: football/team/eng/leeds-united
+  category: men
+  names:
+    en: Leeds United
+source:
+  verified: true
+  url: https://footballfashion.org/wordpress/2026/07/31/leeds-united-2026-27-jersey-home-kit-release/
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

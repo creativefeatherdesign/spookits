@@ -1,0 +1,31 @@
+team: football/team/srb/zeleznicar-pancevo
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#16224F'
+      pattern: pinstripes
+      patternColour: '#1FB5B0'
+      collar: '#1FB5B0'
+    shorts:
+      colour: '#16224F'
+    socks:
+      colour: '#16224F'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#111111'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/team/FK%20%C5%BDelezni%C4%8Dar%20Pan%C4%8Devo
+  note: 'Home 2026-27: navy and turquoise with subtle stripes (Footy Headlines). Away: white per the Wikipedia infobox; not confirmed for 2026-27.'
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - away-kit
+  - home-shorts-socks
+  - exact-shades

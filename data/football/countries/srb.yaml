@@ -1,0 +1,8 @@
+id: football/country/srb
+iso: rs
+names:
+  en: Serbia
+  sr-Latn: Srbija
+  sr-Cyrl: Србија
+continent: europe
+confederation: football/confederation/uefa

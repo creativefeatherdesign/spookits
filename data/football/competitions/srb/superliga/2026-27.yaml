@@ -1,0 +1,24 @@
+id: football/season/srb-superliga-2026-27
+competition: football/competition/srb/superliga
+season: 2026-27
+start: '2026-07-17'
+teams:
+- football/team/srb/crvena-zvezda
+- football/team/srb/partizan
+- football/team/srb/vojvodina
+- football/team/srb/cukaricki
+- football/team/srb/imt
+- football/team/srb/macva
+- football/team/srb/mladost-lucani
+- football/team/srb/novi-pazar
+- football/team/srb/ofk-beograd
+- football/team/srb/radnicki-1923
+- football/team/srb/radnicki-nis
+- football/team/srb/radnik-surdulica
+- football/team/srb/zemun
+- football/team/srb/zeleznicar-pancevo
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Serbian_SuperLiga
+  checked: '2026-12-03'
+  basis: wikipedia

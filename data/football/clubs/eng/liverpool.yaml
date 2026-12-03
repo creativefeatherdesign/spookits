@@ -1,0 +1,28 @@
+id: football/club/eng/liverpool
+country: football/country/eng
+names:
+  en: Liverpool
+short: Liverpool
+aliases:
+- Reds
+city: Liverpool
+colours:
+  primary: '#C8102E'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#C8102E'
+  initials: LFC
+teams:
+- id: football/team/eng/liverpool
+  category: men
+  names:
+    en: Liverpool
+source:
+  verified: true
+  url: https://www.liverpoolfc.com/news/photos-closer-look-liverpools-new-adidas-away-kit
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

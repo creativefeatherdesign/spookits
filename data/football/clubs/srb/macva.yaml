@@ -1,0 +1,33 @@
+id: football/club/srb/macva
+country: football/country/srb
+names:
+  en: Mačva Šabac
+  sr-Latn: Mačva
+  sr-Cyrl: Мачва
+short: Mačva
+aliases:
+- Macva
+- Macva Sabac
+city: Šabac
+colours:
+  primary: '#111111'
+  secondary: '#C8102E'
+  accent: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#111111'
+  - '#C8102E'
+  initials: MAČ
+teams:
+- id: football/team/srb/macva
+  category: men
+  names:
+    en: Mačva Šabac
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Ma%C4%8Dva_%C5%A0abac
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

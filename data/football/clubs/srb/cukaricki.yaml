@@ -1,0 +1,31 @@
+id: football/club/srb/cukaricki
+country: football/country/srb
+names:
+  en: Čukarički
+  sr-Latn: Čukarički
+  sr-Cyrl: Чукарички
+short: Čukarički
+aliases:
+- Cukaricki
+city: Belgrade
+colours:
+  primary: '#111111'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#111111'
+  - '#FFFFFF'
+  initials: FKČ
+teams:
+- id: football/team/srb/cukaricki
+  category: men
+  names:
+    en: Čukarički
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

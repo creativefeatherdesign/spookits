@@ -1,0 +1,32 @@
+id: football/club/srb/radnik-surdulica
+country: football/country/srb
+names:
+  en: Radnik Surdulica
+  sr-Latn: Radnik
+  sr-Cyrl: Радник
+short: Radnik
+aliases:
+- Radnik Surdulica
+city: Surdulica
+colours:
+  primary: '#1D4FC4'
+  secondary: '#FFFFFF'
+  accent: '#800000'
+badge:
+  shape: shield-a
+  pattern: sash
+  colours:
+  - '#1D4FC4'
+  - '#FFFFFF'
+  initials: FKR
+teams:
+- id: football/team/srb/radnik-surdulica
+  category: men
+  names:
+    en: Radnik Surdulica
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Radnik_Surdulica
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

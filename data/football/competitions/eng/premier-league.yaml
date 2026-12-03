@@ -1,0 +1,12 @@
+id: football/competition/eng/premier-league
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/eng
+names:
+  en: Premier League
+short: PL
+colours:
+  primary: '#3D195B'
+  secondary: '#FFFFFF'

@@ -1,0 +1,30 @@
+id: football/club/eng/coventry-city
+country: football/country/eng
+names:
+  en: Coventry City
+short: Coventry City
+aliases:
+- Coventry
+- Sky Blues
+city: Coventry
+colours:
+  primary: '#59CBE8'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: chevron
+  colours:
+  - '#59CBE8'
+  - '#FFFFFF'
+  initials: CCFC
+teams:
+- id: football/team/eng/coventry-city
+  category: men
+  names:
+    en: Coventry City
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2162211388/coventry-city-26-27-premier-league-home-kit-released.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

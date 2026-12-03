@@ -1,0 +1,28 @@
+team: football/team/srb/mladost-lucani
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1430C8'
+      collar: '#191970'
+    shorts:
+      colour: '#191970'
+    socks:
+      colour: '#1430C8'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#1430C8'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Mladost_Lu%C4%8Dani
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

@@ -1,0 +1,31 @@
+id: football/club/srb/radnicki-1923
+country: football/country/srb
+names:
+  en: Radnički 1923
+  sr-Latn: Radnički 1923
+  sr-Cyrl: Раднички 1923
+short: Radnički 1923
+aliases:
+- Radnicki Kragujevac
+city: Kragujevac
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: chevron
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: R23
+teams:
+- id: football/team/srb/radnicki-1923
+  category: men
+  names:
+    en: Radnički 1923
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_1923
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

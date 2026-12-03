@@ -1,0 +1,29 @@
+id: football/season/eng-premier-league-2026-27
+competition: football/competition/eng/premier-league
+season: 2026-27
+teams:
+- football/team/eng/arsenal
+- football/team/eng/aston-villa
+- football/team/eng/bournemouth
+- football/team/eng/brentford
+- football/team/eng/brighton
+- football/team/eng/chelsea
+- football/team/eng/coventry-city
+- football/team/eng/crystal-palace
+- football/team/eng/everton
+- football/team/eng/fulham
+- football/team/eng/hull-city
+- football/team/eng/ipswich-town
+- football/team/eng/leeds-united
+- football/team/eng/liverpool
+- football/team/eng/manchester-city
+- football/team/eng/manchester-united
+- football/team/eng/newcastle-united
+- football/team/eng/nottingham-forest
+- football/team/eng/sunderland
+- football/team/eng/tottenham-hotspur
+source:
+  verified: true
+  url: https://www.premierleague.com/en/news/4673099/the-202627-premier-league-season-officially-starts
+  checked: '2026-12-03'
+  basis: official

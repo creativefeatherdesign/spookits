@@ -1,0 +1,32 @@
+team: football/team/eng/coventry-city
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#6CABDD'
+      collar: '#1B2A4E'
+    shorts:
+      colour: '#1B2A4E'
+    socks:
+      colour: '#6CABDD'
+  away:
+    shirt:
+      colour: '#F3EFE6'
+      sleeves: '#F3EFE6'
+      collar: '#1B2A4E'
+    shorts:
+      colour: '#1B2A4E'
+    socks:
+      colour: '#F3EFE6'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2162211388/coventry-city-26-27-premier-league-home-kit-released.html
+  note: 'Home: Footy Headlines (blue-and-white stripes; footballfashion.org calls them sky blue). Away: off-white with coral and navy (footballgroundguide.com).'
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

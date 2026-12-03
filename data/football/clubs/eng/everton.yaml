@@ -1,0 +1,28 @@
+id: football/club/eng/everton
+country: football/country/eng
+names:
+  en: Everton
+short: Everton
+aliases:
+- Toffees
+city: Liverpool
+colours:
+  primary: '#003399'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#003399'
+  initials: EFC
+teams:
+- id: football/team/eng/everton
+  category: men
+  names:
+    en: Everton
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

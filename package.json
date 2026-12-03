@@ -1,0 +1,19 @@
+{
+  "name": "sports-identity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open, structured team visual identity: colours, generic badges, kits and flags. Unofficial, not affiliated with any club or league.",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "build": "node scripts/validate.js && node scripts/build.js",
+    "demo": "node scripts/build-demo.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "flag-icons": "^7.6.0",
+    "js-yaml": "^5.5.0"
+  }
+}

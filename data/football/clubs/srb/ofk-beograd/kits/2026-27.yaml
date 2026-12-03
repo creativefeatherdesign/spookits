@@ -1,0 +1,28 @@
+team: football/team/srb/ofk-beograd
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1C4FD0'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#1C4FD0'
+    socks:
+      colour: '#1C4FD0'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#1C4FD0'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/OFK_Beograd
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

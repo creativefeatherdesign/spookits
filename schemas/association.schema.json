@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/association.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "country",
+    "short",
+    "names",
+    "colours",
+    "badge",
+    "teams",
+    "source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "short": {
+      "type": "string"
+    },
+    "names": {
+      "$ref": "common.schema.json#/$defs/names"
+    },
+    "colours": {
+      "$ref": "common.schema.json#/$defs/colours"
+    },
+    "badge": {
+      "$ref": "common.schema.json#/$defs/badge"
+    },
+    "teams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "names"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+          },
+          "category": {
+            "enum": [
+              "men",
+              "women",
+              "u23",
+              "u21",
+              "u19",
+              "u17",
+              "b",
+              "futsal",
+              "beach"
+            ]
+          },
+          "names": {
+            "$ref": "common.schema.json#/$defs/names"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "externalIds": {
+      "$ref": "common.schema.json#/$defs/externalIds"
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+id: football/club/eng/nottingham-forest
+country: football/country/eng
+names:
+  en: Nottingham Forest
+short: Nottingham Forest
+aliases:
+- Forest
+city: Nottingham
+colours:
+  primary: '#DD0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: chevron
+  colours:
+  - '#DD0000'
+  - '#FFFFFF'
+  initials: NFFC
+teams:
+- id: football/team/eng/nottingham-forest
+  category: men
+  names:
+    en: Nottingham Forest
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

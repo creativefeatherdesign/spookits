@@ -1,0 +1,34 @@
+team: football/team/srb/crvena-zvezda
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#D0021B'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#D0021B'
+  away:
+    shirt:
+      colour: '#16213E'
+      pattern: pinstripes
+      patternColour: '#D0021B'
+      collar: '#D0021B'
+    shorts:
+      colour: '#16213E'
+    socks:
+      colour: '#16213E'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6909231411/red-star-belgrade-26-27-away-kit-revealed.html
+  note: 'Home: narrower red-white stripes, polo collar (novosti.rs); away: navy with thin red and white pinstripes (Footy Headlines). Shorts and
+    socks are usual colours.'
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/confederation.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "sport",
+    "short",
+    "names"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "sport": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "short": {
+      "type": "string"
+    },
+    "names": {
+      "$ref": "common.schema.json#/$defs/names"
+    },
+    "colours": {
+      "$ref": "common.schema.json#/$defs/colours"
+    }
+  }
+}

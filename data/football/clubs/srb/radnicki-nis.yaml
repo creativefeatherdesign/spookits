@@ -1,0 +1,31 @@
+id: football/club/srb/radnicki-nis
+country: football/country/srb
+names:
+  en: Radnički Niš
+  sr-Latn: Radnički Niš
+  sr-Cyrl: Раднички Ниш
+short: Radnički Niš
+aliases:
+- Radnicki Nis
+city: Niš
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#FFFFFF'
+  - '#E30613'
+  initials: RNI
+teams:
+- id: football/team/srb/radnicki-nis
+  category: men
+  names:
+    en: Radnički Niš
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

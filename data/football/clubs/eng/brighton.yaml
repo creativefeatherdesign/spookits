@@ -1,0 +1,30 @@
+id: football/club/eng/brighton
+country: football/country/eng
+names:
+  en: Brighton & Hove Albion
+short: Brighton & Hove Albion
+aliases:
+- Brighton
+- Seagulls
+city: Brighton
+colours:
+  primary: '#0057B8'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0057B8'
+  - '#FFFFFF'
+  initials: BHA
+teams:
+- id: football/team/eng/brighton
+  category: men
+  names:
+    en: Brighton & Hove Albion
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

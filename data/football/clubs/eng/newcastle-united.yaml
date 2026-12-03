@@ -1,0 +1,30 @@
+id: football/club/eng/newcastle-united
+country: football/country/eng
+names:
+  en: Newcastle United
+short: Newcastle United
+aliases:
+- Newcastle
+- Magpies
+city: Newcastle
+colours:
+  primary: '#111111'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#111111'
+  - '#FFFFFF'
+  initials: NUFC
+teams:
+- id: football/team/eng/newcastle-united
+  category: men
+  names:
+    en: Newcastle United
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

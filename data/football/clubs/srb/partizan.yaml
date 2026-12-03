@@ -1,0 +1,32 @@
+id: football/club/srb/partizan
+country: football/country/srb
+names:
+  en: Partizan
+  sr-Latn: Partizan
+  sr-Cyrl: Партизан
+short: Partizan
+aliases:
+- Partizan Belgrade
+- Grobari
+city: Belgrade
+colours:
+  primary: '#111111'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#111111'
+  - '#FFFFFF'
+  initials: FKP
+teams:
+- id: football/team/srb/partizan
+  category: men
+  names:
+    en: Partizan
+source:
+  verified: true
+  url: https://www.b92.net/sport/fudbal/srpski-fudbal/250992/nasledje-iz-humske-ulice-partizan-predstavio-nove-dresove-foto/vest
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: press

@@ -1,0 +1,30 @@
+id: football/club/eng/ipswich-town
+country: football/country/eng
+names:
+  en: Ipswich Town
+short: Ipswich Town
+aliases:
+- Ipswich
+- Tractor Boys
+city: Ipswich
+colours:
+  primary: '#3A64A3'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: chevron
+  colours:
+  - '#3A64A3'
+  - '#FFFFFF'
+  initials: ITFC
+teams:
+- id: football/team/eng/ipswich-town
+  category: men
+  names:
+    en: Ipswich Town
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

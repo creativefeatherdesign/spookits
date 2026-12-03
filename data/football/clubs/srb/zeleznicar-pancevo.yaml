@@ -1,0 +1,32 @@
+id: football/club/srb/zeleznicar-pancevo
+country: football/country/srb
+names:
+  en: Železničar Pančevo
+  sr-Latn: Železničar
+  sr-Cyrl: Железничар
+short: Železničar
+aliases:
+- Zeleznicar Pancevo
+city: Pančevo
+colours:
+  primary: '#16224F'
+  secondary: '#FFFFFF'
+  accent: '#1FB5B0'
+badge:
+  shape: shield-a
+  pattern: hoops
+  colours:
+  - '#16224F'
+  - '#FFFFFF'
+  initials: ŽEL
+teams:
+- id: football/team/srb/zeleznicar-pancevo
+  category: men
+  names:
+    en: Železničar Pančevo
+source:
+  verified: true
+  url: https://www.footyheadlines.com/team/FK%20%C5%BDelezni%C4%8Dar%20Pan%C4%8Devo
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: press

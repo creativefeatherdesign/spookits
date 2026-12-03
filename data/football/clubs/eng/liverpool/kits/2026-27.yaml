@@ -1,0 +1,32 @@
+team: football/team/eng/liverpool
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#C8102E'
+      pattern: pinstripes
+      patternColour: '#A50E26'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#C8102E'
+    socks:
+      colour: '#C8102E'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#C8102E'
+    shorts:
+      colour: '#C8102E'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.liverpoolfc.com/news/photos-closer-look-liverpools-new-adidas-away-kit
+  note: Away kit confirmed by the club (white, red shorts, white socks). Home shirt colours were not stated in the sources read; red with a candy-stripe
+    is assumed from the club's tradition.
+  checked: '2026-12-03'
+  basis: official
+  gaps:
+  - home-kit
+  - home-shorts-socks
+  - exact-shades

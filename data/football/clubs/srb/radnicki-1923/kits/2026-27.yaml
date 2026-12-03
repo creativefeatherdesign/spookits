@@ -1,0 +1,28 @@
+team: football/team/srb/radnicki-1923
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#E30613'
+    socks:
+      colour: '#E30613'
+  away:
+    shirt:
+      colour: '#111111'
+      collar: '#E30613'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_1923
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

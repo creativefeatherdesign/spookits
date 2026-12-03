@@ -1,0 +1,28 @@
+team: football/team/srb/novi-pazar
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1E4FD8'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#1E4FD8'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#1E4FD8'
+    shorts:
+      colour: '#1E4FD8'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Novi_Pazar
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

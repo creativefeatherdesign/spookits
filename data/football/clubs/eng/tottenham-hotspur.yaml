@@ -1,0 +1,30 @@
+id: football/club/eng/tottenham-hotspur
+country: football/country/eng
+names:
+  en: Tottenham Hotspur
+short: Tottenham Hotspur
+aliases:
+- Tottenham
+- Spurs
+city: London
+colours:
+  primary: '#FFFFFF'
+  secondary: '#132257'
+badge:
+  shape: shield-b
+  pattern: sash
+  colours:
+  - '#FFFFFF'
+  - '#132257'
+  initials: THFC
+teams:
+- id: football/team/eng/tottenham-hotspur
+  category: men
+  names:
+    en: Tottenham Hotspur
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

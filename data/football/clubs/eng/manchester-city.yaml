@@ -1,0 +1,29 @@
+id: football/club/eng/manchester-city
+country: football/country/eng
+names:
+  en: Manchester City
+short: Manchester City
+aliases:
+- Man City
+- City
+city: Manchester
+colours:
+  primary: '#6CABDD'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#6CABDD'
+  initials: MCFC
+teams:
+- id: football/team/eng/manchester-city
+  category: men
+  names:
+    en: Manchester City
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

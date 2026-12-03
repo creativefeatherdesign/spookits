@@ -1,0 +1,30 @@
+team: football/team/srb/macva
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#111111'
+      pattern: stripes
+      patternColour: '#C8102E'
+      collar: '#C8102E'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#111111'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Ma%C4%8Dva_%C5%A0abac
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

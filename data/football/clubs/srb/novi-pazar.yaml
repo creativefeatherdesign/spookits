@@ -1,0 +1,29 @@
+id: football/club/srb/novi-pazar
+country: football/country/srb
+names:
+  en: Novi Pazar
+  sr-Latn: Novi Pazar
+  sr-Cyrl: Нови Пазар
+short: Novi Pazar
+aliases: []
+city: Novi Pazar
+colours:
+  primary: '#1E4FD8'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#1E4FD8'
+  initials: FKNP
+teams:
+- id: football/team/srb/novi-pazar
+  category: men
+  names:
+    en: Novi Pazar
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Novi_Pazar
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

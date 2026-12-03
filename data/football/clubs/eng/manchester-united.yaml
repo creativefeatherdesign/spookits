@@ -1,0 +1,31 @@
+id: football/club/eng/manchester-united
+country: football/country/eng
+names:
+  en: Manchester United
+short: Manchester United
+aliases:
+- Man Utd
+- Man United
+- United
+city: Manchester
+colours:
+  primary: '#DA291C'
+  secondary: '#111111'
+badge:
+  shape: shield-b
+  pattern: quartered
+  colours:
+  - '#DA291C'
+  - '#111111'
+  initials: MUFC
+teams:
+- id: football/team/eng/manchester-united
+  category: men
+  names:
+    en: Manchester United
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

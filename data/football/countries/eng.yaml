@@ -1,0 +1,6 @@
+id: football/country/eng
+iso: gb-eng
+names:
+  en: England
+continent: europe
+confederation: football/confederation/uefa

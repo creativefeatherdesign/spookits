@@ -1,0 +1,28 @@
+id: football/club/eng/arsenal
+country: football/country/eng
+names:
+  en: Arsenal
+short: Arsenal
+aliases:
+- Gunners
+city: London
+colours:
+  primary: '#EF0107'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#EF0107'
+  initials: AFC
+teams:
+- id: football/team/eng/arsenal
+  category: men
+  names:
+    en: Arsenal
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

@@ -1,0 +1,31 @@
+team: football/team/srb/zemun
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1A2FA0'
+      pattern: pinstripes
+      patternColour: '#2E9E4F'
+      collar: '#2E9E4F'
+    shorts:
+      colour: '#1A2FA0'
+    socks:
+      colour: '#1A2FA0'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: hoops
+      patternColour: '#2E9E4F'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Zemun
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

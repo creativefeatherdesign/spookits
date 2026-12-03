@@ -1,0 +1,33 @@
+team: football/team/eng/brighton
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0057B8'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0057B8'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#0057B8'
+      collar: '#0057B8'
+    shorts:
+      colour: '#0057B8'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

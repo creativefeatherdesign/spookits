@@ -1,0 +1,31 @@
+id: football/club/srb/zemun
+country: football/country/srb
+names:
+  en: Zemun
+  sr-Latn: Zemun
+  sr-Cyrl: Земун
+short: Zemun
+aliases: []
+city: Belgrade
+colours:
+  primary: '#1A2FA0'
+  secondary: '#FFFFFF'
+  accent: '#2E9E4F'
+badge:
+  shape: shield-b
+  pattern: stripes
+  colours:
+  - '#1A2FA0'
+  - '#FFFFFF'
+  initials: FKZ
+teams:
+- id: football/team/srb/zemun
+  category: men
+  names:
+    en: Zemun
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Zemun
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

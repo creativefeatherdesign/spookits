@@ -1,0 +1,11 @@
+id: football/competition/uefa/champions-league
+sport: football
+type: continental
+gender: men
+confederation: football/confederation/uefa
+names:
+  en: UEFA Champions League
+short: UCL
+colours:
+  primary: '#0E1E5B'
+  secondary: '#FFFFFF'

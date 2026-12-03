@@ -1,0 +1,29 @@
+id: football/club/eng/fulham
+country: football/country/eng
+names:
+  en: Fulham
+short: Fulham
+aliases:
+- Cottagers
+city: London
+colours:
+  primary: '#FFFFFF'
+  secondary: '#111111'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#FFFFFF'
+  - '#111111'
+  initials: FFC
+teams:
+- id: football/team/eng/fulham
+  category: men
+  names:
+    en: Fulham
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

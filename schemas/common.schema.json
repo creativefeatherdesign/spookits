@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/common.schema.json",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "ref": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "names": {
+      "type": "object",
+      "description": "Language tag -> name. 'en' required.",
+      "required": [
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(-[A-Za-z]{4})?$"
+      }
+    },
+    "colours": {
+      "type": "object",
+      "required": [
+        "primary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "primary": {
+          "$ref": "#/$defs/hex"
+        },
+        "secondary": {
+          "$ref": "#/$defs/hex"
+        },
+        "accent": {
+          "$ref": "#/$defs/hex"
+        }
+      }
+    },
+    "pattern": {
+      "enum": [
+        "solid",
+        "stripes",
+        "hoops",
+        "halves",
+        "sash",
+        "chevron",
+        "quartered",
+        "pinstripes",
+        "checks"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verified",
+        "url",
+        "basis",
+        "checked"
+      ],
+      "properties": {
+        "verified": {
+          "const": true,
+          "description": "Must be true: unverified data is not allowed in the repo."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "basis": {
+          "enum": [
+            "official",
+            "press",
+            "wikipedia"
+          ],
+          "description": "official = club, league or manufacturer; press = kit news or reports; wikipedia = Wikipedia infobox"
+        },
+        "checked": {
+          "type": "string",
+          "format": "date"
+        },
+        "note": {
+          "type": "string"
+        },
+        "gaps": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "home-kit",
+              "home-shorts-socks",
+              "away-shorts-socks",
+              "away-kit",
+              "season-details",
+              "exact-shades"
+            ]
+          },
+          "description": "What the source did NOT confirm"
+        }
+      }
+    },
+    "badge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shape",
+        "pattern",
+        "colours"
+      ],
+      "properties": {
+        "shape": {
+          "enum": [
+            "shield-a",
+            "shield-b",
+            "round"
+          ]
+        },
+        "pattern": {
+          "$ref": "#/$defs/pattern"
+        },
+        "colours": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hex"
+          },
+          "minItems": 1,
+          "maxItems": 3
+        },
+        "border": {
+          "$ref": "#/$defs/hex"
+        },
+        "initials": {
+          "type": "string",
+          "maxLength": 4
+        }
+      }
+    },
+    "externalIds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "integer"
+        ]
+      },
+      "propertyNames": {
+        "enum": [
+          "wikidata",
+          "thesportsdb",
+          "transfermarkt",
+          "fifa"
+        ]
+      }
+    }
+  }
+}

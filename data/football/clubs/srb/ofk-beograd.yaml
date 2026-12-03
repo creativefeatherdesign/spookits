@@ -1,0 +1,32 @@
+id: football/club/srb/ofk-beograd
+country: football/country/srb
+names:
+  en: OFK Beograd
+  sr-Latn: OFK Beograd
+  sr-Cyrl: ОФК Београд
+short: OFK Beograd
+aliases:
+- OFK
+- Romanticari
+city: Belgrade
+colours:
+  primary: '#1C4FD0'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: quartered
+  colours:
+  - '#1C4FD0'
+  - '#FFFFFF'
+  initials: OFK
+teams:
+- id: football/team/srb/ofk-beograd
+  category: men
+  names:
+    en: OFK Beograd
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/OFK_Beograd
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

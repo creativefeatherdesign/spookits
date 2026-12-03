@@ -1,0 +1,29 @@
+id: football/club/eng/sunderland
+country: football/country/eng
+names:
+  en: Sunderland
+short: Sunderland
+aliases:
+- Black Cats
+city: Sunderland
+colours:
+  primary: '#EB172B'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#EB172B'
+  - '#FFFFFF'
+  initials: SAFC
+teams:
+- id: football/team/eng/sunderland
+  category: men
+  names:
+    en: Sunderland
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

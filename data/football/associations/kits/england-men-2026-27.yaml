@@ -1,0 +1,28 @@
+team: football/team/eng/england-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#000040'
+    shorts:
+      colour: '#000040'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#E8131A'
+      collar: '#000040'
+    shorts:
+      colour: '#000040'
+    socks:
+      colour: '#E8131A'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/England_national_football_team
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

@@ -1,0 +1,30 @@
+id: football/club/eng/crystal-palace
+country: football/country/eng
+names:
+  en: Crystal Palace
+short: Crystal Palace
+aliases:
+- Palace
+- Eagles
+city: London
+colours:
+  primary: '#1B458F'
+  secondary: '#C4122E'
+badge:
+  shape: shield-b
+  pattern: halves
+  colours:
+  - '#1B458F'
+  - '#C4122E'
+  initials: CPFC
+teams:
+- id: football/team/eng/crystal-palace
+  category: men
+  names:
+    en: Crystal Palace
+source:
+  verified: true
+  url: https://www.footyheadlines.com/8420100691/crystal-palace-26-27-home-kit-released.html
+  note: Club colours match the verified 2026-27 home kit.
+  checked: '2026-12-03'
+  basis: press

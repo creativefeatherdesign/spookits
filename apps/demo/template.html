@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Identity Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a working kit room — confident, sporty, precise; a tool first.
+   IDEA: the kit-room wall / sticker album: every team hung on a pitch-green stage.
+   PICTURE: the live kit wall, rendered from data, toggled by style, parts and kit.
+   COLOUR and TYPE: pitch green stage, chalk white, floodlight yellow accent; Barlow Condensed (stadium signage) + Inter.
+   LAYOUT: sticky control bar; breadcrumbs; stage band full width; details in calm columns below. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f2ec,#0c1712);--ink:light-dark(#10231a,#e9efe9);--mute:light-dark(#5b6b62,#9db0a5);
+--line:light-dark(#d9d8cf,#1f3329);--card:light-dark(#ffffff,#122119);--pitch:#0f3b2a;--pitch2:#134733;--chalk:#f4f6f1;--hi:#f5d300}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:28px}h3{font-size:20px}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--pitch);color:var(--chalk);position:sticky;top:0;z-index:5;border-bottom:3px solid var(--hi)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand b{font:700 24px/1 "Barlow Condensed",sans-serif}
+.tag{font-size:12px;border:1px solid #ffffff55;border-radius:99px;padding:2px 8px;color:#d6e3db}
+.sports{display:flex;gap:4px}.sports span{font-size:14px;padding:6px 10px;border-radius:8px;color:#9fb7a9}.sports .on{background:#ffffff1c;color:var(--chalk);font-weight:600}
+.search{position:relative;flex:1 1 240px;max-width:380px}
+.search input{width:100%;height:44px;border-radius:10px;border:1px solid #ffffff33;background:#0a2b1e;color:var(--chalk);padding:0 14px;font-size:16px}
+.search input:focus{outline:2px solid var(--hi);outline-offset:1px}
+.results{position:absolute;left:0;right:0;top:48px;background:var(--card);color:var(--ink);border-radius:12px;box-shadow:0 12px 32px #0006;overflow:hidden;display:none}
+.results a{display:flex;gap:10px;align-items:center;padding:8px 12px;text-decoration:none;min-height:44px}.results a:hover,.results a.act{background:light-dark(#eef3ef,#1a2e24)}
+.results small{color:var(--mute);margin-left:auto}
+.controls{display:flex;flex-wrap:wrap;gap:8px 16px;padding:0 0 10px}
+.seg{display:inline-flex;background:#0a2b1e;border-radius:10px;padding:3px}
+.seg button{border:0;background:none;color:#b9cdc1;padding:0 12px;height:36px;border-radius:8px;cursor:pointer;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--hi);color:#10231a;font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--chalk)}
+.seg-l{font-size:12px;color:#9fb7a9;align-self:center;margin-right:-8px}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--mute);padding-top:16px;padding-bottom:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.stage{background:radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch));color:var(--chalk);padding:clamp(20px,3vw,40px) 0 clamp(24px,3vw,44px);
+  background-image:repeating-linear-gradient(90deg,#ffffff06 0 80px,transparent 80px 160px),radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch))}
+.stage .sub{color:#b9cdc1;max-width:62ch;margin:8px 0 0}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:22px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;padding:12px 8px 10px;border-radius:14px;background:#ffffff0d;transition:background .15s,transform .15s}
+.tile:hover,.tile:focus-visible{background:#ffffff1f;transform:translateY(-2px);outline:none}
+.tile .k{height:150px;display:flex;align-items:flex-end;justify-content:center}.tile .k svg{height:150px;width:auto;max-width:100%}
+.tile .n{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px;text-align:center}.tile .n svg{flex:none}
+.dot{width:7px;height:7px;border-radius:50%;background:#f0a23b;flex:none}.dot.ok{background:#4cd486}
+.band{padding:clamp(24px,3vw,44px) 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;display:flex;gap:14px;align-items:center;min-height:76px}
+.card:hover{border-color:var(--mute)}.card p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.flag{width:48px;height:36px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px #0002;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{border:1px solid #ffffff40;border-radius:99px;padding:6px 14px;font-size:14px;text-decoration:none}.chip.off{opacity:.45}.chip.on{background:var(--chalk);color:var(--pitch);font-weight:600}
+.team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.big{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap}.big .kit svg{height:clamp(260px,40vw,420px);width:auto}
+.badges{display:flex;gap:12px}.badges svg{height:110px;width:auto}
+.names{color:#b9cdc1;margin:6px 0 0}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sw button{display:flex;align-items:center;gap:8px;border:1px solid #ffffff33;background:#ffffff10;border-radius:10px;padding:0 12px 0 6px;height:44px;cursor:pointer;color:var(--chalk);font-size:14px}
+.sw i{width:30px;height:30px;border-radius:7px;box-shadow:inset 0 0 0 1px #0003}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin-top:14px;color:#d6e3db}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.use{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.row{display:flex;gap:8px;align-items:center;margin:10px 0 0}.row code{flex:1;background:light-dark(#f1f2ed,#0c1712);border-radius:8px;padding:9px 10px;font-size:13px}
+.copy{border:1px solid var(--line);background:none;border-radius:8px;height:40px;padding:0 12px;cursor:pointer;font-size:13px}
+.lbl{font-size:13px;color:var(--mute);margin-top:14px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:12px 0 0;font-size:15px}dt{color:var(--mute)}dd{margin:0}
+pre{background:light-dark(#f1f2ed,#0c1712);border-radius:10px;padding:12px;font-size:12.5px;max-height:320px;overflow:auto}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.note{font-size:13px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
+select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:#0a2b1e;color:var(--chalk);padding:0 10px}
+.head{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+@media(max-width:760px){.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="bar">
+    <a class="brand" href="#"><b>Sports Identity Kit</b><span class="tag">unofficial prototype</span></a>
+    <nav class="sports" aria-label="Sport"><span class="on">Football</span><span>Basketball · soon</span></nav>
+    <div class="search"><input id="q" type="search" placeholder="Search teams, leagues, countries…" autocomplete="off" aria-label="Search"><div class="results" id="res" role="listbox"></div></div>
+  </div>
+  <div class="controls">
+    <span class="seg-l">Style</span><div class="seg" data-k="style"><button data-v="flat">Flat</button><button data-v="3d">3D</button></div>
+    <span class="seg-l">Parts</span><div class="seg" data-k="parts"><button data-v="shirt">Shirt</button><button data-v="shirt-shorts">+ Shorts</button><button data-v="kit">Full kit</button></div>
+    <span class="seg-l">Kit</span><div class="seg" data-k="kit"><button data-v="home">Home</button><button data-v="away">Away</button></div>
+  </div>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap">Unofficial prototype. Badges and kits are generic drawings made from team colours, not real crests or kits; no affiliation with any club, league or federation. Flags from flag-icons (MIT). Every team is checked against a linked source; each team's Details list what the source did not confirm.</div></footer>
+<script>/*__RENDER__*/</script>
+<script>
+{
+const D = /*__DATA__*/null;
+const FLAGS = /*__FLAGS__*/{};
+setShirtOverlay(/*__OVERLAY__*/'');
+const S = { style: '3d', parts: 'shirt', kit: 'home' };
+try { Object.assign(S, JSON.parse(localStorage.getItem('sik-settings') || '{}')); } catch (e) {}
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const by = (arr) => Object.fromEntries(arr.map((x) => [x.id, x]));
+const C = by(D.countries), COMP = by(D.competitions), CLUB = by(D.clubs), ASSOC = by(D.associations), TEAM = by(D.teams), CONF = by(D.confederations);
+const SEASON = '2026-27';
+const slug = (id) => id.split('/').slice(2).join('-');
+const teamHash = (t) => 't-' + slug(t.id), compHash = (c) => 'l-' + slug(c.id), countryHash = (c) => 'c-' + c.id.split('/')[2];
+const owner = (t) => CLUB[t.owner] || ASSOC[t.owner];
+const kitOf = (t) => { const k = D.kits[t.id]?.[SEASON]?.kits; return k ? (k[S.kit] || k.home) : null; };
+const verified = (t) => !!(D.kits[t.id]?.[SEASON]?.source?.verified);
+const flagImg = (c, cls = 'flag') => FLAGS[c.iso] ? `<img class="${cls}" alt="" src="${FLAGS[c.iso]}">` : '';
+const kitSvg = (t, extra = {}) => { const k = kitOf(t); return k ? renderKit(k, { parts: S.parts, style: S.style, label: t.names.en, ...extra }) : ''; };
+const badgeSvg = (t, style = S.style, size) => renderBadge(owner(t).badge, { style, size, label: owner(t).names.en });
+const name = (t) => owner(t)?.short && t.kind === 'club' ? owner(t).short : t.names.en;
+const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'dj').toLowerCase();
+
+function tile(t) {
+  return `<a class="tile" href="#${teamHash(t)}"><div class="k">${kitSvg(t)}</div>
+    <div class="n">${renderChip([owner(t).colours.primary, owner(t).colours.secondary], { size: 14 })}${esc(name(t))}</div></a>`;
+}
+const crumbs = (items) => `<nav class="crumbs wrap" aria-label="Breadcrumb">${items.map(([h, l], i) => i < items.length - 1 ? `<a href="#${h}">${esc(l)}</a> /` : `<span>${esc(l)}</span>`).join(' ')}</nav>`;
+const seasonTeams = (comp) => (D.seasons.find((s) => s.competition === comp.id && s.season === SEASON)?.teams || []).map((id) => TEAM[id]).filter(Boolean);
+
+function home() {
+  const clubs = D.teams.filter((t) => t.kind === 'club');
+  return crumbs([['', 'Football']]) + `
+  <section class="stage"><div class="wrap">
+    <h1>Every team's colours, kits and badges</h1>
+    <p class="sub">${clubs.length} clubs and ${D.teams.filter((t) => t.kind === 'national' && kitOf(t)).length} national teams, season ${SEASON}, drawn live from open data. Switch style, parts and kit in the bar above.</p>
+    <div class="chips">${D.confederations.map((c) => { const n = D.countries.filter((x) => x.confederation === c.id).length; return `<span class="chip ${n ? 'on' : 'off'}">${esc(c.short)}${n ? ` · ${n}` : ''}</span>`; }).join('')}</div>
+    <div class="wall">${clubs.map(tile).join('')}</div>
+  </div></section>
+  <section class="band"><div class="wrap"><h2>Countries</h2><p class="note">UEFA so far; other confederations come next.</p>
+    <div class="grid">${D.countries.map((c) => `<a class="card" href="#${countryHash(c)}">${flagImg(c)}<div><h3>${esc(c.names.en)}</h3><p>${esc(CONF[c.confederation].short)} · ${D.competitions.filter((x) => x.country === c.id).length} competition · ${D.teams.filter((t) => t.country === c.id).length} teams</p></div></a>`).join('')}</div>
+    <h2 style="margin-top:28px">Competitions</h2>
+    <div class="grid" style="margin-top:12px">${D.competitions.map((c) => compCard(c)).join('')}</div>
+  </div></section>`;
+}
+function compCard(c) {
+  const n = seasonTeams(c).length;
+  const where = c.country ? C[c.country].names.en : CONF[c.confederation].short;
+  return `<a class="card" href="#${compHash(c)}">${c.country ? flagImg(C[c.country]) : '<span class="flag" style="background:#0e1e5b"></span>'}<div><h3>${esc(c.names.en)}</h3><p>${esc(where)} · ${n ? `${n} teams in ${SEASON}` : 'season data coming'}</p></div></a>`;
+}
+function country(cc) {
+  const c = C['football/country/' + cc]; if (!c) return notFound();
+  const nats = D.teams.filter((t) => t.kind === 'national' && t.country === c.id);
+  return crumbs([['', 'Football'], ['', CONF[c.confederation].short], [countryHash(c), c.names.en]]) + `
+  <section class="stage"><div class="wrap"><div class="head">${flagImg(c)}<h1>${esc(c.names.en)}</h1></div>
+    <p class="sub">${esc(Object.values(c.names).filter((n) => n !== c.names.en).join(' · '))}</p>
+    <h2 style="margin-top:22px">National teams</h2>
+    <div class="wall">${nats.map((t) => kitOf(t) ? tile(t) : `<a class="tile" href="#${teamHash(t)}"><div class="k">${badgeSvg(t)}</div><div class="n">${esc(t.names.en)}</div></a>`).join('')}</div>
+  </div></section>
+  <section class="band"><div class="wrap"><h2>Competitions</h2><div class="grid" style="margin-top:12px">${D.competitions.filter((x) => x.country === c.id).map(compCard).join('')}</div></div></section>`;
+}
+function competition(h) {
+  const c = D.competitions.find((x) => compHash(x) === 'l-' + h); if (!c) return notFound();
+  const teams = seasonTeams(c);
+  const parent = c.country ? [countryHash(C[c.country]), C[c.country].names.en] : ['', CONF[c.confederation].short];
+  return crumbs([['', 'Football'], parent, [compHash(c), c.names.en]]) + `
+  <section class="stage"><div class="wrap"><div class="head">${c.country ? flagImg(C[c.country]) : ''}<h1>${esc(c.names.en)}</h1>
+    <label class="note" style="color:#b9cdc1">Season <select aria-label="Season"><option>${SEASON}</option></select></label></div>
+    <p class="sub">${teams.length ? `${teams.length} teams. Membership is stored per season, so promoted and relegated clubs move automatically.` : 'No season data yet: this competition is in the hierarchy so clubs can link to it.'}</p>
+    <div class="wall">${teams.map(tile).join('')}</div>
+  </div></section>`;
+}
+function team(h) {
+  const t = D.teams.find((x) => teamHash(x) === 't-' + h); if (!t) return notFound();
+  const o = owner(t), c = C[t.country], k = kitOf(t);
+  const [, kind, cc, sl] = o.id.split('/');
+  const [, , , tsl] = t.id.split('/');
+  const cdn = `img/football/team/${cc}/${tsl}/${SEASON}/${S.kit}-${S.parts}${S.style === '3d' ? '-3d' : ''}.svg`;
+  const api = `GET /v1/football/teams/${cc}/${tsl}/kits?season=${SEASON}&parts=${S.parts}&style=${S.style}`;
+  const comps = t.competitions.map((m) => COMP[m.competition]).filter(Boolean);
+  const cols = Object.entries(o.colours);
+  const src = D.kits[t.id]?.[SEASON]?.source || o.source || {};
+  return crumbs([['', 'Football'], [countryHash(c), c.names.en], ...(comps[0] ? [[compHash(comps[0]), comps[0].names.en]] : []), [teamHash(t), t.names.en]]) + `
+  <section class="stage"><div class="wrap team">
+    <div class="big"><div class="kit">${k ? kitSvg(t) : badgeSvg(t, S.style, 300)}</div></div>
+    <div>
+      <div class="badges">${badgeSvg(t, 'flat')}${badgeSvg(t, '3d')}</div>
+      <h1 style="margin-top:16px">${esc(t.names.en)}</h1>
+      <p class="names">${esc([...[...new Set(Object.values(o.names))].filter((n) => n !== t.names.en), o.city].filter(Boolean).join(' · '))}</p>
+      <div class="sw">${cols.map(([role, hex]) => `<button data-copy="${esc(hex)}" title="Copy ${esc(role)} colour"><i style="background:${esc(hex)}"></i>${esc(role)} ${esc(hex)}</button>`).join('')}</div>
+      <div class="status"><span class="dot ${src.verified ? 'ok' : ''}"></span>${src.verified ? 'Verified' : 'Colours not yet verified'} · ${esc(S.kit)} kit ${SEASON}</div>
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap cols">
+    <div class="use"><h3>Use this team</h3>
+      <div class="lbl">ID</div><div class="row"><code>${esc(t.id)}</code><button class="copy" data-copy="${esc(t.id)}">Copy</button></div>
+      <div class="lbl">CDN file (current settings)</div><div class="row"><code>${esc(cdn)}</code><button class="copy" data-copy="${esc(cdn)}">Copy</button></div>
+      <div class="lbl">API</div><div class="row"><code>${esc(api)}</code><button class="copy" data-copy="${esc(api)}">Copy</button></div>
+      <div class="lbl">npm</div><div class="row"><code>renderKit(kits.home, { parts: '${esc(S.parts)}', style: '${esc(S.style)}' })</code></div>
+    </div>
+    <div class="use"><h3>Details</h3><dl>
+      <dt>Type</dt><dd>${t.kind === 'club' ? 'Club' : 'National team'} · ${esc(t.category)}</dd>
+      <dt>Country</dt><dd><a href="#${countryHash(c)}">${esc(c.names.en)}</a></dd>
+      <dt>${SEASON}</dt><dd>${comps.length ? comps.map((x) => `<a href="#${compHash(x)}">${esc(x.names.en)}</a>`).join(', ') : '—'}</dd>
+      <dt>Badge</dt><dd>${esc(o.badge.shape)}, ${esc(o.badge.pattern)}</dd>
+      <dt>Aliases</dt><dd>${esc((o.aliases || []).join(', ') || '—')}</dd>
+      <dt>Source</dt><dd>${src.url ? `<a href="${esc(src.url)}">${esc(new URL(src.url).hostname.replace('www.', ''))}</a>` : '—'}${src.basis ? ` · ${esc(src.basis)}, checked ${esc(src.checked)}` : ''}${src.note ? `<br><span class="note">${esc(src.note)}</span>` : ''}</dd>
+      <dt>Not confirmed</dt><dd>${src.gaps?.length ? esc(src.gaps.join(', ')) : 'nothing — fully confirmed'}</dd></dl>
+      ${k ? `<details><summary>Kit spec (JSON)</summary><pre>${esc(JSON.stringify(D.kits[t.id][SEASON].kits, null, 2))}</pre></details>` : ''}
+    </div>
+  </div></section>`;
+}
+const notFound = () => `<section class="band"><div class="wrap"><h2>Not found</h2><p><a href="#">Back to all teams</a></p></div></section>`;
+
+function render() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const app = document.getElementById('app');
+  app.innerHTML = !h ? home() : h.startsWith('c-') ? country(h.slice(2)) : h.startsWith('l-') ? competition(h.slice(2)) : h.startsWith('t-') ? team(h.slice(2)) : notFound();
+  for (const seg of document.querySelectorAll('.seg')) for (const b of seg.children) b.setAttribute('aria-pressed', String(S[seg.dataset.k] === b.dataset.v));
+}
+document.querySelector('.controls').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  S[b.parentElement.dataset.k] = b.dataset.v;
+  try { localStorage.setItem('sik-settings', JSON.stringify(S)); } catch (err) {}
+  render();
+});
+document.getElementById('app').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-copy]'); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copy); const t = b.lastChild; if (b.classList.contains('copy')) { b.textContent = 'Copied'; setTimeout(() => (b.textContent = 'Copy'), 1200); } } catch (err) { b.title = 'Copy not allowed here'; }
+});
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+
+// search: names in every language and script, aliases, initials, without accents
+const index = [
+  ...D.teams.map((t) => ({ h: teamHash(t), label: t.names.en, sub: t.kind === 'club' ? C[t.country].names.en : 'National team',
+    terms: [...Object.values(owner(t).names), ...Object.values(t.names), ...(owner(t).aliases || []), owner(t).badge.initials || '', owner(t).short || ''] })),
+  ...D.competitions.map((c) => ({ h: compHash(c), label: c.names.en, sub: 'Competition', terms: [...Object.values(c.names), c.short || ''] })),
+  ...D.countries.map((c) => ({ h: countryHash(c), label: c.names.en, sub: 'Country', terms: Object.values(c.names) })),
+].map((x) => ({ ...x, f: x.terms.map(fold) }));
+const q = document.getElementById('q'), res = document.getElementById('res');
+let act = 0, hits = [];
+function search() {
+  const s = fold(q.value.trim());
+  hits = s ? index.filter((x) => x.f.some((t) => t.includes(s))).sort((a, b) => (b.f.some((t) => t.startsWith(s)) - a.f.some((t) => t.startsWith(s)))).slice(0, 8) : [];
+  act = 0;
+  res.innerHTML = hits.length ? hits.map((x, i) => `<a href="#${x.h}" class="${i === act ? 'act' : ''}" role="option">${esc(x.label)}<small>${esc(x.sub)}</small></a>`).join('') : s ? '<a role="option">No match yet</a>' : '';
+  res.style.display = s ? 'block' : 'none';
+}
+q.addEventListener('input', search);
+q.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); act = (act + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % Math.max(hits.length, 1); [...res.children].forEach((a, i) => a.classList.toggle('act', i === act)); }
+  if (e.key === 'Enter' && hits[act]) { location.hash = hits[act].h; q.value = ''; search(); q.blur(); }
+  if (e.key === 'Escape') { q.value = ''; search(); }
+});
+res.addEventListener('click', () => { q.value = ''; setTimeout(search, 0); });
+document.addEventListener('click', (e) => { if (!e.target.closest('.search')) res.style.display = 'none'; });
+render();
+}
+</script>
+</body>
+</html>

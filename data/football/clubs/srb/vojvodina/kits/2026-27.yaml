@@ -1,0 +1,30 @@
+team: football/team/srb/vojvodina
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: halves
+      patternColour: '#E30613'
+      collar: '#E30613'
+    shorts:
+      colour: '#E30613'
+    socks:
+      colour: '#E30613'
+  away:
+    shirt:
+      colour: '#324AB2'
+      collar: '#111111'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Vojvodina
+  note: From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
+  checked: '2026-12-03'
+  basis: wikipedia
+  gaps:
+  - season-details
+  - exact-shades

@@ -1,0 +1,32 @@
+team: football/team/eng/bournemouth
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#111111'
+      pattern: stripes
+      patternColour: '#DA291C'
+      collar: '#C8A04A'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+  away:
+    shirt:
+      colour: '#5B2A86'
+      pattern: chevron
+      patternColour: '#43206A'
+    shorts:
+      colour: '#5B2A86'
+    socks:
+      colour: '#5B2A86'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

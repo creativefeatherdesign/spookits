@@ -1,0 +1,33 @@
+id: football/club/srb/crvena-zvezda
+country: football/country/srb
+names:
+  en: Red Star Belgrade
+  sr-Latn: Crvena zvezda
+  sr-Cyrl: Црвена звезда
+short: Crvena zvezda
+aliases:
+- Zvezda
+- Red Star
+- CZV
+city: Belgrade
+colours:
+  primary: '#D0021B'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#D0021B'
+  - '#FFFFFF'
+  initials: CZV
+teams:
+- id: football/team/srb/crvena-zvezda
+  category: men
+  names:
+    en: Red Star Belgrade
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6909231411/red-star-belgrade-26-27-away-kit-revealed.html
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: press

@@ -1,0 +1,438 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sports-identity.dev/schemas/kits.schema.json",
+  "type": "object",
+  "required": [
+    "team",
+    "season",
+    "kits",
+    "source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "team": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2})?$"
+    },
+    "kits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "home"
+      ],
+      "properties": {
+        "home": {
+          "type": "object",
+          "required": [
+            "shirt",
+            "shorts",
+            "socks"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shirt": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "shorts": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "socks": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            }
+          }
+        },
+        "away": {
+          "type": "object",
+          "required": [
+            "shirt",
+            "shorts",
+            "socks"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shirt": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "shorts": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "socks": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            }
+          }
+        },
+        "third": {
+          "type": "object",
+          "required": [
+            "shirt",
+            "shorts",
+            "socks"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shirt": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "shorts": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "socks": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            }
+          }
+        },
+        "gk": {
+          "type": "object",
+          "required": [
+            "shirt",
+            "shorts",
+            "socks"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shirt": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "shorts": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            },
+            "socks": {
+              "type": "object",
+              "required": [
+                "colour"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "colour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "pattern": {
+                  "$ref": "common.schema.json#/$defs/pattern"
+                },
+                "patternColour": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "patternColour2": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "sleeves": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "collar": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                },
+                "trim": {
+                  "$ref": "common.schema.json#/$defs/hex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    }
+  }
+}

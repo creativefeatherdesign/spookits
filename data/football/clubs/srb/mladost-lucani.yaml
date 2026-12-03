@@ -1,0 +1,32 @@
+id: football/club/srb/mladost-lucani
+country: football/country/srb
+names:
+  en: Mladost Lučani
+  sr-Latn: Mladost
+  sr-Cyrl: Младост
+short: Mladost
+aliases:
+- Mladost Lucani
+city: Lučani
+colours:
+  primary: '#1430C8'
+  secondary: '#FFFFFF'
+  accent: '#191970'
+badge:
+  shape: shield-b
+  pattern: sash
+  colours:
+  - '#1430C8'
+  - '#FFFFFF'
+  initials: FKM
+teams:
+- id: football/team/srb/mladost-lucani
+  category: men
+  names:
+    en: Mladost Lučani
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Mladost_Lu%C4%8Dani
+  note: Club colours checked against the club's Wikipedia infobox and current kit.
+  checked: '2026-12-03'
+  basis: wikipedia

@@ -1,0 +1,31 @@
+team: football/team/eng/crystal-palace
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: sash
+      patternColour: '#C4122E'
+      patternColour2: '#1B458F'
+      collar: '#1B458F'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#111111'
+      collar: '#C4122E'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#111111'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/8420100691/crystal-palace-26-27-home-kit-released.html
+  note: 'Home: white with red-blue sash, white shorts and socks (Footy Headlines). Away: Eagle Black (footballgroundguide.com).'
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

@@ -1,0 +1,29 @@
+team: football/team/eng/nottingham-forest
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#DD0000'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#DD0000'
+  away:
+    shirt:
+      colour: '#0B4D2C'
+      collar: '#C8102E'
+    shorts:
+      colour: '#0B4D2C'
+    socks:
+      colour: '#0B4D2C'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

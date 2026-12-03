@@ -1,0 +1,31 @@
+team: football/team/eng/everton
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#003399'
+      collar: '#F2A900'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#003399'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#003399'
+      collar: '#F2A900'
+    shorts:
+      colour: '#003399'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html
+  note: Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.
+  checked: '2026-12-03'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades
