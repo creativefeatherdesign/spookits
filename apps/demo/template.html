@@ -61,8 +61,21 @@ button.chip{background:#ffffff08;color:var(--soft);cursor:pointer;min-height:40p
 button.chip:hover:not(:disabled):not(.on){border-color:var(--hi2);color:var(--chalk)}button.chip:focus-visible{outline:2px solid var(--hi2);outline-offset:2px}
 button.chip:disabled{opacity:.35;cursor:default}.chip small{font-size:12px;opacity:.75}
 .cf{width:20px;height:15px;border-radius:2px;object-fit:cover;flex:none}
-.steps{display:grid;gap:4px;margin-top:20px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#0a051799}
-.step{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:12px}.step .chips{margin:4px 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.dd{position:relative;display:grid;gap:6px}
+.ddb{display:flex;align-items:center;gap:10px;width:100%;height:52px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:#0a0517cc;color:var(--chalk);cursor:pointer;font-size:16px;font-weight:600;text-align:left}
+.ddb:hover,.ddb[aria-expanded=true]{border-color:var(--hi2)}.ddb:focus-visible{outline:2px solid var(--hi2);outline-offset:2px}
+.ddb i{margin-left:auto;width:9px;height:9px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:translateY(-2px) rotate(45deg);flex:none;transition:transform .15s}
+.ddb[aria-expanded=true] i{transform:translateY(2px) rotate(-135deg)}
+.ddl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex;flex-direction:column;line-height:1.25}.ddl em{font-style:normal;font-size:12px;color:var(--mute);font-weight:400}
+.ddb small,.ddo small{font-size:12px;color:var(--mute);font-weight:500;flex:none}.ddb small{margin-left:auto}.ddb small+i{margin-left:6px}
+.ddp{position:absolute;z-index:4;left:0;right:0;top:calc(100% + 6px);background:#120a28;border:1px solid #8b5cf655;border-radius:14px;box-shadow:0 18px 40px #000a,0 0 30px #6d28ef26;padding:8px}
+.ddp input{width:100%;height:42px;border-radius:9px;border:1px solid var(--line);background:var(--field);color:var(--chalk);padding:0 12px;font-size:16px}.ddp input:focus{outline:2px solid var(--hi2);outline-offset:0}
+.ddlist{max-height:300px;overflow-y:auto;margin-top:6px;display:grid;gap:2px}
+.ddo{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer;text-align:left;font-size:15px}
+.ddo:hover:not(:disabled),.ddo.act{background:#8b5cf626}.ddo.on{color:#fff;font-weight:600;box-shadow:inset 3px 0 0 var(--hi2)}.ddo:disabled{opacity:.4;cursor:default}.ddo small{margin-left:auto}
+.ddnone{margin:8px 10px;color:var(--mute);font-size:14px}
+.ddo[hidden],.ddnone[hidden],.ddp[hidden]{display:none}
 .sl{font-size:13px;color:var(--mute)}
 .grp{margin-top:30px}.grp h2{display:flex;align-items:baseline;gap:10px;font-size:26px}.grp h2 a{text-decoration:none}.grp h2 a:hover{color:var(--hi2)}.grp h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}.grp .wall{margin-top:14px}
 .team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
@@ -85,7 +98,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
 select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:var(--field);color:var(--chalk);padding:0 10px}
 .head{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
-@media(max-width:760px){.step{grid-template-columns:1fr;gap:0}.steps{padding:10px 12px}.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
 </style>
 </head>
@@ -137,6 +150,15 @@ const seasonTeams = (comp) => (D.seasons.find((s) => s.competition === comp.id &
 const F = { conf: 'football/confederation/uefa', country: '', comp: '' };
 try { Object.assign(F, JSON.parse(localStorage.getItem('sik-filter') || '{}')); } catch (e) {}
 const natTeams = (cid) => D.teams.filter((t) => t.kind === 'national' && t.country === cid && kitOf(t));
+// dropdown with search: options {v, l, sub, n, flag, off}
+function dd(k, label, options) {
+  const cur = options.find((o) => o.v === F[k]) || options[0];
+  const item = (o) => `<button type="button" role="option" class="ddo ${o.v === F[k] ? 'on' : ''}" data-f="${k}" data-v="${esc(o.v)}" data-s="${esc(fold([o.l, o.sub || ''].join(' ')))}" aria-selected="${o.v === F[k]}" ${o.off ? 'disabled' : ''}>${o.flag || ''}<span class="ddl">${esc(o.l)}${o.sub ? `<em>${esc(o.sub)}</em>` : ''}</span>${o.n ? `<small>${o.n}</small>` : o.off ? '<small>soon</small>' : ''}</button>`;
+  return `<div class="dd" data-k="${k}"><span class="sl" id="dl-${k}">${esc(label)}</span>
+    <button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="dl-${k}">${cur.flag || ''}<span class="ddl">${esc(cur.l)}</span>${cur.n ? `<small>${cur.n}</small>` : ''}<i aria-hidden="true"></i></button>
+    <div class="ddp" hidden><input type="search" placeholder="Search ${esc(label.toLowerCase())}…" aria-label="Search ${esc(label.toLowerCase())}" autocomplete="off">
+      <div class="ddlist" role="listbox" aria-labelledby="dl-${k}">${options.map(item).join('')}<p class="ddnone" hidden>No match</p></div></div></div>`;
+}
 function home() {
   const confs = D.confederations;
   if (!CONF[F.conf]) F.conf = 'football/confederation/uefa';
@@ -146,7 +168,6 @@ function home() {
   const comps = D.competitions.filter((c) => F.country ? c.country === F.country : (c.confederation === F.conf && !c.country) || countries.some((x) => x.id === c.country));
   const opts = [...comps.map((c) => [c.id, c.names.en, seasonTeams(c).length]), ...(F.country && natTeams(F.country).length ? [['national', 'National team', natTeams(F.country).length]] : [])];
   if (F.comp && !opts.some(([id]) => id === F.comp)) F.comp = '';
-  const chip = (k, v, label, n, extra = '') => `<button class="chip ${F[k] === v ? 'on' : ''}" data-f="${k}" data-v="${esc(v)}" ${n === 0 ? 'disabled' : ''} aria-pressed="${F[k] === v}">${extra}${esc(label)}${n ? ` <small>${n}</small>` : ''}</button>`;
   const group = (title, teams, h) => `<div class="grp"><h2>${h ? `<a href="#${h}">${esc(title)}</a>` : esc(title)} <small>${teams.length ? `${teams.length} teams` : 'season data coming'}</small></h2>${teams.length ? `<div class="wall">${teams.map(tile).join('')}</div>` : ''}</div>`;
   let walls;
   if (F.comp === 'national') walls = group('National team', natTeams(F.country), countryHash(C[F.country]));
@@ -158,9 +179,9 @@ function home() {
     <h1>Every team's colours, kits and badges</h1>
     <p class="sub">Season ${SEASON}, drawn live from open data. Pick a confederation, country and competition; switch style, parts and kit in the bar above.</p>
     <div class="steps">
-      <div class="step"><span class="sl">Confederation</span><div class="chips">${confs.map((c) => chip('conf', c.id, c.short, D.countries.filter((x) => x.confederation === c.id).length)).join('')}</div></div>
-      <div class="step"><span class="sl">Country</span><div class="chips">${countries.length ? chip('country', '', 'All countries') + countries.map((c) => chip('country', c.id, c.names.en, null, flagImg(c, 'cf'))).join('') : '<span class="note">No countries yet in this confederation.</span>'}</div></div>
-      <div class="step"><span class="sl">Competition</span><div class="chips">${opts.length ? chip('comp', '', 'All') + opts.map(([id, l, n]) => chip('comp', id, l, n || null)).join('') : '<span class="note">No competitions yet.</span>'}</div></div>
+      ${dd('conf', 'Confederation', confs.map((c) => { const n = D.countries.filter((x) => x.confederation === c.id).length; return { v: c.id, l: c.short, sub: c.names.en, n, off: !n }; }))}
+      ${dd('country', 'Country', [{ v: '', l: 'All countries' }, ...countries.map((c) => ({ v: c.id, l: c.names.en, flag: flagImg(c, 'cf'), n: D.teams.filter((t) => t.country === c.id).length }))])}
+      ${dd('comp', 'Competition', [{ v: '', l: 'All competitions' }, ...opts.map(([id, l, n]) => ({ v: id, l, n, sub: id === 'national' ? '' : (COMP[id].country ? C[COMP[id].country].names.en : CONF[COMP[id].confederation].short) }))])}
     </div>
     ${countries.length ? walls : ''}
   </div></section>`;
@@ -246,7 +267,8 @@ document.querySelector('.controls').addEventListener('click', (e) => {
   try { localStorage.setItem('sik-settings', JSON.stringify(S)); } catch (err) {}
   render();
 });
-document.getElementById('app').addEventListener('click', async (e) => {
+const app0 = document.getElementById('app');
+app0.addEventListener('click', async (e) => {
   const f = e.target.closest('[data-f]');
   if (f) {
     F[f.dataset.f] = f.dataset.v;
@@ -258,6 +280,34 @@ document.getElementById('app').addEventListener('click', async (e) => {
   const b = e.target.closest('[data-copy]'); if (!b) return;
   try { await navigator.clipboard.writeText(b.dataset.copy); const t = b.lastChild; if (b.classList.contains('copy')) { b.textContent = 'Copied'; setTimeout(() => (b.textContent = 'Copy'), 1200); } } catch (err) { b.title = 'Copy not allowed here'; }
 });
+// dropdowns: open/close, search, keyboard
+const ddClose = (d) => { if (!d) return; d.querySelector('.ddp').hidden = true; d.querySelector('.ddb').setAttribute('aria-expanded', 'false'); };
+const ddVisible = (d) => [...d.querySelectorAll('.ddo')].filter((o) => !o.hidden && !o.disabled);
+const ddAct = (d, i) => { const v = ddVisible(d); v.forEach((o, j) => o.classList.toggle('act', j === i)); v[i]?.scrollIntoView({ block: 'nearest' }); d.dataset.act = i; };
+app0.addEventListener('click', (e) => {
+  const b = e.target.closest('.ddb'); if (!b) return;
+  const d = b.closest('.dd'), open = b.getAttribute('aria-expanded') === 'true';
+  document.querySelectorAll('.dd').forEach(ddClose);
+  if (open) return;
+  b.setAttribute('aria-expanded', 'true'); const p = d.querySelector('.ddp'); p.hidden = false;
+  const inp = p.querySelector('input'); inp.value = ''; inp.dispatchEvent(new Event('input')); inp.focus();
+  ddAct(d, Math.max(0, ddVisible(d).findIndex((o) => o.classList.contains('on'))));
+});
+app0.addEventListener('input', (e) => {
+  if (!e.target.matches('.ddp input')) return;
+  const d = e.target.closest('.dd'), s = fold(e.target.value.trim()); let n = 0;
+  for (const o of d.querySelectorAll('.ddo')) { o.hidden = !!s && !o.dataset.s.includes(s); if (!o.hidden) n++; }
+  d.querySelector('.ddnone').hidden = n > 0; ddAct(d, 0);
+});
+app0.addEventListener('keydown', (e) => {
+  const d = e.target.closest('.dd'); if (!d) return;
+  if (e.key === 'Escape') { ddClose(d); d.querySelector('.ddb').focus(); return; }
+  if (!e.target.matches('.ddp input')) return;
+  const v = ddVisible(d), i = +d.dataset.act || 0;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); ddAct(d, (i + (e.key === 'ArrowDown' ? 1 : v.length - 1)) % Math.max(v.length, 1)); }
+  if (e.key === 'Enter') { e.preventDefault(); v[i]?.click(); }
+});
+document.addEventListener('click', (e) => { if (!e.target.closest('.dd')) document.querySelectorAll('.dd').forEach(ddClose); });
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
 // search: names in every language and script, aliases, initials, without accents
