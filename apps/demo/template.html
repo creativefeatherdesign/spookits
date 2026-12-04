@@ -57,6 +57,14 @@ header{background:#0b0618e6;backdrop-filter:blur(10px);color:var(--chalk);positi
 .flag{width:48px;height:36px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px #0002;flex:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
 .chip{border:1px solid #ffffff40;border-radius:99px;padding:6px 14px;font-size:14px;text-decoration:none}.chip.off{opacity:.45}.chip.on{background:var(--hi);border-color:var(--hi);color:#fff;font-weight:600}
+button.chip{background:#ffffff08;color:var(--soft);cursor:pointer;min-height:40px;display:inline-flex;align-items:center;gap:7px}
+button.chip:hover:not(:disabled):not(.on){border-color:var(--hi2);color:var(--chalk)}button.chip:focus-visible{outline:2px solid var(--hi2);outline-offset:2px}
+button.chip:disabled{opacity:.35;cursor:default}.chip small{font-size:12px;opacity:.75}
+.cf{width:20px;height:15px;border-radius:2px;object-fit:cover;flex:none}
+.steps{display:grid;gap:4px;margin-top:20px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#0a051799}
+.step{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:12px}.step .chips{margin:4px 0}
+.sl{font-size:13px;color:var(--mute)}
+.grp{margin-top:30px}.grp h2{display:flex;align-items:baseline;gap:10px;font-size:26px}.grp h2 a{text-decoration:none}.grp h2 a:hover{color:var(--hi2)}.grp h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}.grp .wall{margin-top:14px}
 .team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
 .big{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap}.big .kit svg{height:clamp(260px,40vw,420px);width:auto}
 .badges{display:flex;gap:12px}.badges svg{height:110px;width:auto}
@@ -77,7 +85,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
 select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:var(--field);color:var(--chalk);padding:0 10px}
 .head{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
-@media(max-width:760px){.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
+@media(max-width:760px){.step{grid-template-columns:1fr;gap:0}.steps{padding:10px 12px}.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
 </style>
 </head>
@@ -126,19 +134,35 @@ function tile(t) {
 const crumbs = (items) => `<nav class="crumbs wrap" aria-label="Breadcrumb">${items.map(([h, l], i) => i < items.length - 1 ? `<a href="#${h}">${esc(l)}</a> /` : `<span>${esc(l)}</span>`).join(' ')}</nav>`;
 const seasonTeams = (comp) => (D.seasons.find((s) => s.competition === comp.id && s.season === SEASON)?.teams || []).map((id) => TEAM[id]).filter(Boolean);
 
+const F = { conf: 'football/confederation/uefa', country: '', comp: '' };
+try { Object.assign(F, JSON.parse(localStorage.getItem('sik-filter') || '{}')); } catch (e) {}
+const natTeams = (cid) => D.teams.filter((t) => t.kind === 'national' && t.country === cid && kitOf(t));
 function home() {
-  const clubs = D.teams.filter((t) => t.kind === 'club');
+  const confs = D.confederations;
+  if (!CONF[F.conf]) F.conf = 'football/confederation/uefa';
+  const countries = D.countries.filter((c) => c.confederation === F.conf);
+  if (F.country && !countries.some((c) => c.id === F.country)) { F.country = ''; F.comp = ''; }
+  // competitions in scope: the country's, or (all countries) the confederation's own plus every country's
+  const comps = D.competitions.filter((c) => F.country ? c.country === F.country : (c.confederation === F.conf && !c.country) || countries.some((x) => x.id === c.country));
+  const opts = [...comps.map((c) => [c.id, c.names.en, seasonTeams(c).length]), ...(F.country && natTeams(F.country).length ? [['national', 'National team', natTeams(F.country).length]] : [])];
+  if (F.comp && !opts.some(([id]) => id === F.comp)) F.comp = '';
+  const chip = (k, v, label, n, extra = '') => `<button class="chip ${F[k] === v ? 'on' : ''}" data-f="${k}" data-v="${esc(v)}" ${n === 0 ? 'disabled' : ''} aria-pressed="${F[k] === v}">${extra}${esc(label)}${n ? ` <small>${n}</small>` : ''}</button>`;
+  const group = (title, teams, h) => `<div class="grp"><h2>${h ? `<a href="#${h}">${esc(title)}</a>` : esc(title)} <small>${teams.length ? `${teams.length} teams` : 'season data coming'}</small></h2>${teams.length ? `<div class="wall">${teams.map(tile).join('')}</div>` : ''}</div>`;
+  let walls;
+  if (F.comp === 'national') walls = group('National team', natTeams(F.country), countryHash(C[F.country]));
+  else if (F.comp) walls = group(COMP[F.comp].names.en, seasonTeams(COMP[F.comp]), compHash(COMP[F.comp]));
+  else walls = comps.map((c) => group(c.names.en + (c.country && !F.country ? ` · ${C[c.country].names.en}` : ''), seasonTeams(c), compHash(c))).join('')
+    + (F.country ? (natTeams(F.country).length ? group('National team', natTeams(F.country), countryHash(C[F.country])) : '') : (() => { const n = countries.flatMap((c) => natTeams(c.id)); return n.length ? group('National teams', n) : ''; })());
   return crumbs([['', 'Football']]) + `
   <section class="stage"><div class="wrap">
     <h1>Every team's colours, kits and badges</h1>
-    <p class="sub">${clubs.length} clubs and ${D.teams.filter((t) => t.kind === 'national' && kitOf(t)).length} national teams, season ${SEASON}, drawn live from open data. Switch style, parts and kit in the bar above.</p>
-    <div class="chips">${D.confederations.map((c) => { const n = D.countries.filter((x) => x.confederation === c.id).length; return `<span class="chip ${n ? 'on' : 'off'}">${esc(c.short)}${n ? ` · ${n}` : ''}</span>`; }).join('')}</div>
-    <div class="wall">${clubs.map(tile).join('')}</div>
-  </div></section>
-  <section class="band"><div class="wrap"><h2>Countries</h2><p class="note">UEFA so far; other confederations come next.</p>
-    <div class="grid">${D.countries.map((c) => `<a class="card" href="#${countryHash(c)}">${flagImg(c)}<div><h3>${esc(c.names.en)}</h3><p>${esc(CONF[c.confederation].short)} · ${D.competitions.filter((x) => x.country === c.id).length} competition · ${D.teams.filter((t) => t.country === c.id).length} teams</p></div></a>`).join('')}</div>
-    <h2 style="margin-top:28px">Competitions</h2>
-    <div class="grid" style="margin-top:12px">${D.competitions.map((c) => compCard(c)).join('')}</div>
+    <p class="sub">Season ${SEASON}, drawn live from open data. Pick a confederation, country and competition; switch style, parts and kit in the bar above.</p>
+    <div class="steps">
+      <div class="step"><span class="sl">Confederation</span><div class="chips">${confs.map((c) => chip('conf', c.id, c.short, D.countries.filter((x) => x.confederation === c.id).length)).join('')}</div></div>
+      <div class="step"><span class="sl">Country</span><div class="chips">${countries.length ? chip('country', '', 'All countries') + countries.map((c) => chip('country', c.id, c.names.en, null, flagImg(c, 'cf'))).join('') : '<span class="note">No countries yet in this confederation.</span>'}</div></div>
+      <div class="step"><span class="sl">Competition</span><div class="chips">${opts.length ? chip('comp', '', 'All') + opts.map(([id, l, n]) => chip('comp', id, l, n || null)).join('') : '<span class="note">No competitions yet.</span>'}</div></div>
+    </div>
+    ${countries.length ? walls : ''}
   </div></section>`;
 }
 function compCard(c) {
@@ -223,6 +247,14 @@ document.querySelector('.controls').addEventListener('click', (e) => {
   render();
 });
 document.getElementById('app').addEventListener('click', async (e) => {
+  const f = e.target.closest('[data-f]');
+  if (f) {
+    F[f.dataset.f] = f.dataset.v;
+    if (f.dataset.f === 'conf') { F.country = ''; F.comp = ''; }
+    if (f.dataset.f === 'country') F.comp = '';
+    try { localStorage.setItem('sik-filter', JSON.stringify(F)); } catch (err) {}
+    render(); return;
+  }
   const b = e.target.closest('[data-copy]'); if (!b) return;
   try { await navigator.clipboard.writeText(b.dataset.copy); const t = b.lastChild; if (b.classList.contains('copy')) { b.textContent = 'Copied'; setTimeout(() => (b.textContent = 'Copy'), 1200); } } catch (err) { b.title = 'Copy not allowed here'; }
 });
