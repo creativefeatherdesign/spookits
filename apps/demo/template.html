@@ -8,74 +8,73 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 /* VOICE: a working kit room — confident, sporty, precise; a tool first.
-   IDEA: the kit-room wall / sticker album: every team hung on a pitch-green stage.
+   IDEA: the kit-room wall / sticker album: every team hung on a night-violet stage.
    PICTURE: the live kit wall, rendered from data, toggled by style, parts and kit.
-   COLOUR and TYPE: pitch green stage, chalk white, floodlight yellow accent; Barlow Condensed (stadium signage) + Inter.
+   COLOUR and TYPE: near-black violet ground, violet accent with white text, magenta/violet glow; Barlow Condensed (stadium signage) + Inter.
    LAYOUT: sticky control bar; breadcrumbs; stage band full width; details in calm columns below. */
-:root{color-scheme:light dark;--bg:light-dark(#f3f2ec,#0c1712);--ink:light-dark(#10231a,#e9efe9);--mute:light-dark(#5b6b62,#9db0a5);
---line:light-dark(#d9d8cf,#1f3329);--card:light-dark(#ffffff,#122119);--pitch:#0f3b2a;--pitch2:#134733;--chalk:#f4f6f1;--hi:#f5d300}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0b0618;--ink:#ece8ff;--mute:#a49bc4;
+--line:#2a1d4d;--card:#140b2b;--pitch:#12082c;--pitch2:#3b1585;--glow:#c03ad8;--chalk:#f4f1ff;--hi:#6d28ef;--hi2:#8b5cf6;--field:#0f0726;--soft:#c9bfee}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:radial-gradient(90% 60% at 50% 0%,#1c0d40,transparent 70%) no-repeat var(--bg);min-height:100vh;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.disp{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,5vw,52px)}h2{font-size:28px}h3{font-size:20px}
 a{color:inherit}
 button,select,input{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-header{background:var(--pitch);color:var(--chalk);position:sticky;top:0;z-index:5;border-bottom:3px solid var(--hi)}
+header{background:#0b0618e6;backdrop-filter:blur(10px);color:var(--chalk);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);box-shadow:0 1px 0 #6d28ef33}
 .bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
 .brand b{font:700 24px/1 "Barlow Condensed",sans-serif}
-.tag{font-size:12px;border:1px solid #ffffff55;border-radius:99px;padding:2px 8px;color:#d6e3db}
-.sports{display:flex;gap:4px}.sports span{font-size:14px;padding:6px 10px;border-radius:8px;color:#9fb7a9}.sports .on{background:#ffffff1c;color:var(--chalk);font-weight:600}
+.tag{font-size:12px;border:1px solid #ffffff55;border-radius:99px;padding:2px 8px;color:var(--soft)}
+.sports{display:flex;gap:4px}.sports span{font-size:14px;padding:6px 10px;border-radius:8px;color:var(--mute)}.sports .on{background:#ffffff1c;color:var(--chalk);font-weight:600}
 .search{position:relative;flex:1 1 240px;max-width:380px}
-.search input{width:100%;height:44px;border-radius:10px;border:1px solid #ffffff33;background:#0a2b1e;color:var(--chalk);padding:0 14px;font-size:16px}
+.search input{width:100%;height:44px;border-radius:10px;border:1px solid #ffffff33;background:var(--field);color:var(--chalk);padding:0 14px;font-size:16px}
 .search input:focus{outline:2px solid var(--hi);outline-offset:1px}
 .results{position:absolute;left:0;right:0;top:48px;background:var(--card);color:var(--ink);border-radius:12px;box-shadow:0 12px 32px #0006;overflow:hidden;display:none}
-.results a{display:flex;gap:10px;align-items:center;padding:8px 12px;text-decoration:none;min-height:44px}.results a:hover,.results a.act{background:light-dark(#eef3ef,#1a2e24)}
+.results a{display:flex;gap:10px;align-items:center;padding:8px 12px;text-decoration:none;min-height:44px}.results a:hover,.results a.act{background:#221447}
 .results small{color:var(--mute);margin-left:auto}
 .controls{display:flex;flex-wrap:wrap;gap:8px 16px;padding:0 0 10px}
-.seg{display:inline-flex;background:#0a2b1e;border-radius:10px;padding:3px}
-.seg button{border:0;background:none;color:#b9cdc1;padding:0 12px;height:36px;border-radius:8px;cursor:pointer;font-size:14px}
-.seg button[aria-pressed=true]{background:var(--hi);color:#10231a;font-weight:600}
+.seg{display:inline-flex;background:var(--field);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;color:var(--soft);padding:0 12px;height:36px;border-radius:8px;cursor:pointer;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--hi);color:#fff;font-weight:600;box-shadow:0 0 18px #6d28ef66}
 .seg button:focus-visible{outline:2px solid var(--chalk)}
-.seg-l{font-size:12px;color:#9fb7a9;align-self:center;margin-right:-8px}
+.seg-l{font-size:12px;color:var(--mute);align-self:center;margin-right:-8px}
 .crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--mute);padding-top:16px;padding-bottom:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .stage{background:radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch));color:var(--chalk);padding:clamp(20px,3vw,40px) 0 clamp(24px,3vw,44px);
-  background-image:repeating-linear-gradient(90deg,#ffffff06 0 80px,transparent 80px 160px),radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch))}
-.stage .sub{color:#b9cdc1;max-width:62ch;margin:8px 0 0}
+  background-image:radial-gradient(45% 60% at 85% 10%,#c03ad833,transparent 70%),radial-gradient(60% 80% at 15% 100%,#6d28ef40,transparent 70%),repeating-radial-gradient(140% 90% at 50% 120%,#a78bfa0a 0 1px,transparent 1px 14px),radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch))}
+.stage .sub{color:var(--soft);max-width:62ch;margin:8px 0 0}
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:22px}
 .tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;padding:12px 8px 10px;border-radius:14px;background:#ffffff0d;transition:background .15s,transform .15s}
-.tile:hover,.tile:focus-visible{background:#ffffff1f;transform:translateY(-2px);outline:none}
+.tile:hover,.tile:focus-visible{background:#8b5cf626;box-shadow:0 0 0 1px #8b5cf666,0 8px 28px #6d28ef40;transform:translateY(-2px);outline:none}
 .tile .k{height:150px;display:flex;align-items:flex-end;justify-content:center}.tile .k svg{height:150px;width:auto;max-width:100%}
 .tile .n{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px;text-align:center}.tile .n svg{flex:none}
-.dot{width:7px;height:7px;border-radius:50%;background:#f0a23b;flex:none}.dot.ok{background:#4cd486}
+.dot{width:7px;height:7px;border-radius:50%;background:#f0a23b;flex:none}.dot.ok{background:#3ddc97}
 .band{padding:clamp(24px,3vw,44px) 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;display:flex;gap:14px;align-items:center;min-height:76px}
-.card:hover{border-color:var(--mute)}.card p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.card:hover{border-color:var(--hi2);box-shadow:0 0 24px #6d28ef33}.card p{margin:2px 0 0;color:var(--mute);font-size:14px}
 .flag{width:48px;height:36px;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px #0002;flex:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
-.chip{border:1px solid #ffffff40;border-radius:99px;padding:6px 14px;font-size:14px;text-decoration:none}.chip.off{opacity:.45}.chip.on{background:var(--chalk);color:var(--pitch);font-weight:600}
+.chip{border:1px solid #ffffff40;border-radius:99px;padding:6px 14px;font-size:14px;text-decoration:none}.chip.off{opacity:.45}.chip.on{background:var(--hi);border-color:var(--hi);color:#fff;font-weight:600}
 .team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
 .big{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap}.big .kit svg{height:clamp(260px,40vw,420px);width:auto}
 .badges{display:flex;gap:12px}.badges svg{height:110px;width:auto}
-.names{color:#b9cdc1;margin:6px 0 0}
+.names{color:var(--soft);margin:6px 0 0}
 .sw{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .sw button{display:flex;align-items:center;gap:8px;border:1px solid #ffffff33;background:#ffffff10;border-radius:10px;padding:0 12px 0 6px;height:44px;cursor:pointer;color:var(--chalk);font-size:14px}
 .sw i{width:30px;height:30px;border-radius:7px;box-shadow:inset 0 0 0 1px #0003}
-.status{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin-top:14px;color:#d6e3db}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin-top:14px;color:var(--soft)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .use{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.row{display:flex;gap:8px;align-items:center;margin:10px 0 0}.row code{flex:1;background:light-dark(#f1f2ed,#0c1712);border-radius:8px;padding:9px 10px;font-size:13px}
-.copy{border:1px solid var(--line);background:none;border-radius:8px;height:40px;padding:0 12px;cursor:pointer;font-size:13px}
+.row{display:flex;gap:8px;align-items:center;margin:10px 0 0}.row code{flex:1;background:var(--field);border-radius:8px;padding:9px 10px;font-size:13px}
+.copy{border:1px solid var(--hi2);background:#6d28ef22;border-radius:8px;height:40px;padding:0 12px;cursor:pointer;font-size:13px}
 .lbl{font-size:13px;color:var(--mute);margin-top:14px}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:12px 0 0;font-size:15px}dt{color:var(--mute)}dd{margin:0}
-pre{background:light-dark(#f1f2ed,#0c1712);border-radius:10px;padding:12px;font-size:12.5px;max-height:320px;overflow:auto}
+pre{background:var(--field);border-radius:10px;padding:12px;font-size:12.5px;max-height:320px;overflow:auto}
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 .note{font-size:13px;color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--mute)}
-select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:#0a2b1e;color:var(--chalk);padding:0 10px}
+select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:var(--field);color:var(--chalk);padding:0 10px}
 .head{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
 @media(max-width:760px){.team{grid-template-columns:1fr}.wall{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}.tile .k{height:120px}.tile .k svg{height:120px}.brand .tag{display:none}header{position:static}.seg-l,.sports{display:none}.controls{gap:8px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
@@ -144,7 +143,7 @@ function home() {
 function compCard(c) {
   const n = seasonTeams(c).length;
   const where = c.country ? C[c.country].names.en : CONF[c.confederation].short;
-  return `<a class="card" href="#${compHash(c)}">${c.country ? flagImg(C[c.country]) : '<span class="flag" style="background:#0e1e5b"></span>'}<div><h3>${esc(c.names.en)}</h3><p>${esc(where)} · ${n ? `${n} teams in ${SEASON}` : 'season data coming'}</p></div></a>`;
+  return `<a class="card" href="#${compHash(c)}">${c.country ? flagImg(C[c.country]) : '<span class="flag" style="background:#3b1585"></span>'}<div><h3>${esc(c.names.en)}</h3><p>${esc(where)} · ${n ? `${n} teams in ${SEASON}` : 'season data coming'}</p></div></a>`;
 }
 function country(cc) {
   const c = C['football/country/' + cc]; if (!c) return notFound();
@@ -163,7 +162,7 @@ function competition(h) {
   const parent = c.country ? [countryHash(C[c.country]), C[c.country].names.en] : ['', CONF[c.confederation].short];
   return crumbs([['', 'Football'], parent, [compHash(c), c.names.en]]) + `
   <section class="stage"><div class="wrap"><div class="head">${c.country ? flagImg(C[c.country]) : ''}<h1>${esc(c.names.en)}</h1>
-    <label class="note" style="color:#b9cdc1">Season <select aria-label="Season"><option>${SEASON}</option></select></label></div>
+    <label class="note" style="color:var(--soft)">Season <select aria-label="Season"><option>${SEASON}</option></select></label></div>
     <p class="sub">${teams.length ? `${teams.length} teams. Membership is stored per season, so promoted and relegated clubs move automatically.` : 'No season data yet: this competition is in the hierarchy so clubs can link to it.'}</p>
     <div class="wall">${teams.map(tile).join('')}</div>
   </div></section>`;
