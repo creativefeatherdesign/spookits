@@ -1,0 +1,27 @@
+id: football/club/deu/rb-leipzig
+country: football/country/deu
+names:
+  en: RB Leipzig
+short: RB Leipzig
+city: Leipzig
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: RL
+teams:
+- id: football/team/deu/rb-leipzig
+  category: men
+  names:
+    en: RB Leipzig
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RB_Leipzig
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

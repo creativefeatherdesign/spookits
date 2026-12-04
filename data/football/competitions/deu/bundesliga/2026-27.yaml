@@ -1,0 +1,31 @@
+id: football/season/deu-bundesliga-2026-27
+competition: football/competition/deu/bundesliga
+season: 2026-27
+start: '2026-08-28'
+end: '2027-05-22'
+teams:
+- football/team/deu/augsburg
+- football/team/deu/union-berlin
+- football/team/deu/werder-bremen
+- football/team/deu/borussia-dortmund
+- football/team/deu/elversberg
+- football/team/deu/eintracht-frankfurt
+- football/team/deu/freiburg
+- football/team/deu/hamburger-sv
+- football/team/deu/hoffenheim
+- football/team/deu/koln
+- football/team/deu/rb-leipzig
+- football/team/deu/bayer-leverkusen
+- football/team/deu/mainz-05
+- football/team/deu/borussia-monchengladbach
+- football/team/deu/bayern-munich
+- football/team/deu/paderborn
+- football/team/deu/schalke-04
+- football/team/deu/stuttgart
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Bundesliga Wikipedia article. bundesliga.com
+    refused automated access, so the official list was not checked.

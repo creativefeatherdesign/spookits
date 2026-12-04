@@ -1,0 +1,27 @@
+id: football/club/deu/augsburg
+country: football/country/deu
+names:
+  en: FC Augsburg
+short: FC Augsburg
+city: Augsburg
+colours:
+  primary: '#EDE6DC'
+  secondary: '#680F00'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#EDE6DC'
+  initials: FA
+teams:
+- id: football/team/deu/augsburg
+  category: men
+  names:
+    en: FC Augsburg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Augsburg
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

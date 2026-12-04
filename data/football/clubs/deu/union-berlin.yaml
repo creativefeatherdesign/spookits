@@ -1,0 +1,27 @@
+id: football/club/deu/union-berlin
+country: football/country/deu
+names:
+  en: Union Berlin
+short: Union Berlin
+city: Berlin
+colours:
+  primary: '#FF0000'
+  secondary: '#444444'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: UB
+teams:
+- id: football/team/deu/union-berlin
+  category: men
+  names:
+    en: Union Berlin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_Union_Berlin
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

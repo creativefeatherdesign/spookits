@@ -1,0 +1,27 @@
+id: football/club/deu/borussia-dortmund
+country: football/country/deu
+names:
+  en: Borussia Dortmund
+short: Borussia Dortmund
+city: Dortmund
+colours:
+  primary: '#FFE300'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFE300'
+  initials: BD
+teams:
+- id: football/team/deu/borussia-dortmund
+  category: men
+  names:
+    en: Borussia Dortmund
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Borussia_Dortmund
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

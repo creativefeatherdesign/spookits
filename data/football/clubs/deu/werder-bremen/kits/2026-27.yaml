@@ -1,0 +1,39 @@
+team: football/team/deu/werder-bremen
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#009A59'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#009A59'
+  away:
+    shirt:
+      colour: '#004432'
+    shorts:
+      colour: '#004432'
+    socks:
+      colour: '#004432'
+  third:
+    shirt:
+      colour: '#FF7070'
+    shorts:
+      colour: '#006F6F'
+    socks:
+      colour: '#FF7070'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SV_Werder_Bremen
+  note: Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    All three kits from the Wikipedia infobox only. A Footy Headlines leak (footyheadlines.com/2026/05/bremen-26-27-away-kit.html)
+    shows an all-white away kit, which disagrees with the infobox; not confirmed by
+    the club.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

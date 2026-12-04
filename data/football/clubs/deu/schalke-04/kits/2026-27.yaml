@@ -1,0 +1,32 @@
+team: football/team/deu/schalke-04
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000DD'
+  third:
+    shirt:
+      colour: '#ABFF00'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#ABFF00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Schalke_04
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home royal blue with a darker geometric graphic (not drawn), white shorts and
+    blue socks. Third bright green with tonal pinstripes (not drawn) and white and
+    royal blue trim. Away left out: only a leak, and the infobox gives no colours.
+    Footy Headlines: https://www.footyheadlines.com/2025/10/schalke-26-27-home-kit.html
+    ; https://www.footyheadlines.com/5490878292/schalke-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/2025/11/schalke-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

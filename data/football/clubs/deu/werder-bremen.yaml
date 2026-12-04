@@ -1,0 +1,27 @@
+id: football/club/deu/werder-bremen
+country: football/country/deu
+names:
+  en: Werder Bremen
+short: Werder Bremen
+city: Bremen
+colours:
+  primary: '#009A59'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#009A59'
+  initials: WB
+teams:
+- id: football/team/deu/werder-bremen
+  category: men
+  names:
+    en: Werder Bremen
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SV_Werder_Bremen
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

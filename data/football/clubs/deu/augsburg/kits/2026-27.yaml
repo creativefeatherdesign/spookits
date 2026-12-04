@@ -1,0 +1,38 @@
+team: football/team/deu/augsburg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#EDE6DC'
+    shorts:
+      colour: '#680F00'
+    socks:
+      colour: '#EDE6DC'
+  away:
+    shirt:
+      colour: '#016C76'
+    shorts:
+      colour: '#016C76'
+    socks:
+      colour: '#016C76'
+  third:
+    shirt:
+      colour: '#5C111B'
+    shorts:
+      colour: '#5C111B'
+    socks:
+      colour: '#5C111B'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Augsburg
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home cream with an all-over dark red and green marble pattern (not drawn). Away
+    petrol green. Third: maroon shorts and socks (Footy Headlines). Footy Headlines:
+    https://www.footyheadlines.com/9499145467/giveaway-fc-augsburg-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/7968678947/green-gold-augsburg-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/9172276340/fc-augsburg-26-27-third-kit-debuted.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

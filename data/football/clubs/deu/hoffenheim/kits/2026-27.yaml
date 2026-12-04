@@ -1,0 +1,39 @@
+team: football/team/deu/hoffenheim
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#E0D9CC'
+    shorts:
+      colour: '#E0D9CC'
+    socks:
+      colour: '#E0D9CC'
+  third:
+    shirt:
+      colour: '#B7B5E8'
+    shorts:
+      colour: '#6D66AC'
+    socks:
+      colour: '#B7B5E8'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home blue with white shoulders and raglan sleeves. Away off-white with dark blue
+    details. Third two shades of lilac in a wide central band and fine lines (not
+    drawn), purple shorts, light purple socks. Footy Headlines: https://www.footyheadlines.com/2026/07/hoffenheim-26-27-kits.html
+    ; https://www.footyheadlines.com/6380712264/no-more-joma-macron-hoffenheim-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

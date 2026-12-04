@@ -1,0 +1,42 @@
+team: football/team/deu/hamburger-sv
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#0000FF'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#000066'
+      pattern: stripes
+      patternColour: '#FF0000'
+      sleeves: '#FF0000'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Hamburger_SV
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home near-white ("Blue Tint"), red shorts, blue socks. Away royal blue with white
+    polo collar. Third red and dark navy vertical stripes with red sleeves, blue shorts
+    and socks (Footy Headlines; the infobox lists black third shorts). Footy Headlines:
+    https://www.footyheadlines.com/2025/09/hamburg-2026-27-home-kit.html ; https://www.footyheadlines.com/2026/01/new-hamburg-26-27-away-kit.html
+    ; https://www.footyheadlines.com/2026/01/adidas-hamburg-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

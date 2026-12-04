@@ -1,0 +1,28 @@
+id: football/club/deu/freiburg
+country: football/country/deu
+names:
+  en: SC Freiburg
+short: SC Freiburg
+city: Freiburg im Breisgau
+colours:
+  primary: '#FE0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#FE0000'
+  - '#FFFFFF'
+  initials: SF
+teams:
+- id: football/team/deu/freiburg
+  category: men
+  names:
+    en: SC Freiburg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Freiburg
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

@@ -1,0 +1,38 @@
+team: football/team/deu/union-berlin
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#444444'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FFF4D1'
+    shorts:
+      colour: '#FFF4D1'
+    socks:
+      colour: '#FFF4D1'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_Union_Berlin
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home red with white details. Away dark grey with subtle tonal pinstripes (not
+    drawn), black shorts and socks. Third off-white/cream with a light gold graphic
+    (not drawn); Footy Headlines describes it as cream, so the infobox cream sock
+    value is used for the whole kit, not its yellow body value. Footy Headlines: https://www.footyheadlines.com/2026/04/union-berlin-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2025/09/union-berlin-26-27-away-kit.html ; https://www.footyheadlines.com/2004036900/union-berlin-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

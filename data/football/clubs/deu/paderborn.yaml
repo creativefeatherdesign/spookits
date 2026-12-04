@@ -1,0 +1,27 @@
+id: football/club/deu/paderborn
+country: football/country/deu
+names:
+  en: SC Paderborn
+short: SC Paderborn
+city: Paderborn
+colours:
+  primary: '#000000'
+  secondary: '#FF0000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: SP
+teams:
+- id: football/team/deu/paderborn
+  category: men
+  names:
+    en: SC Paderborn
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Paderborn_07
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

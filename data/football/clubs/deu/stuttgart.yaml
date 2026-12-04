@@ -1,0 +1,27 @@
+id: football/club/deu/stuttgart
+country: football/country/deu
+names:
+  en: VfB Stuttgart
+short: VfB Stuttgart
+city: Stuttgart
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: VS
+teams:
+- id: football/team/deu/stuttgart
+  category: men
+  names:
+    en: VfB Stuttgart
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/VfB_Stuttgart
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

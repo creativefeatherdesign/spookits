@@ -1,0 +1,40 @@
+team: football/team/deu/bayer-leverkusen
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      sleeves: '#E32221'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#D8E6E5'
+    shorts:
+      colour: '#587185'
+    socks:
+      colour: '#587185'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bayer_04_Leverkusen
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home black with two thick red stripes (not drawn) and red lower sleeves, black
+    shorts and socks; sleeve red approximate. Away light "Terrarium" with teal graphics
+    (not drawn). Third white with black and red details, white shorts and socks (Footy
+    Headlines; not in the infobox). Footy Headlines: https://www.footyheadlines.com/2026/06/bayer-26-27-home-kit.html
+    ; https://www.footyheadlines.com/3085184246/bayer-leverkusen-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/8964839622/bayer-leverkusen-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

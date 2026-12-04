@@ -1,0 +1,34 @@
+team: football/team/deu/rb-leipzig
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RB_Leipzig
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home white with red fading dotted pinstripes. Away red with navy and yellow collar
+    and cuffs. Third (deep navy with a graphic) left out: the infobox gives no colours.
+    Footy Headlines: https://www.footyheadlines.com/2026/04/rb-leipzig-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/05/puma-rb-leipzig-26-27-away-kit.html ;
+    https://www.footyheadlines.com/5644461289/rb-leipzig-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

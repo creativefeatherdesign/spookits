@@ -1,0 +1,35 @@
+team: football/team/deu/eintracht-frankfurt
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#D21F27'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Eintracht_Frankfurt
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home black and red stripes in several shades ("barcode"), black shorts and socks
+    (Footy Headlines; red measured from the infobox pattern image). Away from the
+    infobox only: the Footy Headlines away article has no description. Third (muted
+    grey, Bembel pattern) left out: the infobox gives no colours. Footy Headlines:
+    https://www.footyheadlines.com/2026/01/eintracht-frankfurt-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2495457178/eintracht-frankfurt-26-27-away-kit-teased-spotted-for-sale.html
+    ; https://www.footyheadlines.com/2026/04/frankfurt-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

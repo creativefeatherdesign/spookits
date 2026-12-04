@@ -1,0 +1,39 @@
+team: football/team/deu/stuttgart
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#D2A564'
+    shorts:
+      colour: '#D2A564'
+    socks:
+      colour: '#D2A564'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/VfB_Stuttgart
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home white with the red chest band (Brustring, not drawn) and red gradient sleeves.
+    Away red with the white chest band (not drawn). Third from the infobox only. Footy
+    Headlines: https://www.footyheadlines.com/2026/06/stuttgart-26-27-home-kit.html
+    ; https://www.footyheadlines.com/0458766832/vfb-stuttgart-26-27-away-kit-released-classic-retro-jako-logo.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

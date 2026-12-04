@@ -1,0 +1,27 @@
+id: football/club/deu/hoffenheim
+country: football/country/deu
+names:
+  en: TSG Hoffenheim
+short: TSG Hoffenheim
+city: Sinsheim
+colours:
+  primary: '#0000FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FF'
+  initials: TH
+teams:
+- id: football/team/deu/hoffenheim
+  category: men
+  names:
+    en: TSG Hoffenheim
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/TSG_1899_Hoffenheim
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

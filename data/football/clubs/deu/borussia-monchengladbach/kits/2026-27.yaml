@@ -1,0 +1,31 @@
+team: football/team/deu/borussia-monchengladbach
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home white with a green diagonal graphic (not drawn). Away black with gold and
+    green details. Third left out: Footy Headlines shows light blue-turquoise, but
+    the infobox lists black, so the colours are not settled. Footy Headlines: https://www.footyheadlines.com/2026/05/new-gladbach-26-27-home-away-third-kits.html
+    ; https://www.footyheadlines.com/1014536444/gladbach-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

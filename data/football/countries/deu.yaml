@@ -1,0 +1,6 @@
+id: football/country/deu
+iso: de
+names:
+  en: Germany
+continent: europe
+confederation: football/confederation/uefa

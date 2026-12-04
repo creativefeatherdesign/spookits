@@ -1,0 +1,28 @@
+id: football/club/deu/eintracht-frankfurt
+country: football/country/deu
+names:
+  en: Eintracht Frankfurt
+short: Eintracht Frankfurt
+city: Frankfurt
+colours:
+  primary: '#000000'
+  secondary: '#D21F27'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#D21F27'
+  initials: EF
+teams:
+- id: football/team/deu/eintracht-frankfurt
+  category: men
+  names:
+    en: Eintracht Frankfurt
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Eintracht_Frankfurt
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

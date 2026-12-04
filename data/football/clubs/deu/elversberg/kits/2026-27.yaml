@@ -1,0 +1,41 @@
+team: football/team/deu/elversberg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: quartered
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SV_Elversberg
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home black and white quarters (read from the infobox pattern image). Away black
+    with gold diagonal lines (not drawn). Third bright red-orange with a halftone
+    pattern (not drawn); the infobox gives only red shorts and socks, so the shirt
+    shade is approximate. Footy Headlines: https://www.footyheadlines.com/5626094754/sv-elversberg-26-27-bundesliga-home-kit-released.html
+    ; https://www.footyheadlines.com/0069237528/sv-elversberg-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0056773451/sv-elversberg-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

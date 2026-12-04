@@ -1,0 +1,38 @@
+team: football/team/deu/borussia-dortmund
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE300'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#843DAF'
+    shorts:
+      colour: '#843DAF'
+    socks:
+      colour: '#843DAF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Borussia_Dortmund
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home solid yellow, black shorts and socks (infobox and its pattern image; the
+    Footy Headlines home article covers the cup kit with pinstripes, not drawn here).
+    Away dark anthracite and black with a tonal pattern (not drawn). Third neon purple.
+    Footy Headlines: https://www.footyheadlines.com/2025/11/dortmund-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/03/bvb-26-27-away-kit.html ; https://www.footyheadlines.com/2025/12/dortmund-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

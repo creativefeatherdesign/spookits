@@ -1,0 +1,27 @@
+id: football/club/deu/elversberg
+country: football/country/deu
+names:
+  en: SV Elversberg
+short: SV Elversberg
+city: Spiesen-Elversberg
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: SE
+teams:
+- id: football/team/deu/elversberg
+  category: men
+  names:
+    en: SV Elversberg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SV_Elversberg
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

@@ -1,0 +1,41 @@
+team: football/team/deu/koln
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FF0000'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home white with red and black trim; the engineered horizontal stripes Footy Headlines
+    mentions are not visible in the infobox image and are not drawn. Away red with
+    white pinstripes. Third navy with a red and white diagonal brushstroke (not drawn).
+    Footy Headlines: https://www.footyheadlines.com/2025/09/koln-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/01/koln-26-27-awaya-kit.html ; https://www.footyheadlines.com/2026/01/new-adidas-koln-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

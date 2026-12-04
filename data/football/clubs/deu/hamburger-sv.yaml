@@ -1,0 +1,27 @@
+id: football/club/deu/hamburger-sv
+country: football/country/deu
+names:
+  en: Hamburger SV
+short: Hamburger SV
+city: Hamburg
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: HS
+teams:
+- id: football/team/deu/hamburger-sv
+  category: men
+  names:
+    en: Hamburger SV
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Hamburger_SV
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

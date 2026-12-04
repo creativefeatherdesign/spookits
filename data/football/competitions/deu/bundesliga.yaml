@@ -1,0 +1,10 @@
+id: football/competition/deu/bundesliga
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/deu
+names:
+  en: Bundesliga
+  de: Bundesliga
+short: Bundesliga

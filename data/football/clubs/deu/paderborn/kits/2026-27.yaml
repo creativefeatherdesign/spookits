@@ -1,0 +1,39 @@
+team: football/team/deu/paderborn
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#BAD6E6'
+    shorts:
+      colour: '#BAD6E6'
+    socks:
+      colour: '#BAD6E6'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Paderborn_07
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home black with a tonal pattern (infobox image; no Footy Headlines article). Away
+    red with gold accents (not drawn). Third turquoise with a peacock graphic and
+    navy accents, matching shorts and socks; infobox value is a light blue, so the
+    shade is approximate. Footy Headlines: https://www.footyheadlines.com/0313956307/paderborn-26-27-bundesliga-away-kit-released.html
+    ; https://www.footyheadlines.com/0137145322/sc-paderborn-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

@@ -1,0 +1,42 @@
+team: football/team/deu/freiburg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FE0000'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+      sleeves: '#FE0000'
+    shorts:
+      colour: '#FE0000'
+    socks:
+      colour: '#FE0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#FE0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Freiburg
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home red and white vertical stripes with red raglan sleeves. Away white with thin
+    red pinstripes (Footy Headlines; the infobox gives no away colours, so white shorts
+    and socks are assumed). Third black-to-burgundy gradient (not drawn). Footy Headlines:
+    https://www.footyheadlines.com/2026/07/freiburg-26-27-home-third-kits.html ; https://www.footyheadlines.com/3647287871/freiburg-26-27-away-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

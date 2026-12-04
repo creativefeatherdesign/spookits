@@ -1,0 +1,27 @@
+id: football/club/deu/koln
+country: football/country/deu
+names:
+  en: 1. FC Köln
+short: 1. FC Köln
+city: Cologne
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: FK
+teams:
+- id: football/team/deu/koln
+  category: men
+  names:
+    en: 1. FC Köln
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.

@@ -1,0 +1,37 @@
+team: football/team/deu/bayern-munich
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000F5A'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#13003B'
+    shorts:
+      colour: '#13003B'
+    socks:
+      colour: '#13003B'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Bayern_Munich
+  note: 'Colours from the Wikipedia kit infobox (hex parameters), so shades are approximate.
+    Home red with darker tonal pinstripes (not drawn) and gold collar and cuffs. Away
+    white with navy and red. Third navy-purple with navy-purple shorts and dark navy
+    socks. Footy Headlines: https://www.footyheadlines.com/2025/07/new-bayern-munchen-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2025/08/bayern-26-27-away-kit.html ; https://www.footyheadlines.com/2025/08/bayern-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

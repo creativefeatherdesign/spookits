@@ -1,0 +1,27 @@
+id: football/club/deu/bayer-leverkusen
+country: football/country/deu
+names:
+  en: Bayer Leverkusen
+short: Bayer Leverkusen
+city: Leverkusen
+colours:
+  primary: '#000000'
+  secondary: '#E32221'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: BL
+teams:
+- id: football/team/deu/bayer-leverkusen
+  category: men
+  names:
+    en: Bayer Leverkusen
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bayer_04_Leverkusen
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from Wikipedia; club colours follow the sourced 2026-27 home
+    kit. Badge initials are generic, built from the name.
