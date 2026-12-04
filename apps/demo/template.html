@@ -13,9 +13,9 @@
    COLOUR and TYPE: near-black violet ground, violet accent with white text, magenta/violet glow; Barlow Condensed (stadium signage) + Inter.
    LAYOUT: sticky control bar; breadcrumbs; stage band full width; details in calm columns below. */
 :root{color-scheme:dark;--bg:#0b0618;--ink:#ece8ff;--mute:#a49bc4;
---line:#2a1d4d;--card:#140b2b;--pitch:#12082c;--pitch2:#3b1585;--glow:#c03ad8;--chalk:#f4f1ff;--hi:#6d28ef;--hi2:#8b5cf6;--field:#0f0726;--soft:#c9bfee}
+--line:#251a42;--card:#100823;--pitch:#0a0517;--pitch2:#1a0b3a;--glow:#c03ad8;--chalk:#f4f1ff;--hi:#6d28ef;--hi2:#8b5cf6;--field:#0f0726;--soft:#c9bfee}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:radial-gradient(90% 60% at 50% 0%,#1c0d40,transparent 70%) no-repeat var(--bg);min-height:100vh;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:radial-gradient(90% 60% at 50% 0%,#140a2e,transparent 70%) no-repeat var(--bg);min-height:100vh;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.disp{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,5vw,52px)}h2{font-size:28px}h3{font-size:20px}
 a{color:inherit}
@@ -42,10 +42,10 @@ header{background:#0b0618e6;backdrop-filter:blur(10px);color:var(--chalk);positi
 .seg-l{font-size:12px;color:var(--mute);align-self:center;margin-right:-8px}
 .crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--mute);padding-top:16px;padding-bottom:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .stage{background:radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch));color:var(--chalk);padding:clamp(20px,3vw,40px) 0 clamp(24px,3vw,44px);
-  background-image:radial-gradient(45% 60% at 85% 10%,#c03ad833,transparent 70%),radial-gradient(60% 80% at 15% 100%,#6d28ef40,transparent 70%),repeating-radial-gradient(140% 90% at 50% 120%,#a78bfa0a 0 1px,transparent 1px 14px),radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch))}
+  background-image:radial-gradient(40% 55% at 88% 8%,#c03ad81c,transparent 70%),radial-gradient(55% 70% at 12% 100%,#6d28ef22,transparent 70%),repeating-radial-gradient(140% 90% at 50% 120%,#a78bfa08 0 1px,transparent 1px 14px),radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch))}
 .stage .sub{color:var(--soft);max-width:62ch;margin:8px 0 0}
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:22px}
-.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;padding:12px 8px 10px;border-radius:14px;background:#ffffff0d;transition:background .15s,transform .15s}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;padding:12px 8px 10px;border-radius:14px;background:#ffffff08;border:1px solid #8b5cf61f;transition:background .15s,transform .15s}
 .tile:hover,.tile:focus-visible{background:#8b5cf626;box-shadow:0 0 0 1px #8b5cf666,0 8px 28px #6d28ef40;transform:translateY(-2px);outline:none}
 .tile .k{height:150px;display:flex;align-items:flex-end;justify-content:center}.tile .k svg{height:150px;width:auto;max-width:100%}
 .tile .n{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px;text-align:center}.tile .n svg{flex:none}
