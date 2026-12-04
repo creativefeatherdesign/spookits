@@ -1,4 +1,4 @@
-// @sports-identity/render — turns a badge or kit spec into an SVG string.
+// @sportikit/render — turns a badge or kit spec into an SVG string.
 // Isomorphic: no Node or DOM dependencies. The 3D shirt overlay (designed in Figma)
 // is passed in once with setShirtOverlay(svgString).
 

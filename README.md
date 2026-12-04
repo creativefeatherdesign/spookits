@@ -1,4 +1,4 @@
-# Sports Identity Kit (working title)
+# Sportikit
 
 Open, structured team visual identity — colours, generic badges, kits and flags — for every sport, starting with football.
 
@@ -9,6 +9,22 @@ Open, structured team visual identity — colours, generic badges, kits and flag
 - Football, season 2026-27: Serbian SuperLiga (14 clubs), Premier League (20 clubs), Serbia and England national teams, all 6 confederations, UEFA Champions League.
 - Every kit file links its source. Premier League shirts are checked against 2026-27 kit reports (shorts and socks are usual colours where the source is silent). Serbian clubs use the current Wikipedia kit infobox, plus official 2026-27 news for Crvena zvezda, Partizan and Železničar.
 - Season team lists are verified (sources in each season file).
+
+## Plans
+
+Defined in `config/tiers.yaml`; `npm run build` writes both.
+
+| | Free (`dist/free/`, public) | Pro (`dist/pro/`, API key only) |
+| --- | --- | --- |
+| Shirts, current season, home + away | 2D | 2D + 3D |
+| Badges | 2D | 2D + 3D |
+| Shorts and socks, full kit | — | ✓ |
+| Third and goalkeeper kits | — | ✓ |
+| Women's teams' kits | — | ✓ |
+| Older seasons | — | ✓ |
+| Large PNG export, bulk download, higher API limits | — | ✓ (API) |
+
+Never publish `dist/pro/`, `dist/football.json` or the paid data.
 
 ## Quick start
 
@@ -35,6 +51,7 @@ data/football/
   competitions/{cc}/{comp}/{season}.yaml   which teams play that season
   clubs/{cc}/{club}.yaml         club, colours, badge spec, teams
   clubs/{cc}/{club}/kits/{season}.yaml
+config/tiers.yaml              what Free and Pro include
 library/garments/shirt-3d-overlay.svg      3D shading layer (designed in Figma)
 packages/render/index.js        spec → SVG (isomorphic, no dependencies)
 scripts/                        load, validate, build, build-demo; dev/sheet.mjs = preview sheet

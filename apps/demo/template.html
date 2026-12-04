@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sports Identity Kit</title>
+<title>Sportikit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -38,6 +38,7 @@ header{background:#0b0618e6;backdrop-filter:blur(10px);color:var(--chalk);positi
 .seg button{border:0;background:none;color:var(--soft);padding:0 12px;height:36px;border-radius:8px;cursor:pointer;font-size:14px}
 .seg button[aria-pressed=true]{background:var(--hi);color:#fff;font-weight:600;box-shadow:0 0 18px #6d28ef66}
 .seg button:focus-visible{outline:2px solid var(--chalk)}
+.pro{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 5px;border-radius:4px;margin-left:4px;vertical-align:1px;background:linear-gradient(90deg,#8b5cf6,#c03ad8);color:#fff}
 .seg-l{font-size:12px;color:var(--mute);align-self:center;margin-right:-8px}
 .crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--mute);padding-top:16px;padding-bottom:6px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .stage{background:radial-gradient(120% 90% at 50% 0%,var(--pitch2),var(--pitch));color:var(--chalk);padding:clamp(20px,3vw,40px) 0 clamp(24px,3vw,44px);
@@ -83,13 +84,13 @@ select{height:40px;border-radius:8px;border:1px solid #ffffff40;background:var(-
 <body>
 <header><div class="wrap">
   <div class="bar">
-    <a class="brand" href="#"><b>Sports Identity Kit</b><span class="tag">unofficial prototype</span></a>
+    <a class="brand" href="#"><b>Sportikit</b><span class="tag">unofficial · team colours as icons</span></a>
     <nav class="sports" aria-label="Sport"><span class="on">Football</span><span>Basketball · soon</span></nav>
     <div class="search"><input id="q" type="search" placeholder="Search teams, leagues, countries…" autocomplete="off" aria-label="Search"><div class="results" id="res" role="listbox"></div></div>
   </div>
   <div class="controls">
-    <span class="seg-l">Style</span><div class="seg" data-k="style"><button data-v="flat">Flat</button><button data-v="3d">3D</button></div>
-    <span class="seg-l">Parts</span><div class="seg" data-k="parts"><button data-v="shirt">Shirt</button><button data-v="shirt-shorts">+ Shorts</button><button data-v="kit">Full kit</button></div>
+    <span class="seg-l">Style</span><div class="seg" data-k="style"><button data-v="flat">Flat</button><button data-v="3d">3D <em class="pro">Pro</em></button></div>
+    <span class="seg-l">Parts</span><div class="seg" data-k="parts"><button data-v="shirt">Shirt</button><button data-v="shirt-shorts">+ Shorts <em class="pro">Pro</em></button><button data-v="kit">Full kit <em class="pro">Pro</em></button></div>
     <span class="seg-l">Kit</span><div class="seg" data-k="kit"><button data-v="home">Home</button><button data-v="away">Away</button></div>
   </div>
 </div></header>

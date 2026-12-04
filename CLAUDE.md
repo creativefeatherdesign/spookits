@@ -7,7 +7,7 @@ Open, structured team visual identity (colours, generic badges, kits, flags) for
 ```bash
 npm install
 npm run validate          # schema, IDs, references, sources — must pass
-npm run build             # validate + dist/football.json + all SVGs
+npm run build             # validate + dist/free (public subset) + dist/pro (everything)
 npm run demo              # apps/demo/index.html (self-contained browse page)
 node scripts/report.js    # regenerate VERIFICATION.md
 node scripts/dev/sheet.mjs srb/partizan eng/arsenal   # preview sheet → check visually
@@ -24,6 +24,10 @@ Run `npm run build` and `node scripts/report.js` before every commit. CI (`.gith
 5. Do not get around bot checks or paywalls on kit sites. Record the gap instead.
 6. Tell the user up front — not at the end — anything that could not be verified.
 7. When adding a league, do it one league at a time; after it, regenerate `VERIFICATION.md` and summarise what was and was not confirmed.
+
+## Plans (Free vs Pro)
+
+Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro: 3D, shorts and socks, third and goalkeeper kits, women's kits, older seasons, large PNG, bulk download, higher API limits. The split lives in `config/tiers.yaml` and `scripts/build.js`; keep them in step. Never publish `dist/pro/` or the paid data.
 
 ## Layout
 
@@ -46,6 +50,7 @@ Run `npm run build` and `node scripts/report.js` before every commit. CI (`.gith
 
 - Figma overlays for shorts and socks (currently drawn in code in `shortsBody` / `socksBody`).
 - Close gaps listed in `VERIFICATION.md` (shorts/socks, Serbian 2026-27 shirt details, Železničar away, Liverpool home).
-- Third and goalkeeper kits; women's national team kits.
-- Next leagues: top 5 European leagues, all national teams.
-- Undecided: project name/domain, data licence (CC BY 4.0 vs ODbL).
+- Third and goalkeeper kits (schema, renderer and build handle them; no data yet); women's kits.
+- Next leagues, in order: La Liga, Bundesliga, Serie A, Ligue 1, then by UEFA country ranking; all 55 UEFA national teams as their own batch.
+- Name: Sportikit (repo still `spookits`). Domain not yet registered or checked.
+- Undecided: licence for the free data (CC BY 4.0 vs ODbL); legal review before charging.

@@ -1,0 +1,14 @@
+# What each plan includes. `npm run build` writes:
+#   dist/free/  public: CDN + free API (this subset only)
+#   dist/pro/   everything: served only behind an API key
+# Never ship dist/pro or the paid data to a public place.
+currentSeason: '2026-27'
+free:
+  kits: [home, away]        # third and goalkeeper kits are Pro
+  parts: [shirt]            # shorts and socks are Pro
+  styles: [flat]            # 3D is Pro (kits and badges)
+  categories: [men]         # women's teams' kits are Pro (team.category)
+  seasons: current          # older seasons are Pro
+pro:
+  # Everything in the data, plus features served by the API rather than built here:
+  extras: [large-png-export, bulk-download, higher-api-limits]

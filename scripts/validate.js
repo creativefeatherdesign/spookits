@@ -9,7 +9,7 @@ const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
 const schemaDir = path.join(ROOT, 'schemas');
 for (const f of fs.readdirSync(schemaDir)) ajv.addSchema(JSON.parse(fs.readFileSync(path.join(schemaDir, f), 'utf8')));
-const SCHEMA = (t) => ajv.getSchema(`https://sports-identity.dev/schemas/${t}.schema.json`);
+const SCHEMA = (t) => ajv.getSchema(`https://sportikit.dev/schemas/${t}.schema.json`);
 
 const data = loadAll();
 const errors = [];

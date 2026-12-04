@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sports-identity.dev/schemas/club.schema.json",
+  "$id": "https://sportikit.dev/schemas/club.schema.json",
   "type": "object",
   "required": [
     "id",
