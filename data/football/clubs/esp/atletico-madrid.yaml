@@ -1,0 +1,28 @@
+id: football/club/esp/atletico-madrid
+country: football/country/esp
+names:
+  en: Atlético Madrid
+short: Atlético
+city: Madrid
+colours:
+  primary: '#F70000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#F70000'
+  - '#FFFFFF'
+  initials: ATM
+teams:
+- id: football/team/esp/atletico-madrid
+  category: men
+  names:
+    en: Atlético Madrid
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

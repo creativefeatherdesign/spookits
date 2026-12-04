@@ -1,0 +1,27 @@
+team: football/team/esp/valencia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FEFEFE'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#02445F'
+    shorts:
+      colour: '#02445F'
+    socks:
+      colour: '#024560'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Valencia_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

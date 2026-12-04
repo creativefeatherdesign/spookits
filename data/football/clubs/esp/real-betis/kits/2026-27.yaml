@@ -1,0 +1,38 @@
+team: football/team/esp/real-betis
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#339A5B'
+      pattern: stripes
+      patternColour: '#F8FAF9'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#359B5C'
+  away:
+    shirt:
+      colour: '#016939'
+    shorts:
+      colour: '#005B28'
+    socks:
+      colour: '#005C29'
+  third:
+    shirt:
+      colour: '#000001'
+      pattern: stripes
+      patternColour: '#0000B1'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Betis
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

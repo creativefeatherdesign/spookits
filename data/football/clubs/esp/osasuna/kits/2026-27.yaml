@@ -1,0 +1,34 @@
+team: football/team/esp/osasuna
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FB0000'
+    shorts:
+      colour: '#000054'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#ECEBE7'
+    shorts:
+      colour: '#F6F6F3'
+    socks:
+      colour: '#F0EFEB'
+  third:
+    shirt:
+      colour: '#080808'
+    shorts:
+      colour: '#BEBEBE'
+    socks:
+      colour: '#BEBEBE'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/CA_Osasuna
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

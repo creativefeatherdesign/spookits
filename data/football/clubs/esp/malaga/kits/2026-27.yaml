@@ -1,0 +1,37 @@
+team: football/team/esp/malaga
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FDFDFD'
+      pattern: stripes
+      patternColour: '#A1BCE7'
+    shorts:
+      colour: '#0E3D9E'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#E0706F'
+      sleeves: '#F2ECEB'
+    shorts:
+      colour: '#F2ECEB'
+    socks:
+      colour: '#F2ECEB'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/M%C3%A1laga_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

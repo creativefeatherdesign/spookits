@@ -1,0 +1,6 @@
+id: football/country/esp
+iso: es
+names:
+  en: Spain
+continent: europe
+confederation: football/confederation/uefa

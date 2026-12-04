@@ -1,0 +1,36 @@
+team: football/team/esp/alaves
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#0000FE'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#201719'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#AAFFEF'
+    shorts:
+      colour: '#A9FDED'
+    socks:
+      colour: '#AAFFEF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

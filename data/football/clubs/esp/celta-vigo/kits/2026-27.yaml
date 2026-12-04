@@ -1,0 +1,42 @@
+team: football/team/esp/celta-vigo
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#90CCFF'
+      collar: '#F2EADB'
+    shorts:
+      colour: '#F9F7F3'
+    socks:
+      colour: '#90CCFF'
+  away:
+    shirt:
+      colour: '#14213D'
+      sleeves: '#F2EADB'
+      collar: '#14213D'
+    shorts:
+      colour: '#14213D'
+    socks:
+      colour: '#14213D'
+  third:
+    shirt:
+      colour: '#D30430'
+      collar: '#14213D'
+    shorts:
+      colour: '#14213D'
+    socks:
+      colour: '#14213D'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2620423786/celta-vigo-26-27-home-away-kits-released.html
+  note: 'Home sky blue with cream collar; away dark navy with cream raglan shoulders
+    (Footy Headlines home/away article). Third: red with sky-blue/navy diamond pattern,
+    navy shorts and socks (Footy Headlines third article, footyheadlines.com/1456860129).
+    Home white shorts from the Wikipedia infobox; away shorts/socks not stated, navy
+    assumed. Diamond pattern not drawn.'
+  checked: '2026-12-04'
+  basis: press
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

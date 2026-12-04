@@ -1,0 +1,28 @@
+id: football/club/esp/espanyol
+country: football/country/esp
+names:
+  en: Espanyol
+short: Espanyol
+city: Cornellà de Llobregat
+colours:
+  primary: '#1A4FA0'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#1A4FA0'
+  - '#FFFFFF'
+  initials: ESP
+teams:
+- id: football/team/esp/espanyol
+  category: men
+  names:
+    en: Espanyol
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RCD_Espanyol
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

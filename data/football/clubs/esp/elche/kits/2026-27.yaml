@@ -1,0 +1,35 @@
+team: football/team/esp/elche
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#008127'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#5F04B4'
+    shorts:
+      colour: '#5F04B4'
+    socks:
+      colour: '#5F04B4'
+  third:
+    shirt:
+      colour: '#005A18'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Elche_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

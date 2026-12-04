@@ -1,0 +1,28 @@
+id: football/club/esp/real-sociedad
+country: football/country/esp
+names:
+  en: Real Sociedad
+short: Real Sociedad
+city: San Sebastián
+colours:
+  primary: '#0011A2'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0011A2'
+  - '#FFFFFF'
+  initials: RSO
+teams:
+- id: football/team/esp/real-sociedad
+  category: men
+  names:
+    en: Real Sociedad
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Sociedad
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

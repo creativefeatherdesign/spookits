@@ -1,0 +1,28 @@
+id: football/club/esp/elche
+country: football/country/esp
+names:
+  en: Elche
+short: Elche
+city: Elche
+colours:
+  primary: '#FFFFFF'
+  secondary: '#5F04B4'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFFFF'
+  initials: ELC
+  border: '#5F04B4'
+teams:
+- id: football/team/esp/elche
+  category: men
+  names:
+    en: Elche
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Elche_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

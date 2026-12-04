@@ -1,0 +1,35 @@
+team: football/team/esp/villarreal
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#FFFF00'
+    socks:
+      colour: '#FFFF00'
+  away:
+    shirt:
+      colour: '#CBCBCB'
+      sleeves: '#1880FF'
+    shorts:
+      colour: '#CBCBCB'
+    socks:
+      colour: '#CBCBCB'
+  third:
+    shirt:
+      colour: '#35B8B6'
+    shorts:
+      colour: '#22B6B4'
+    socks:
+      colour: '#22B6B4'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Villarreal_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

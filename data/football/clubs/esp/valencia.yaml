@@ -1,0 +1,28 @@
+id: football/club/esp/valencia
+country: football/country/esp
+names:
+  en: Valencia
+short: Valencia
+city: Valencia
+colours:
+  primary: '#FEFEFE'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FEFEFE'
+  initials: VAL
+  border: '#000000'
+teams:
+- id: football/team/esp/valencia
+  category: men
+  names:
+    en: Valencia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Valencia_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

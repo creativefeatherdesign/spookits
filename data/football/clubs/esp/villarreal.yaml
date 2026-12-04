@@ -1,0 +1,27 @@
+id: football/club/esp/villarreal
+country: football/country/esp
+names:
+  en: Villarreal
+short: Villarreal
+city: Villarreal
+colours:
+  primary: '#FFFF00'
+  secondary: '#CBCBCB'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: VIL
+teams:
+- id: football/team/esp/villarreal
+  category: men
+  names:
+    en: Villarreal
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Villarreal_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

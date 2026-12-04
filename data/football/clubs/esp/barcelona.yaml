@@ -1,0 +1,28 @@
+id: football/club/esp/barcelona
+country: football/country/esp
+names:
+  en: Barcelona
+short: Barça
+city: Barcelona
+colours:
+  primary: '#041D63'
+  secondary: '#C30842'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#041D63'
+  - '#C30842'
+  initials: BAR
+teams:
+- id: football/team/esp/barcelona
+  category: men
+  names:
+    en: Barcelona
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Barcelona
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

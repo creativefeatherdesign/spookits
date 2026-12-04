@@ -1,0 +1,28 @@
+id: football/club/esp/rayo-vallecano
+country: football/country/esp
+names:
+  en: Rayo Vallecano
+short: Rayo
+city: Madrid
+colours:
+  primary: '#FFFFFF'
+  secondary: '#FF0000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFFFF'
+  initials: RAY
+  border: '#FF0000'
+teams:
+- id: football/team/esp/rayo-vallecano
+  category: men
+  names:
+    en: Rayo Vallecano
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Rayo_Vallecano
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

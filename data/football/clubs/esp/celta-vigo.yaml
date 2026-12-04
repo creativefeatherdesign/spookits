@@ -1,0 +1,27 @@
+id: football/club/esp/celta-vigo
+country: football/country/esp
+names:
+  en: Celta Vigo
+short: Celta
+city: Vigo
+colours:
+  primary: '#90CCFF'
+  secondary: '#F9F7F3'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#90CCFF'
+  initials: CEL
+teams:
+- id: football/team/esp/celta-vigo
+  category: men
+  names:
+    en: Celta Vigo
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RC_Celta_de_Vigo
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

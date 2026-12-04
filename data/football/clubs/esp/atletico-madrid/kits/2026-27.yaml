@@ -1,0 +1,39 @@
+team: football/team/esp/atletico-madrid
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F70000'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#0000E8'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#0F0F0F'
+      trim: '#DFF85C'
+    shorts:
+      colour: '#0E0E0E'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#D3D3D4'
+      pattern: hoops
+      patternColour: '#E2001D'
+    shorts:
+      colour: '#D9D9D9'
+    socks:
+      colour: '#D3D3D4'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

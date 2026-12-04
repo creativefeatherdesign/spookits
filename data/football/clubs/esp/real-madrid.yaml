@@ -1,0 +1,28 @@
+id: football/club/esp/real-madrid
+country: football/country/esp
+names:
+  en: Real Madrid
+short: Real Madrid
+city: Madrid
+colours:
+  primary: '#FCFCFC'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FCFCFC'
+  initials: RMA
+  border: '#FFFFFF'
+teams:
+- id: football/team/esp/real-madrid
+  category: men
+  names:
+    en: Real Madrid
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Madrid_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

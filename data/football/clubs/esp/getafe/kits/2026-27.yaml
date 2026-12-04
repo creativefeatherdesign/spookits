@@ -1,0 +1,34 @@
+team: football/team/esp/getafe
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#7C1020'
+    shorts:
+      colour: '#7A0017'
+    socks:
+      colour: '#7B0018'
+  third:
+    shirt:
+      colour: '#C3DAFF'
+    shorts:
+      colour: '#C1D9FE'
+    socks:
+      colour: '#C2DAFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Getafe_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

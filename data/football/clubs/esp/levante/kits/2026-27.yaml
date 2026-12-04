@@ -1,0 +1,31 @@
+team: football/team/esp/levante
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#070842'
+      pattern: stripes
+      patternColour: '#85132C'
+    shorts:
+      colour: '#020341'
+    socks:
+      colour: '#222730'
+  away:
+    shirt:
+      colour: '#FBFBFB'
+      pattern: stripes
+      patternColour: '#060606'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Levante_UD
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

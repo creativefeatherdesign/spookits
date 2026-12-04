@@ -1,35 +1,58 @@
 # Verification report
 
-Generated from the data on 2026-12-03. Every entry below has a source link and passed strict validation.
+Generated from the data on 2026-12-04. Every entry below has a source link and passed strict validation.
 
 ## Summary
 
-- Teams with kits: **36** (season 2026-27)
-- Wikipedia infobox: 13
-- Kit news / reports: 22
-- Official (club, league or maker): 1
+- Teams with kits: **56** (season 2026-27)
+- Wikipedia infobox: 31
+- Kit news / reports: 23
+- Official (club, league or maker): 2
 - Fully confirmed (shirts, shorts and socks, home and away): **0**
+- Complete in the Wikipedia infobox only (shirts, shorts and socks for this season, not confirmed by a club or press source): **18** — Alavés, Athletic Club, Atlético Madrid, Barcelona, Deportivo La Coruña, Elche, Getafe, Levante, Málaga, Osasuna, Racing Santander, Rayo Vallecano, Real Betis, Real Madrid, Real Sociedad, Sevilla, Valencia, Villarreal
+- Third kits: **16** teams
 
 ## What could not be checked
 
-- **hex values approximate the described colours, not official colour codes** — 36 teams (all teams)
-- **home shorts and socks not stated (usual club colours used)** — 21 teams: Arsenal, Aston Villa, Bournemouth, Brentford, Brighton & Hove Albion, Chelsea, Coventry City, Everton, Fulham, Hull City, Ipswich Town, Liverpool, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur, Partizan, Red Star Belgrade, Železničar Pančevo
-- **away shorts and socks not stated (matched to the shirt or usual colours)** — 21 teams: Arsenal, Aston Villa, Bournemouth, Brentford, Brighton & Hove Albion, Chelsea, Coventry City, Crystal Palace, Everton, Fulham, Hull City, Ipswich Town, Leeds United, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur, Partizan, Red Star Belgrade
+- **hex values approximate the described colours, not official colour codes** — 56 teams (all teams)
+- **home shorts and socks not stated (usual club colours used)** — 23 teams: Celta Vigo, Espanyol, Arsenal, Aston Villa, Bournemouth, Brentford, Brighton & Hove Albion, Chelsea, Coventry City, Everton, Fulham, Hull City, Ipswich Town, Liverpool, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur, Partizan, Red Star Belgrade, Železničar Pančevo
+- **away shorts and socks not stated (matched to the shirt or usual colours)** — 23 teams: Celta Vigo, Espanyol, Arsenal, Aston Villa, Bournemouth, Brentford, Brighton & Hove Albion, Chelsea, Coventry City, Crystal Palace, Everton, Fulham, Hull City, Ipswich Town, Leeds United, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur, Partizan, Red Star Belgrade
 - **Wikipedia infobox colours; details of the newest shirt may differ** — 13 teams: England, Serbia, Čukarički, IMT, Mačva Šabac, Mladost Lučani, Novi Pazar, OFK Beograd, Radnički 1923, Radnički Niš, Radnik Surdulica, Vojvodina, Zemun
 - **home shirt colours not stated by the source (club tradition assumed)** — 1 team: Liverpool
 - **away kit not confirmed for this season** — 1 team: Železničar Pančevo
-- **Not in the data at all:** third and goalkeeper kits; kits for the women's national teams; real crests (by design — badges are generic drawings from team colours, not facts to verify).
+- **Not in the data at all:** goalkeeper kits; third kits for teams not counted above; kits for the women's national teams; real crests (by design — badges are generic drawings from team colours, not facts to verify).
 - **Rendering is simplified:** fine details (tonal patterns, zig-zags, pinstripe spacing, sponsor and maker logos) are not drawn; the renderer shows base colour, main pattern, sleeves and collar.
 
 ## Season team lists
 
 - Premier League 2026-27: 20 teams — Official (club, league or maker), [premierleague.com](https://www.premierleague.com/en/news/4673099/the-202627-premier-league-season-officially-starts)
+- La Liga 2026-27: 20 teams — Official (club, league or maker), [laliga.com](https://www.laliga.com/en-GB/laliga-easports/clubs)
 - Serbian SuperLiga 2026-27: 14 teams — Wikipedia infobox, [en.wikipedia.org](https://en.wikipedia.org/wiki/2026%E2%80%9327_Serbian_SuperLiga)
 
 ## Every team
 
 | Team | League | Home | Away | Basis | Source | Not confirmed |
 | --- | --- | --- | --- | --- | --- | --- |
+| Alavés | La Liga | #FFFFFF stripes #0000FE · shorts #0000FF · socks #FFFFFF | #201719 · shorts #000000 · socks #000000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s) | exact-shades |
+| Athletic Club | La Liga | #F20606 stripes #FFFFFF · shorts #000000 · socks #000000 | #000000 · shorts #FE0A0A · socks #FF0000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Athletic_Bilbao) | exact-shades |
+| Atlético Madrid | La Liga | #F70000 stripes #FFFFFF · shorts #0000E8 · socks #0000FF | #0F0F0F · shorts #0E0E0E · socks #000000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid) | exact-shades |
+| Barcelona | La Liga | #041D63 stripes #C30842 · shorts #040037 · socks #05003B | #000000 · shorts #7E1FDF · socks #000000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/FC_Barcelona) | exact-shades |
+| Celta Vigo | La Liga | #90CCFF · shorts #F9F7F3 · socks #90CCFF | #14213D, sleeves #F2EADB · shorts #14213D · socks #14213D | press | [footyheadlines.com](https://www.footyheadlines.com/2620423786/celta-vigo-26-27-home-away-kits-released.html) | home-shorts-socks, away-shorts-socks, exact-shades |
+| Deportivo La Coruña | La Liga | #FFFFFF stripes #0000FF · shorts #0000FF · socks #0000FF | #000000 · shorts #000000 · socks #000000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a) | exact-shades |
+| Elche | La Liga | #FFFFFF · shorts #FFFFFF · socks #FFFFFF | #5F04B4 · shorts #5F04B4 · socks #5F04B4 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Elche_CF) | exact-shades |
+| Espanyol | La Liga | #FFFFFF stripes #1A4FA0, sleeves #1A4FA0 · shorts #111111 · socks #1A4FA0 | #D3122A · shorts #D3122A · socks #D3122A | official | [rcdespanyol.com](https://www.rcdespanyol.com/en/new/rcd-espanyol-unveil-202627-home-kit/20405) | home-shorts-socks, away-shorts-socks, exact-shades |
+| Getafe | La Liga | #0000FF · shorts #0000FF · socks #0000FF | #7C1020 · shorts #7A0017 · socks #7B0018 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Getafe_CF) | exact-shades |
+| Levante | La Liga | #070842 stripes #85132C · shorts #020341 · socks #222730 | #FBFBFB stripes #060606 · shorts #FFFFFF · socks #FFFFFF | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Levante_UD) | exact-shades |
+| Málaga | La Liga | #FDFDFD stripes #A1BCE7 · shorts #0E3D9E · socks #FFFFFF | #E0706F, sleeves #F2ECEB · shorts #F2ECEB · socks #F2ECEB | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/M%C3%A1laga_CF) | exact-shades |
+| Osasuna | La Liga | #FB0000 · shorts #000054 · socks #000000 | #ECEBE7 · shorts #F6F6F3 · socks #F0EFEB | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/CA_Osasuna) | exact-shades |
+| Racing Santander | La Liga | #FBFBFB · shorts #000000 · socks #368F28 | #012000 pinstripes #818262 · shorts #011B00 · socks #021D01 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Racing_de_Santander) | exact-shades |
+| Rayo Vallecano | La Liga | #FFFFFF sash #FF0000 · shorts #FFFFFF · socks #FFFFFF | #FC0000 sash #FFFFFF · shorts #FF0000 · socks #FF0000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Rayo_Vallecano) | exact-shades |
+| Real Betis | La Liga | #339A5B stripes #F8FAF9 · shorts #FFFFFF · socks #359B5C | #016939 · shorts #005B28 · socks #005C29 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Real_Betis) | exact-shades |
+| Real Madrid | La Liga | #FCFCFC · shorts #FFFFFF · socks #FFFFFF | #142D32 · shorts #152D31 · socks #162E32 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Real_Madrid_CF) | exact-shades |
+| Real Sociedad | La Liga | #0011A2 stripes #FFFFFF · shorts #FFFFFF · socks #FFFFFF | #060606 · shorts #000000 · socks #000000 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Real_Sociedad) | exact-shades |
+| Sevilla | La Liga | #F9F9F9 · shorts #FFFFFF · socks #E20000 | #E20000 · shorts #E20000 · socks #E20001 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Sevilla_FC) | exact-shades |
+| Valencia | La Liga | #FEFEFE · shorts #000000 · socks #000000 | #02445F · shorts #02445F · socks #024560 | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Valencia_CF) | exact-shades |
+| Villarreal | La Liga | #FFFF00 · shorts #FFFF00 · socks #FFFF00 | #CBCBCB, sleeves #1880FF · shorts #CBCBCB · socks #CBCBCB | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Villarreal_CF) | exact-shades |
 | England | National team | #FFFFFF · shorts #000040 · socks #FFFFFF | #E8131A · shorts #000040 · socks #E8131A | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/England_national_football_team) | season-details, exact-shades |
 | Serbia | National team | #1D3FB8 · shorts #1D3FB8 · socks #1D3FB8 | #FFFFFF · shorts #FFFFFF · socks #FFFFFF | wikipedia | [en.wikipedia.org](https://en.wikipedia.org/wiki/Serbia_national_football_team) | season-details, exact-shades |
 | Arsenal | PL | #DB0007, sleeves #FFFFFF · shorts #FFFFFF · socks #FFFFFF | #1B2A4E chevron #F2C230 · shorts #1B2A4E · socks #1B2A4E | press | [footballgroundguide.com](https://footballgroundguide.com/news/every-premier-league-2026-27-kit-ranked-and-where-to-buy-them.html) | home-shorts-socks, away-shorts-socks, exact-shades |
@@ -69,6 +92,26 @@ Generated from the data on 2026-12-03. Every entry below has a source link and p
 
 ## Notes per team
 
+- **Alavés:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Athletic Club:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Atlético Madrid:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Barcelona:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Celta Vigo:** Home sky blue with cream collar; away dark navy with cream raglan shoulders (Footy Headlines home/away article). Third: red with sky-blue/navy diamond pattern, navy shorts and socks (Footy Headlines third article, footyheadlines.com/1456860129). Home white shorts from the Wikipedia infobox; away shorts/socks not stated, navy assumed. Diamond pattern not drawn.
+- **Deportivo La Coruña:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Elche:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Espanyol:** Home: white and blue vertical stripes outlined in black, black shorts (club). Away: red base with horizontal blue and white stripes across the sleeves (club, rcdespanyol.com/en/new/espanyols-away-kit-has-been-unveiled/20435); sleeve stripes not drawn. Third: lemon-lime gradient with black collar, shoulders and cuffs (Footy Headlines, footyheadlines.com/2729984665). Socks and away/third shorts not stated: matched to the shirt.
+- **Getafe:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Levante:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Málaga:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Osasuna:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Racing Santander:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Rayo Vallecano:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Real Betis:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Real Madrid:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Real Sociedad:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Sevilla:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Valencia:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
+- **Villarreal:** 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files); pattern and colours read from the rendered infobox, hex measured from its images, so shades are approximate.
 - **England:** From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
 - **Serbia:** From the club's current Wikipedia kit infobox (colours approximated from its template); the 2026-27 shirt may differ in detail.
 - **Arsenal:** Shirt checked against the source; shorts and socks are the club's usual colours where the source does not state them.

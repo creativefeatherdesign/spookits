@@ -39,17 +39,22 @@ for (const k of kits) {
   byBasis[k.source.basis] = (byBasis[k.source.basis] || 0) + 1;
   for (const g of k.source.gaps || []) (byGap[g] ||= []).push(teamName(k.team));
 }
-const clean = kits.filter((k) => !(k.source.gaps || []).some((g) => g !== 'exact-shades'));
+const noGaps = (k) => !(k.source.gaps || []).some((g) => g !== 'exact-shades');
+const clean = kits.filter((k) => noGaps(k) && k.source.basis !== 'wikipedia');
+const wikiComplete = kits.filter((k) => noGaps(k) && k.source.basis === 'wikipedia');
+const withThird = kits.filter((k) => k.kits.third);
 
 let md = `# Verification report\n\nGenerated from the data on ${new Date().toISOString().slice(0, 10)}. Every entry below has a source link and passed strict validation.\n\n`;
 md += `## Summary\n\n- Teams with kits: **${kits.length}** (season ${kits[0]?.season})\n`;
 for (const [b, n] of Object.entries(byBasis)) md += `- ${BASIS[b]}: ${n}\n`;
-md += `- Fully confirmed (shirts, shorts and socks, home and away): **${clean.length}**${clean.length ? ` — ${clean.map((k) => teamName(k.team)).join(', ')}` : ''}\n\n`;
+md += `- Fully confirmed (shirts, shorts and socks, home and away): **${clean.length}**${clean.length ? ` — ${clean.map((k) => teamName(k.team)).join(', ')}` : ''}\n`;
+md += `- Complete in the Wikipedia infobox only (shirts, shorts and socks for this season, not confirmed by a club or press source): **${wikiComplete.length}**${wikiComplete.length ? ` — ${wikiComplete.map((k) => teamName(k.team)).join(', ')}` : ''}\n`;
+md += `- Third kits: **${withThird.length}** teams\n\n`;
 md += `## What could not be checked\n\n`;
 for (const [g, teams] of Object.entries(byGap).sort((a, b) => b[1].length - a[1].length)) {
   md += `- **${GAP[g]}** — ${teams.length} team${teams.length > 1 ? 's' : ''}${teams.length === kits.length ? ' (all teams)' : `: ${teams.join(', ')}`}\n`;
 }
-md += `- **Not in the data at all:** third and goalkeeper kits; kits for the women's national teams; real crests (by design — badges are generic drawings from team colours, not facts to verify).\n`;
+md += `- **Not in the data at all:** goalkeeper kits; third kits for teams not counted above; kits for the women's national teams; real crests (by design — badges are generic drawings from team colours, not facts to verify).\n`;
 md += `- **Rendering is simplified:** fine details (tonal patterns, zig-zags, pinstripe spacing, sponsor and maker logos) are not drawn; the renderer shows base colour, main pattern, sleeves and collar.\n\n`;
 md += `## Season team lists\n\n`;
 for (const s of docs('season')) md += `- ${docs('competition').find((c) => c.id === s.competition).names.en} ${s.season}: ${s.teams.length} teams — ${BASIS[s.source.basis]}, [${host(s.source.url)}](${s.source.url})\n`;

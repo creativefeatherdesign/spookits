@@ -1,0 +1,28 @@
+id: football/club/esp/sevilla
+country: football/country/esp
+names:
+  en: Sevilla
+short: Sevilla
+city: Seville
+colours:
+  primary: '#F9F9F9'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#F9F9F9'
+  initials: SEV
+  border: '#FFFFFF'
+teams:
+- id: football/team/esp/sevilla
+  category: men
+  names:
+    en: Sevilla
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sevilla_FC
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

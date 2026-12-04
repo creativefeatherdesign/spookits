@@ -1,0 +1,28 @@
+id: football/club/esp/real-betis
+country: football/country/esp
+names:
+  en: Real Betis
+short: Betis
+city: Seville
+colours:
+  primary: '#339A5B'
+  secondary: '#F8FAF9'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#339A5B'
+  - '#F8FAF9'
+  initials: BET
+teams:
+- id: football/team/esp/real-betis
+  category: men
+  names:
+    en: Real Betis
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Betis
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

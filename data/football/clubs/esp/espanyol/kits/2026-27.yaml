@@ -1,0 +1,45 @@
+team: football/team/esp/espanyol
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#1A4FA0'
+      sleeves: '#1A4FA0'
+      trim: '#111111'
+    shorts:
+      colour: '#111111'
+    socks:
+      colour: '#1A4FA0'
+  away:
+    shirt:
+      colour: '#D3122A'
+    shorts:
+      colour: '#D3122A'
+    socks:
+      colour: '#D3122A'
+  third:
+    shirt:
+      colour: '#D7F205'
+      collar: '#111111'
+      trim: '#111111'
+    shorts:
+      colour: '#D7F205'
+    socks:
+      colour: '#D7F205'
+source:
+  verified: true
+  url: https://www.rcdespanyol.com/en/new/rcd-espanyol-unveil-202627-home-kit/20405
+  note: 'Home: white and blue vertical stripes outlined in black, black shorts (club).
+    Away: red base with horizontal blue and white stripes across the sleeves (club,
+    rcdespanyol.com/en/new/espanyols-away-kit-has-been-unveiled/20435); sleeve stripes
+    not drawn. Third: lemon-lime gradient with black collar, shoulders and cuffs (Footy
+    Headlines, footyheadlines.com/2729984665). Socks and away/third shorts not stated:
+    matched to the shirt.'
+  checked: '2026-12-04'
+  basis: official
+  gaps:
+  - home-shorts-socks
+  - away-shorts-socks
+  - exact-shades

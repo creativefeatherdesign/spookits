@@ -1,0 +1,34 @@
+team: football/team/esp/real-madrid
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FCFCFC'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#142D32'
+    shorts:
+      colour: '#152D31'
+    socks:
+      colour: '#162E32'
+  third:
+    shirt:
+      colour: '#E26A81'
+    shorts:
+      colour: '#E4607B'
+    socks:
+      colour: '#E26A81'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Madrid_CF
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

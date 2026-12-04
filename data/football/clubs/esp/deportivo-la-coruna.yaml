@@ -1,0 +1,28 @@
+id: football/club/esp/deportivo-la-coruna
+country: football/country/esp
+names:
+  en: Deportivo La Coruña
+short: Deportivo
+city: A Coruña
+colours:
+  primary: '#0000FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0000FF'
+  - '#FFFFFF'
+  initials: DEP
+teams:
+- id: football/team/esp/deportivo-la-coruna
+  category: men
+  names:
+    en: Deportivo La Coruña
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

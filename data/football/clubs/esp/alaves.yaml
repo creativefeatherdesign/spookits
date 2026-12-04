@@ -1,0 +1,28 @@
+id: football/club/esp/alaves
+country: football/country/esp
+names:
+  en: Alavés
+short: Alavés
+city: Vitoria-Gasteiz
+colours:
+  primary: '#0000FE'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0000FE'
+  - '#FFFFFF'
+  initials: ALA
+teams:
+- id: football/team/esp/alaves
+  category: men
+  names:
+    en: Alavés
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

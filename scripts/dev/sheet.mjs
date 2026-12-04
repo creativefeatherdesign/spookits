@@ -9,6 +9,9 @@ for (const p of ids) {
   html += `<div style="display:flex;gap:18px;align-items:flex-end;margin-bottom:14px"><div style="width:120px">${club.short}</div>`
    + renderBadge(club.badge,{size:90}) + renderBadge(club.badge,{size:90,style:'3d'})
    + renderKit(k.home,{parts:'shirt',size:110}) + renderKit(k.home,{parts:'shirt',style:'3d',size:110})
-   + renderKit(k.home,{parts:'kit',size:220}) + renderKit(k.home,{parts:'kit',style:'3d',size:220}) + renderKit(k.away,{parts:'shirt-shorts',style:'3d',size:170}) + '</div>';
+   + renderKit(k.home,{parts:'kit',size:220}) + renderKit(k.home,{parts:'kit',style:'3d',size:220}) + renderKit(k.away,{parts:'shirt-shorts',style:'3d',size:170}) + (k.third ? renderKit(k.third,{parts:'shirt-shorts',style:'3d',size:170}) : '') + '</div>';
 }
-fs.writeFileSync('/home/claude/check/sheet.html', html+'</body></html>');
+const out = process.env.SHEET_OUT || 'dist/sheet.html';
+fs.mkdirSync(out.replace(/\/[^/]*$/, ''), { recursive: true });
+fs.writeFileSync(out, html+'</body></html>');
+console.log(out);

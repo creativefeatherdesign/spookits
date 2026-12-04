@@ -1,0 +1,40 @@
+team: football/team/esp/rayo-vallecano
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: sash
+      patternColour: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FC0000'
+      pattern: sash
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#EEC261'
+      pattern: sash
+      patternColour: '#A90000'
+    shorts:
+      colour: '#F1C463'
+    socks:
+      colour: '#F1C463'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Rayo_Vallecano
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

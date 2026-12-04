@@ -1,0 +1,10 @@
+id: football/competition/esp/la-liga
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/esp
+names:
+  en: La Liga
+  es: LaLiga
+short: La Liga

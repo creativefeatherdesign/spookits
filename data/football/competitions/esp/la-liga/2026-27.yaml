@@ -1,0 +1,33 @@
+id: football/season/esp-la-liga-2026-27
+competition: football/competition/esp/la-liga
+season: 2026-27
+start: '2026-08-15'
+end: '2027-05-30'
+teams:
+- football/team/esp/alaves
+- football/team/esp/athletic-club
+- football/team/esp/atletico-madrid
+- football/team/esp/barcelona
+- football/team/esp/celta-vigo
+- football/team/esp/deportivo-la-coruna
+- football/team/esp/elche
+- football/team/esp/espanyol
+- football/team/esp/getafe
+- football/team/esp/levante
+- football/team/esp/malaga
+- football/team/esp/osasuna
+- football/team/esp/racing-santander
+- football/team/esp/rayo-vallecano
+- football/team/esp/real-betis
+- football/team/esp/real-madrid
+- football/team/esp/real-sociedad
+- football/team/esp/sevilla
+- football/team/esp/valencia
+- football/team/esp/villarreal
+source:
+  verified: true
+  url: https://www.laliga.com/en-GB/laliga-easports/clubs
+  checked: '2026-12-04'
+  basis: official
+  note: 20 clubs on LaLiga's clubs page; matches the 2026-27 La Liga Wikipedia article
+    (dates from that article).

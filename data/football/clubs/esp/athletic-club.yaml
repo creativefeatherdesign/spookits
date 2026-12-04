@@ -1,0 +1,28 @@
+id: football/club/esp/athletic-club
+country: football/country/esp
+names:
+  en: Athletic Club
+short: Athletic
+city: Bilbao
+colours:
+  primary: '#F20606'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#F20606'
+  - '#FFFFFF'
+  initials: ATH
+teams:
+- id: football/team/esp/athletic-club
+  category: men
+  names:
+    en: Athletic Club
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Athletic_Bilbao
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

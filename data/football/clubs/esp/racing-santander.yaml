@@ -1,0 +1,28 @@
+id: football/club/esp/racing-santander
+country: football/country/esp
+names:
+  en: Racing Santander
+short: Racing
+city: Santander
+colours:
+  primary: '#FBFBFB'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FBFBFB'
+  initials: RAC
+  border: '#000000'
+teams:
+- id: football/team/esp/racing-santander
+  category: men
+  names:
+    en: Racing Santander
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Racing_de_Santander
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

@@ -1,0 +1,27 @@
+id: football/club/esp/osasuna
+country: football/country/esp
+names:
+  en: Osasuna
+short: Osasuna
+city: Pamplona
+colours:
+  primary: '#FB0000'
+  secondary: '#000054'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FB0000'
+  initials: OSA
+teams:
+- id: football/team/esp/osasuna
+  category: men
+  names:
+    en: Osasuna
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/CA_Osasuna
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

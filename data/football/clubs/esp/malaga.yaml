@@ -1,0 +1,28 @@
+id: football/club/esp/malaga
+country: football/country/esp
+names:
+  en: Málaga
+short: Málaga
+city: Málaga
+colours:
+  primary: '#A1BCE7'
+  secondary: '#FDFDFD'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#A1BCE7'
+  - '#FDFDFD'
+  initials: MGA
+teams:
+- id: football/team/esp/malaga
+  category: men
+  names:
+    en: Málaga
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/M%C3%A1laga_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

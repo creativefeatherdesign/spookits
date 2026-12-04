@@ -1,0 +1,36 @@
+team: football/team/esp/real-sociedad
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0011A2'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#060606'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#B61D2F'
+    shorts:
+      colour: '#B61D2F'
+    socks:
+      colour: '#B61D2F'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Real_Sociedad
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

@@ -1,0 +1,38 @@
+team: football/team/esp/barcelona
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#041D63'
+      pattern: stripes
+      patternColour: '#C30842'
+    shorts:
+      colour: '#040037'
+    socks:
+      colour: '#05003B'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#7E1FDF'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#89DAD4'
+      pattern: halves
+      patternColour: '#03B9C8'
+    shorts:
+      colour: '#89DAD4'
+    socks:
+      colour: '#88D9D3'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Barcelona
+  note: 2026-27 kits from the club's Wikipedia kit infobox (season-named pattern files);
+    pattern and colours read from the rendered infobox, hex measured from its images,
+    so shades are approximate.
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

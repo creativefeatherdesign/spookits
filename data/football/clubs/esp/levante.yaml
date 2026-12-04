@@ -1,0 +1,28 @@
+id: football/club/esp/levante
+country: football/country/esp
+names:
+  en: Levante
+short: Levante
+city: Valencia
+colours:
+  primary: '#070842'
+  secondary: '#85132C'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#070842'
+  - '#85132C'
+  initials: LEV
+teams:
+- id: football/team/esp/levante
+  category: men
+  names:
+    en: Levante
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Levante_UD
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia

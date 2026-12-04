@@ -1,0 +1,27 @@
+id: football/club/esp/getafe
+country: football/country/esp
+names:
+  en: Getafe
+short: Getafe
+city: Getafe
+colours:
+  primary: '#0000FF'
+  secondary: '#7C1020'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FF'
+  initials: GET
+teams:
+- id: football/team/esp/getafe
+  category: men
+  names:
+    en: Getafe
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Getafe_CF
+  note: Name and city from Wikipedia and LaLiga; club colours follow the sourced 2026-27
+    home kit. Badge initials are LaLiga's three-letter club code.
+  checked: '2026-12-04'
+  basis: wikipedia
