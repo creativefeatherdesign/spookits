@@ -1,0 +1,36 @@
+team: football/team/ita/frosinone
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F0D15F'
+    shorts:
+      colour: '#F0D15F'
+    socks:
+      colour: '#F0D15F'
+  away:
+    shirt:
+      colour: '#FEFEF3'
+    shorts:
+      colour: '#FEFEF3'
+    socks:
+      colour: '#FEFEF3'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Frosinone_Calcio
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home yellow with blue accents. Away off-white with
+    navy and yellow trim. Third black (infobox). Footy Headlines: https://www.footyheadlines.com/5057587566/frosinone-calcio-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

@@ -1,0 +1,27 @@
+id: football/club/ita/como
+country: football/country/ita
+names:
+  en: Como
+short: Como
+city: Como
+colours:
+  primary: '#215AAE'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#215AAE'
+  initials: COM
+teams:
+- id: football/team/ita/como
+  category: men
+  names:
+    en: Como
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Como_1907
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

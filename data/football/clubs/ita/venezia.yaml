@@ -1,0 +1,27 @@
+id: football/club/ita/venezia
+country: football/country/ita
+names:
+  en: Venezia
+short: Venezia
+city: Venice
+colours:
+  primary: '#000000'
+  secondary: '#ECE3DA'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: VEN
+teams:
+- id: football/team/ita/venezia
+  category: men
+  names:
+    en: Venezia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Venezia_FC
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

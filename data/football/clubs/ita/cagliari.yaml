@@ -1,0 +1,28 @@
+id: football/club/ita/cagliari
+country: football/country/ita
+names:
+  en: Cagliari
+short: Cagliari
+city: Cagliari
+colours:
+  primary: '#AE0C21'
+  secondary: '#022249'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#AE0C21'
+  - '#022249'
+  initials: CAG
+teams:
+- id: football/team/ita/cagliari
+  category: men
+  names:
+    en: Cagliari
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Cagliari_Calcio
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

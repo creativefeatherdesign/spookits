@@ -1,0 +1,27 @@
+id: football/club/ita/frosinone
+country: football/country/ita
+names:
+  en: Frosinone
+short: Frosinone
+city: Frosinone
+colours:
+  primary: '#F0D15F'
+  secondary: '#FEFEF3'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#F0D15F'
+  initials: FRO
+teams:
+- id: football/team/ita/frosinone
+  category: men
+  names:
+    en: Frosinone
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Frosinone_Calcio
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

@@ -1,0 +1,39 @@
+team: football/team/ita/ac-milan
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#3B3A3F'
+    shorts:
+      colour: '#3B3A3F'
+    socks:
+      colour: '#3B3A3F'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AC_Milan
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home thick red and black stripes with black shorts
+    and socks (Footy Headlines; the infobox lists white shorts). Away white with white
+    shorts and socks. Third charcoal grey with charcoal shorts and socks. Footy Headlines:
+    https://www.footyheadlines.com/2025/11/milan-26-27-home-kit.html ; https://www.footyheadlines.com/2025/12/milan-26-27-away-kit.html
+    ; https://www.footyheadlines.com/2025/12/milan-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

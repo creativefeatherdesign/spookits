@@ -1,0 +1,41 @@
+team: football/team/ita/inter-milan
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#0030F2'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#737B85'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Inter_Milan
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home black and blue stripes (black stripes thicker;
+    drawn evenly). Away white with faint light blue pinstripes (infobox only, not
+    drawn). Third iron grey with a black horizontal band (not drawn), black shorts
+    and socks. Footy Headlines: https://www.footyheadlines.com/2025/08/inter-milan-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2025/11/new-inter-milan-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

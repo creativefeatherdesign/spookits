@@ -1,0 +1,6 @@
+id: football/country/ita
+iso: it
+names:
+  en: Italy
+continent: europe
+confederation: football/confederation/uefa

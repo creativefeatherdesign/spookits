@@ -1,0 +1,27 @@
+id: football/club/ita/torino
+country: football/country/ita
+names:
+  en: Torino
+short: Torino
+city: Turin
+colours:
+  primary: '#6A222A'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#6A222A'
+  initials: TOR
+teams:
+- id: football/team/ita/torino
+  category: men
+  names:
+    en: Torino
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Torino_FC
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

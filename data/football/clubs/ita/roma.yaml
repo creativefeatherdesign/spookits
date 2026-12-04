@@ -1,0 +1,27 @@
+id: football/club/ita/roma
+country: football/country/ita
+names:
+  en: Roma
+short: Roma
+city: Rome
+colours:
+  primary: '#980729'
+  secondary: '#681F30'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#980729'
+  initials: ROM
+teams:
+- id: football/team/ita/roma
+  category: men
+  names:
+    en: Roma
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AS_Roma
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

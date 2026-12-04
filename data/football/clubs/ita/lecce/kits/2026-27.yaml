@@ -1,0 +1,41 @@
+team: football/team/ita/lecce
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+      pattern: stripes
+      patternColour: '#FF0000'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/US_Lecce
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and yellow vertical stripes with navy collar.
+    Away white with a yellow and red chest stripe (not drawn). Third deep navy with
+    a wavy graphic (not drawn). Footy Headlines: https://www.footyheadlines.com/3670764410/adidas-lecce-26-27-home-kit-released-no-more-in-house-kits.html
+    ; https://www.footyheadlines.com/1701508196/adidas-lecce-26-27-away-kit-released-no-more-in-house-kits.html
+    ; https://www.footyheadlines.com/3188695991/adidas-lecce-26-27-third-kit-released-no-more-in-house-kits.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

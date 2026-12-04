@@ -1,0 +1,41 @@
+team: football/team/ita/udinese
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#000066'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+  third:
+    shirt:
+      colour: '#E5E7DA'
+    shorts:
+      colour: '#E5E7DA'
+    socks:
+      colour: '#E5E7DA'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Udinese_Calcio
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home white and black stripes with golden trim. Away
+    navy with a geometric pattern (not drawn). Third off-white cream with black curved
+    side panels (not drawn). Footy Headlines: https://www.footyheadlines.com/9050822027/udinese-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0699797498/udinese-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0919749553/udinese-26-27-third-kit-released-130th-anniversary-design-by-giuseppe-buccinna.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

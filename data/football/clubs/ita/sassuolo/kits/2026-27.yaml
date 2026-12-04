@@ -1,0 +1,44 @@
+team: football/team/ita/sassuolo
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#00963E'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#0044FF'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#0044FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/US_Sassuolo_Calcio
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home black and green stripes. Away white with a light
+    grey floral pattern (not drawn); no away colours in the infobox, so white shorts
+    and socks are assumed. Third electro royal blue with thin white pinstripes. City
+    is the stadium location in the season article. Footy Headlines: https://www.footyheadlines.com/4910758688/sassuolo-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/5498755084/sassuolo-26-27-away-kit-released-tribute-to-daffodil.html
+    ; https://www.footyheadlines.com/9398756704/sassuolo-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

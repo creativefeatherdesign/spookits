@@ -1,0 +1,35 @@
+team: football/team/ita/napoli
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#5F8EE6'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#5F8EE6'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#0297DE'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SSC_Napoli
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Centenary home in sky blue with a polo collar. Away
+    white with blue vertical pinstripes. Third left out: the infobox shows a red shirt,
+    while Footy Headlines describes a dark navy European third kit. Footy Headlines:
+    https://www.footyheadlines.com/4471050629/napoli-26-27-centenary-home-kit-revealed.html
+    ; https://www.footyheadlines.com/5794144435/napoli-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/4964449854/ea7-napoli-26-27-euro-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

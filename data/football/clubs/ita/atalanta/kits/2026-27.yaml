@@ -1,0 +1,42 @@
+team: football/team/ita/atalanta
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#0060F0'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#E2CAB0'
+    shorts:
+      colour: '#E2CAB0'
+    socks:
+      colour: '#E2CAB0'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Atalanta_BC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home black and blue stripes. Away white with a geometric
+    chest-and-sleeve band (not drawn), white shorts and socks. Third beige ("Toasted
+    Sesame") read from the infobox image; the infobox lists orange shorts and socks,
+    which Footy Headlines does not mention, so beige is used throughout. Footy Headlines:
+    https://www.footyheadlines.com/7302337265/atalanta-26-27-home-kit-released-new-logo.html
+    ; https://www.footyheadlines.com/8709806937/atalanta-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/1252911159/atalanta-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

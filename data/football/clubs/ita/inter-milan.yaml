@@ -1,0 +1,28 @@
+id: football/club/ita/inter-milan
+country: football/country/ita
+names:
+  en: Inter Milan
+short: Inter Milan
+city: Milan
+colours:
+  primary: '#000000'
+  secondary: '#0030F2'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#0030F2'
+  initials: IM
+teams:
+- id: football/team/ita/inter-milan
+  category: men
+  names:
+    en: Inter Milan
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Inter_Milan
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

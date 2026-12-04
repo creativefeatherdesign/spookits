@@ -1,0 +1,40 @@
+team: football/team/ita/bologna
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#04043D'
+      pattern: stripes
+      patternColour: '#D60000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#04043D'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#00003C'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#EDC679'
+    shorts:
+      colour: '#EDC679'
+    socks:
+      colour: '#EDC679'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bologna_FC_1909
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and blue vertical stripes. Away white with
+    navy and red accents. Third gold with dark blue collar and cuffs. Footy Headlines:
+    https://www.footyheadlines.com/2026/05/bologna-26-27-home-kit.html ; https://www.footyheadlines.com/2026/07/bologna-26-27-away-kit.html
+    ; https://www.footyheadlines.com/8471479947/bologna-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

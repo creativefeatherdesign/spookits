@@ -1,0 +1,10 @@
+id: football/competition/ita/serie-a
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/ita
+names:
+  en: Serie A
+  it: Serie A
+short: Serie A

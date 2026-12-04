@@ -1,0 +1,28 @@
+id: football/club/ita/atalanta
+country: football/country/ita
+names:
+  en: Atalanta
+short: Atalanta
+city: Bergamo
+colours:
+  primary: '#000000'
+  secondary: '#0060F0'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#0060F0'
+  initials: ATA
+teams:
+- id: football/team/ita/atalanta
+  category: men
+  names:
+    en: Atalanta
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Atalanta_BC
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

@@ -1,0 +1,39 @@
+team: football/team/ita/juventus
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFA8C6'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFA8C6'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Juventus_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home black and white stripes, white shorts and socks.
+    Away pink (infobox). Third black with gold and grey details and a flame design
+    (not drawn), black shorts and socks. Footy Headlines: https://www.footyheadlines.com/2025/08/juventus-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2025/08/juventus-26-27-away-kit.html ; https://www.footyheadlines.com/2025/08/new-juventus-26-27-home-away-third-kits.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

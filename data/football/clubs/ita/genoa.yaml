@@ -1,0 +1,28 @@
+id: football/club/ita/genoa
+country: football/country/ita
+names:
+  en: Genoa
+short: Genoa
+city: Genoa
+colours:
+  primary: '#AE1919'
+  secondary: '#00263E'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#AE1919'
+  - '#00263E'
+  initials: GEN
+teams:
+- id: football/team/ita/genoa
+  category: men
+  names:
+    en: Genoa
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Genoa_CFC
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

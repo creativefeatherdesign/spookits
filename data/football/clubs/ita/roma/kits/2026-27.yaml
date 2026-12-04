@@ -1,0 +1,38 @@
+team: football/team/ita/roma
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#980729'
+      sleeves: '#681F30'
+    shorts:
+      colour: '#681F30'
+    socks:
+      colour: '#980729'
+  away:
+    shirt:
+      colour: '#ECE3DA'
+    shorts:
+      colour: '#ECE3DA'
+    socks:
+      colour: '#ECE3DA'
+  third:
+    shirt:
+      colour: '#45464A'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AS_Roma
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home two tones of red (deeper on the shoulders) with
+    burgundy shorts and socks. Away ecru with a red and yellow chest band (not drawn),
+    off-white shorts and socks. Third predominantly black (dark grey in the infobox)
+    with black shorts and socks. Footy Headlines: https://www.footyheadlines.com/2025/09/as-roma-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2025/11/as-roma-26-27-away-kit.html ; https://www.footyheadlines.com/2025/11/roma-26-27-third-kit.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades

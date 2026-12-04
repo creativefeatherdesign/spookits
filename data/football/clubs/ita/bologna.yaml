@@ -1,0 +1,28 @@
+id: football/club/ita/bologna
+country: football/country/ita
+names:
+  en: Bologna
+short: Bologna
+city: Bologna
+colours:
+  primary: '#04043D'
+  secondary: '#D60000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#04043D'
+  - '#D60000'
+  initials: BOL
+teams:
+- id: football/team/ita/bologna
+  category: men
+  names:
+    en: Bologna
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bologna_FC_1909
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

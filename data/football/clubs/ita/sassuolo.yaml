@@ -1,0 +1,28 @@
+id: football/club/ita/sassuolo
+country: football/country/ita
+names:
+  en: Sassuolo
+short: Sassuolo
+city: Reggio Emilia
+colours:
+  primary: '#00963E'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#00963E'
+  - '#000000'
+  initials: SAS
+teams:
+- id: football/team/ita/sassuolo
+  category: men
+  names:
+    en: Sassuolo
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/US_Sassuolo_Calcio
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

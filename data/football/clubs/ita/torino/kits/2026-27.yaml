@@ -1,0 +1,41 @@
+team: football/team/ita/torino
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#6A222A'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: sash
+      patternColour: '#971721'
+    shorts:
+      colour: '#65001B'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#323D4E'
+    shorts:
+      colour: '#323D4E'
+    socks:
+      colour: '#323D4E'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Torino_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home maroon with white shorts and black socks. Away
+    white with a maroon-red diagonal sash, read from the infobox image (the sash runs
+    the other way on the real shirt); away socks not in the infobox. Third dark blue
+    (Footy Headlines) shown in the infobox shade. Footy Headlines: https://www.footyheadlines.com/1193346114/torino-fc-26-27-120th-anniversary-home-kit-released.html
+    ; https://www.footyheadlines.com/6767651283/torino-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/6128554595/torino-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

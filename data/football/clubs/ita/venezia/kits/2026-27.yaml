@@ -1,0 +1,33 @@
+team: football/team/ita/venezia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#ECE3DA'
+    shorts:
+      colour: '#ECE3DA'
+    socks:
+      colour: '#ECE3DA'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Venezia_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home black with a split green and orange chest band
+    (not drawn). Away off-white and cream with orange and green sleeve gradients (not
+    drawn). Third left out: Footy Headlines describes deep red with red shorts and
+    socks, but the infobox shows plain black. Footy Headlines: https://www.footyheadlines.com/6713722634/venezia-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0029176233/venezia-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/2403960374/venezia-26-27-third-kit-released-new-alternative-crest.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

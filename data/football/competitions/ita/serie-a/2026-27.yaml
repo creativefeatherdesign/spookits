@@ -1,0 +1,33 @@
+id: football/season/ita-serie-a-2026-27
+competition: football/competition/ita/serie-a
+season: 2026-27
+start: '2026-08-22'
+end: '2027-05-30'
+teams:
+- football/team/ita/atalanta
+- football/team/ita/bologna
+- football/team/ita/cagliari
+- football/team/ita/como
+- football/team/ita/fiorentina
+- football/team/ita/frosinone
+- football/team/ita/genoa
+- football/team/ita/inter-milan
+- football/team/ita/juventus
+- football/team/ita/lazio
+- football/team/ita/lecce
+- football/team/ita/ac-milan
+- football/team/ita/monza
+- football/team/ita/napoli
+- football/team/ita/parma
+- football/team/ita/roma
+- football/team/ita/sassuolo
+- football/team/ita/torino
+- football/team/ita/udinese
+- football/team/ita/venezia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: 20 clubs and dates from the 2026-27 Serie A Wikipedia article. legaseriea.it
+    served a bot check, so the official list was not checked.

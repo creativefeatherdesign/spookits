@@ -1,0 +1,32 @@
+team: football/team/ita/cagliari
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#AE0C21'
+      pattern: halves
+      patternColour: '#022249'
+    shorts:
+      colour: '#022249'
+    socks:
+      colour: '#022249'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Cagliari_Calcio
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and blue halves, navy shorts and socks. Away
+    white with red and navy accents. Third (sand with black sleeves) left out: the
+    infobox still shows the 2025-26 third kit. Footy Headlines: https://www.footyheadlines.com/4832275499/cagliari-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2026/05/new-cagliari-26-27-away-kit.html ; https://www.footyheadlines.com/5941525302/cagliari-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

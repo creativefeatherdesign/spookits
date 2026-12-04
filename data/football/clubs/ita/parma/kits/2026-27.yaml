@@ -1,0 +1,40 @@
+team: football/team/ita/parma
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFD900'
+      pattern: hoops
+      patternColour: '#0063B0'
+    shorts:
+      colour: '#FFCF00'
+    socks:
+      colour: '#FFCF00'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Parma_Calcio_1913
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home warm white with the black cross (not drawn; no
+    cross pattern yet). Away yellow with thick blue horizontal stripes, yellow shorts
+    and socks. Third black with pink details. Footy Headlines: https://www.footyheadlines.com/6385836435/parma-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0005152986/parma-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0373641678/parma-26-27-third-kit-released.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

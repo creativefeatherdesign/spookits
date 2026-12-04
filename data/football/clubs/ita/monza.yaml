@@ -1,0 +1,27 @@
+id: football/club/ita/monza
+country: football/country/ita
+names:
+  en: Monza
+short: Monza
+city: Monza
+colours:
+  primary: '#FF0000'
+  secondary: '#F1F1F1'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: MON
+teams:
+- id: football/team/ita/monza
+  category: men
+  names:
+    en: Monza
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AC_Monza
+  checked: '2026-12-04'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Serie A Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

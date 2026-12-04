@@ -1,0 +1,44 @@
+team: football/team/ita/genoa
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#AE1919'
+      pattern: halves
+      patternColour: '#00263E'
+    shorts:
+      colour: '#000040'
+    socks:
+      colour: '#000040'
+  away:
+    shirt:
+      colour: '#F2E8DC'
+    shorts:
+      colour: '#F2E8DC'
+    socks:
+      colour: '#F2E8DC'
+  third:
+    shirt:
+      colour: '#00263E'
+      pattern: hoops
+      patternColour: '#AE1919'
+    shorts:
+      colour: '#00263E'
+    socks:
+      colour: '#00263E'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Genoa_CFC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and navy halves. Away all-white (off-white
+    in the infobox image) with a red/navy split collar; away shorts and socks not
+    stated, matched to the shirt. Third red and navy hoops with navy shorts and socks
+    (Footy Headlines; the infobox still shows the 2025-26 third kit, so the red and
+    navy shades are taken from the home kit). Footy Headlines: https://www.footyheadlines.com/4801952641/genoa-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0511247532/genoa-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/4606705168/genoa-26-27-rossoblu-third-kit-released-133rd-anniversary-tribute-to-english-roots.html'
+  checked: '2026-12-04'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
