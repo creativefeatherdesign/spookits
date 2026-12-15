@@ -6,8 +6,7 @@
     "id",
     "iso",
     "names",
-    "continent",
-    "confederation"
+    "continent"
   ],
   "additionalProperties": false,
   "properties": {
@@ -35,7 +34,8 @@
     },
     "confederation": {
       "type": "string",
-      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$",
+      "description": "Football confederation the country belongs to; leave out for countries with none (e.g. Monaco, whose club plays in the French league)"
     }
   }
 }
