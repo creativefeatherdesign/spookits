@@ -1,0 +1,28 @@
+id: football/club/prt/casa-pia
+country: football/country/prt
+names:
+  en: Casa Pia
+short: Casa Pia
+city: Lisbon
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: CP
+teams:
+- id: football/team/prt/casa-pia
+  category: men
+  names:
+    en: Casa Pia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Casa_Pia_A.C.
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

@@ -1,0 +1,36 @@
+team: football/team/prt/alverca
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  third:
+    shirt:
+      colour: '#2B2B2B'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1773878541/alverca-26-27-home-away-and-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with a red vertical stripe on the left bordered in blue; away the inverse
+    in blue (Footy Headlines; single stripe not drawn). The 2026-27 infobox has the
+    same two shirts but labels the blue one as home. Third black and anthracite with
+    horizontal striping (not drawn). Footy Headlines: https://www.footyheadlines.com/1773878541/alverca-26-27-home-away-and-third-kits-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - exact-shades

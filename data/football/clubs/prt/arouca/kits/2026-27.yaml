@@ -1,0 +1,29 @@
+team: football/team/prt/arouca
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#002244'
+    socks:
+      colour: '#FFFF00'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0709288601/fc-arouca-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home yellow with navy accents, dark navy shorts and yellow socks. Third black
+    with white trim, black shorts and socks (Footy Headlines). Shades from the infobox,
+    which does not name a season. Away not described: left out. Footy Headlines: https://www.footyheadlines.com/0709288601/fc-arouca-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/4640926488/fc-arouca-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - exact-shades

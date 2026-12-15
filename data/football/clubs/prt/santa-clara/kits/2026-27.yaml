@@ -1,0 +1,32 @@
+team: football/team/prt/santa-clara
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#FFDD00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/C.D._Santa_Clara
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home red with a dark red pattern (not drawn),
+    red shorts and socks (Footy Headlines; the infobox lists white shorts). Away white
+    with blue waves (not drawn; leak article, matching the infobox). Third (royal
+    blue) left out: no colour values. Footy Headlines: https://www.footyheadlines.com/7547316190/no-more-umbro-puma-santa-clara-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2037874244/santa-clara-26-27-away-kit-leaked.html
+    ; https://www.footyheadlines.com/2820478543/santa-clara-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

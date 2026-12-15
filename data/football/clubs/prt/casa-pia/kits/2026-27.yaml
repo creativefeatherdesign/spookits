@@ -1,0 +1,31 @@
+team: football/team/prt/casa-pia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Casa_Pia_A.C.
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home black and away white with red trim.
+    Third (red and light blue hoops) left out: no colour values in the infobox. Footy
+    Headlines: https://www.footyheadlines.com/4690267943/casa-pia-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/7961642430/casa-pia-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

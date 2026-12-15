@@ -1,0 +1,26 @@
+team: football/team/prt/estoril-praia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE000'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#0033FF'
+    socks:
+      colour: '#0033FF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/4662831010/no-more-kappa-reebok-estoril-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home yellow with white pinstripes and blue crest (Footy Headlines). Shades and
+    blue shorts and socks from the older infobox kit. Away (grey with blue-green sea
+    pattern) left out: no colour values. Footy Headlines: https://www.footyheadlines.com/4662831010/no-more-kappa-reebok-estoril-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2639329479/reebok-estoril-26-27-away-kit-released-no-more-kappa.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

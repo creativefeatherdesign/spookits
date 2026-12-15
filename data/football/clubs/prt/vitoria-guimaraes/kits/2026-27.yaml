@@ -1,0 +1,24 @@
+team: football/team/prt/vitoria-guimaraes
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5894158019/hummel-vitoria-sc-26-27-home-away-kits-released-no-more-macron.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with black accents (Footy Headlines; the infobox still shows 2024-25).
+    Shorts and socks not stated, matched to the shirt. Away (colour not stated) and
+    third (yellow with stripes) left out. Footy Headlines: https://www.footyheadlines.com/5894158019/hummel-vitoria-sc-26-27-home-away-kits-released-no-more-macron.html
+    ; https://www.footyheadlines.com/5803011781/hummel-vitoria-sc-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

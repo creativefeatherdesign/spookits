@@ -1,0 +1,25 @@
+team: football/team/prt/moreirense
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#008000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Moreirense_F.C.
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. No 2026-27 colour description found (Footy
+    Headlines says only "classic colours"). Home shown in club colours from the infobox,
+    which still shows the 2019-20 kit. Footy Headlines: https://www.footyheadlines.com/7659720662/moreirense-26-27-home-kit-revealed.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

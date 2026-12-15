@@ -1,0 +1,28 @@
+id: football/club/prt/arouca
+country: football/country/prt
+names:
+  en: Arouca
+short: Arouca
+city: Arouca
+colours:
+  primary: '#FFFF00'
+  secondary: '#002244'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: ARO
+teams:
+- id: football/team/prt/arouca
+  category: men
+  names:
+    en: Arouca
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/F.C._Arouca
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

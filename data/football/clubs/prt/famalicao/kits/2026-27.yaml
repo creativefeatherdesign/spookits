@@ -1,0 +1,26 @@
+team: football/team/prt/famalicao
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/F.C._Famalic%C3%A3o
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. No 2026-27 home or away description found
+    (the Footy Headlines kits article has no text; web search found none). Home shown
+    in club colours from the infobox, which still shows the 2024-25 kit. Third (mint
+    green) left out: no colour value. Footy Headlines: https://www.footyheadlines.com/5967214814/fc-famalicao-26-27-kits-revealed.html
+    ; https://www.footyheadlines.com/1393259085/fc-famalicao-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,33 @@
+team: football/team/prt/rio-ave
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#007711'
+    shorts:
+      colour: '#007711'
+    socks:
+      colour: '#007711'
+  away:
+    shirt:
+      colour: '#000055'
+      sleeves: '#87CEEB'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Rio_Ave_F.C.
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home green and white stripes with white
+    sleeves. Away navy with light blue horizontal graphics (not drawn) and light blue
+    sleeves, navy shorts and socks. Footy Headlines: https://www.footyheadlines.com/0745184812/rio-ave-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0918377865/rio-ave-26-27-away-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

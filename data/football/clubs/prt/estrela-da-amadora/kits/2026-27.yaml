@@ -1,0 +1,35 @@
+team: football/team/prt/estrela-da-amadora
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#006633'
+      pattern: stripes
+      patternColour: '#600020'
+      sleeves: '#600020'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home green and maroon vertical stripes separated
+    by thin white lines, maroon sleeves. Away white with a green and maroon stripe
+    on the left chest (not drawn). Third (sky blue with a green chest block) left
+    out: no colour values. Footy Headlines: https://www.footyheadlines.com/1747733699/adidas-estrela-da-amadora-26-27-home-away-kits-released-no-more-umbro.html
+    ; https://www.footyheadlines.com/4799526505/cf-estrela-da-amadora-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

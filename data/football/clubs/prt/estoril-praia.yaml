@@ -1,0 +1,28 @@
+id: football/club/prt/estoril-praia
+country: football/country/prt
+names:
+  en: Estoril Praia
+short: Estoril Praia
+city: Estoril
+colours:
+  primary: '#FFE000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFE000'
+  initials: EP
+teams:
+- id: football/team/prt/estoril-praia
+  category: men
+  names:
+    en: Estoril Praia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/G.D._Estoril_Praia
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

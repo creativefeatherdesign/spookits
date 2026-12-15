@@ -1,0 +1,10 @@
+id: football/competition/prt/liga-portugal
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/prt
+names:
+  en: Liga Portugal
+  pt: Liga Portugal
+short: Liga Portugal

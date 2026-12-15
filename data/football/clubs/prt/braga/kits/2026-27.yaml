@@ -1,0 +1,25 @@
+team: football/team/prt/braga
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/S.C._Braga
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home red body with white sleeves. Away (turquoise
+    and petrol blue) and third (burgundy) left out: the infobox still shows 2025-26
+    kits and Footy Headlines gives no colour values. Footy Headlines: https://www.footyheadlines.com/8048167681/braga-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3546217383/sc-braga-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/7108694804/sc-braga-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

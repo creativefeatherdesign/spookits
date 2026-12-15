@@ -1,0 +1,40 @@
+team: football/team/prt/porto
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#0022EA'
+    shorts:
+      colour: '#0122EB'
+    socks:
+      colour: '#0122EB'
+  away:
+    shirt:
+      colour: '#41001D'
+    shorts:
+      colour: '#41001D'
+    socks:
+      colour: '#41001D'
+  third:
+    shirt:
+      colour: '#BAE0E3'
+    shorts:
+      colour: '#BAE0E3'
+    socks:
+      colour: '#BAE0E3'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Porto
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home thick blue and white stripes with blue
+    shorts and socks (Footy Headlines; the infobox lists white socks). Away ruby with
+    tonal stripes (not drawn). Third sky light blue with matching shorts and socks.
+    Footy Headlines: https://www.footyheadlines.com/2026/05/new-fc-porto-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/06/fc-porto-26-27-away-kit.html ; https://www.footyheadlines.com/2026/06/porto-26-27-third-kit.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

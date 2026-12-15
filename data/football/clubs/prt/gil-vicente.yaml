@@ -1,0 +1,28 @@
+id: football/club/prt/gil-vicente
+country: football/country/prt
+names:
+  en: Gil Vicente
+short: Gil Vicente
+city: Barcelos
+colours:
+  primary: '#0000FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FF'
+  initials: GV
+teams:
+- id: football/team/prt/gil-vicente
+  category: men
+  names:
+    en: Gil Vicente
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Gil_Vicente_F.C.
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

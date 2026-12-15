@@ -1,0 +1,29 @@
+id: football/club/prt/nacional
+country: football/country/prt
+names:
+  en: Nacional
+short: Nacional
+city: Funchal
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#FFFFFF'
+  initials: NAC
+teams:
+- id: football/team/prt/nacional
+  category: men
+  names:
+    en: Nacional
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/C.D._Nacional
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

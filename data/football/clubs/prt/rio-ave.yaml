@@ -1,0 +1,29 @@
+id: football/club/prt/rio-ave
+country: football/country/prt
+names:
+  en: Rio Ave
+short: Rio Ave
+city: Vila do Conde
+colours:
+  primary: '#007711'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#007711'
+  - '#FFFFFF'
+  initials: RA
+teams:
+- id: football/team/prt/rio-ave
+  category: men
+  names:
+    en: Rio Ave
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Rio_Ave_F.C.
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Primeira Liga Wikipedia article; club colours
+    follow the 2026-27 home kit as sourced. Badge initials are generic, built from
+    the name.

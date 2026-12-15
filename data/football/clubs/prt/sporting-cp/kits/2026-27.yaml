@@ -1,0 +1,34 @@
+team: football/team/prt/sporting-cp
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: hoops
+      patternColour: '#06442E'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#D3B06C'
+    shorts:
+      colour: '#D3B06C'
+    socks:
+      colour: '#D3B06C'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sporting_CP
+  note: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images,
+    measured), so shades are approximate. Home green and white hoops with black shorts;
+    hooped socks drawn white. Away gold with black Total 90-style piping (not drawn).
+    The infobox third (plain dark green, named for the 120th anniversary) is not described
+    elsewhere: left out. Footy Headlines: https://www.footyheadlines.com/0629045786/sporting-cp-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0063530881/gold-sporting-cp-26-27-away-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

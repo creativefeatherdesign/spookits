@@ -1,0 +1,31 @@
+id: football/season/prt-liga-portugal-2026-27
+competition: football/competition/prt/liga-portugal
+season: 2026-27
+start: '2026-08-07'
+end: '2027-05-16'
+teams:
+- football/team/prt/academico-de-viseu
+- football/team/prt/alverca
+- football/team/prt/arouca
+- football/team/prt/benfica
+- football/team/prt/braga
+- football/team/prt/casa-pia
+- football/team/prt/estoril-praia
+- football/team/prt/estrela-da-amadora
+- football/team/prt/famalicao
+- football/team/prt/gil-vicente
+- football/team/prt/maritimo
+- football/team/prt/moreirense
+- football/team/prt/nacional
+- football/team/prt/porto
+- football/team/prt/rio-ave
+- football/team/prt/santa-clara
+- football/team/prt/sporting-cp
+- football/team/prt/vitoria-guimaraes
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Primeira Liga Wikipedia article. ligaportugal.pt
+    loads its club list with JavaScript, so the official list was not checked.
