@@ -1,0 +1,32 @@
+team: football/team/fra/nice
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#FF0000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/OGC_Nice
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and black stripes. Away white. Third (metallic
+    gold) left out: the infobox gives no colours. Footy Headlines: https://www.footyheadlines.com/6363249397/ogc-nice-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/9758920610/ogc-nice-26-27-third-kit-released-10-year-memorial-tribute.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

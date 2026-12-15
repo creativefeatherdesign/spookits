@@ -1,0 +1,40 @@
+team: football/team/fra/lorient
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF6408'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFAE4'
+    shorts:
+      colour: '#FFFAE4'
+    socks:
+      colour: '#FFFAE4'
+  third:
+    shirt:
+      colour: '#0000CC'
+      sleeves: '#000033'
+    shorts:
+      colour: '#000033'
+    socks:
+      colour: '#000033'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Lorient
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home orange with a triangular pattern (not drawn);
+    white shorts and socks from the infobox. Away cream with a tonal pattern. Third
+    blue with navy sleeves, navy shorts and socks. Footy Headlines: https://www.footyheadlines.com/6803700183/fc-lorient-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/1953442209/fc-lorient-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/8157084825/lorient-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

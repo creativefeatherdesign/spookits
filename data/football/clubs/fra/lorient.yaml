@@ -1,0 +1,27 @@
+id: football/club/fra/lorient
+country: football/country/fra
+names:
+  en: Lorient
+short: Lorient
+city: Lorient
+colours:
+  primary: '#FF6408'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF6408'
+  initials: LOR
+teams:
+- id: football/team/fra/lorient
+  category: men
+  names:
+    en: Lorient
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Lorient
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ligue 1 Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

@@ -1,0 +1,43 @@
+team: football/team/fra/le-havre
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#8ED6F9'
+      sleeves: '#0D2142'
+    shorts:
+      colour: '#0D2142'
+    socks:
+      colour: '#0D2142'
+  away:
+    shirt:
+      colour: '#F0F7EF'
+    shorts:
+      colour: '#F0F7EF'
+    socks:
+      colour: '#F0F7EF'
+  third:
+    shirt:
+      colour: '#2E2427'
+      pattern: pinstripes
+      patternColour: '#8ED6F9'
+    shorts:
+      colour: '#2E2427'
+    socks:
+      colour: '#2E2427'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Le_Havre_AC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home sky blue fading to navy (gradient not drawn) with
+    navy sleeves, shorts and socks. Away very light sky blue with navy details. Third
+    deep brown with sky blue pinstripes, brown shorts and socks. Footy Headlines:
+    https://www.footyheadlines.com/4736822202/le-havre-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/8488602435/no-more-umbro-hummel-le-havre-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/3413202261/no-more-umbro-hummel-le-havre-ac-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

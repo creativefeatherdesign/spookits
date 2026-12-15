@@ -1,0 +1,41 @@
+team: football/team/fra/lens
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFF000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: sash
+      patternColour: '#FF0000'
+      patternColour2: '#FFF000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RC_Lens
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home yellow with embossed pinstripes (not drawn), red
+    shorts and socks. Away black with a tonal pattern and green details; the infobox
+    lists black shorts and socks. Third white with a red and yellow diagonal sash,
+    white shorts and socks. Footy Headlines: https://www.footyheadlines.com/2026/02/adidas-rc-lens-26-27-home-kit-no-more-puma.html
+    ; https://www.footyheadlines.com/2026/02/exclusive-adidas-rc-lens-26-27-away-kit.html
+    ; https://www.footyheadlines.com/5278046161/adidas-rc-lens-26-27-third-kit-released-no-more-puma.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades

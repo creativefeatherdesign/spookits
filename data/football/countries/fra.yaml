@@ -1,0 +1,6 @@
+id: football/country/fra
+iso: fr
+names:
+  en: France
+continent: europe
+confederation: football/confederation/uefa

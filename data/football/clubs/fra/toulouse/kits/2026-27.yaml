@@ -1,0 +1,35 @@
+team: football/team/fra/toulouse
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#3C0082'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#3C0082'
+    socks:
+      colour: '#3C0082'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#FF848F'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Toulouse_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home purple with thin vertical stripes (read from the
+    infobox image as pinstripes). Away white with thin pink pinstripes and a pink
+    and purple graphic on the lower torso (not drawn), white shorts and socks. Third
+    not in the infobox and not described: left out. Footy Headlines: https://www.footyheadlines.com/6885817493/toulouse-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/6611072830/toulouse-fc-26-27-away-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

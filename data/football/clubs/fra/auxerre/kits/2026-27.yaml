@@ -1,0 +1,39 @@
+team: football/team/fra/auxerre
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AJ_Auxerre
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home white with blue trim (infobox image). Away black
+    with a blue and white chest band and tonal hoops (not drawn), black shorts and
+    socks. Third blue with a broad central navy stripe (not drawn), blue shorts and
+    socks. Footy Headlines: https://www.footyheadlines.com/0693648386/aj-auxerre-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3919135729/aj-auxerre-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/4153636967/aj-auxerre-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

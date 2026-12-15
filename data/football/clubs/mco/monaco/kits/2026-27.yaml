@@ -1,0 +1,42 @@
+team: football/team/mco/monaco
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FE0000'
+    socks:
+      colour: '#FE0000'
+  away:
+    shirt:
+      colour: '#542D34'
+    shorts:
+      colour: '#542D34'
+    socks:
+      colour: '#542D34'
+  third:
+    shirt:
+      colour: '#C2EFE5'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#C2EFE5'
+    socks:
+      colour: '#C2EFE5'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AS_Monaco_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red upper half and white lower half split on a
+    diagonal (not drawn yet: shown red with white sleeves), red shorts and socks.
+    Away grape brown with brown shorts and socks. Third mint with wavy white vertical
+    stripes (drawn as pinstripes); third socks not in the infobox, matched to the
+    shirt. Footy Headlines: https://www.footyheadlines.com/2026/06/as-monaaco-26-27-home-kit.html
+    ; https://www.footyheadlines.com/8138466379/as-monaco-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/1709068239/as-monaco-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades

@@ -1,0 +1,39 @@
+team: football/team/fra/marseille
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#2C2C3E'
+    shorts:
+      colour: '#2C2C3E'
+    socks:
+      colour: '#2C2C3E'
+  third:
+    shirt:
+      colour: '#AEBBED'
+    shorts:
+      colour: '#AEBBED'
+    socks:
+      colour: '#AEBBED'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Olympique_de_Marseille
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home white with navy and gold details. Away deep ocean
+    blue with a sea-map pattern (not drawn; from a leak article, matching the infobox).
+    Third lavender with midnight blue details. Footy Headlines: https://www.footyheadlines.com/2026/04/puma-marseille-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/03/leaked-marseille-26-27-away-kit-to.html
+    ; https://www.footyheadlines.com/2026/03/new-marseille-26-27-third-kit.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

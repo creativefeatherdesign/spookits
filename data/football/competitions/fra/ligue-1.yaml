@@ -1,0 +1,10 @@
+id: football/competition/fra/ligue-1
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/fra
+names:
+  en: Ligue 1
+  fr: Ligue 1
+short: Ligue 1

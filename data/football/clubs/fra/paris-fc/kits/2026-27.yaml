@@ -1,0 +1,39 @@
+team: football/team/fra/paris-fc
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000060'
+    shorts:
+      colour: '#000060'
+    socks:
+      colour: '#000060'
+  away:
+    shirt:
+      colour: '#87CEEB'
+    shorts:
+      colour: '#87CEEB'
+    socks:
+      colour: '#87CEEB'
+  third:
+    shirt:
+      colour: '#F1DAC8'
+    shorts:
+      colour: '#F1DAC8'
+    socks:
+      colour: '#F1DAC8'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Paris_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home navy with sky blue details. Away light blue with
+    navy collar and cuffs, sky blue shorts and socks (Footy Headlines; the infobox
+    lists navy socks). Third light cream with dark blue and red accents; third shorts
+    and socks not stated, matched to the shirt. Footy Headlines: https://www.footyheadlines.com/8704381840/paris-fc-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3126325745/paris-fc-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/4991292580/paris-fc-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

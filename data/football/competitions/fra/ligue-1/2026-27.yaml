@@ -1,0 +1,31 @@
+id: football/season/fra-ligue-1-2026-27
+competition: football/competition/fra/ligue-1
+season: 2026-27
+start: '2026-08-21'
+end: '2027-05-29'
+teams:
+- football/team/fra/angers
+- football/team/fra/auxerre
+- football/team/fra/brest
+- football/team/fra/le-havre
+- football/team/fra/le-mans
+- football/team/fra/lens
+- football/team/fra/lille
+- football/team/fra/lorient
+- football/team/fra/lyon
+- football/team/fra/marseille
+- football/team/mco/monaco
+- football/team/fra/nice
+- football/team/fra/paris-fc
+- football/team/fra/paris-saint-germain
+- football/team/fra/rennes
+- football/team/fra/strasbourg
+- football/team/fra/toulouse
+- football/team/fra/troyes
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Ligue 1 Wikipedia article. ligue1.com
+    loads its club list with JavaScript, so the official list was not checked.

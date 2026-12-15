@@ -1,0 +1,39 @@
+team: football/team/fra/lille
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#221F64'
+    socks:
+      colour: '#221F64'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#24216A'
+    shorts:
+      colour: '#24216A'
+    socks:
+      colour: '#24216A'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Lille_OSC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red with a navy and white chest band (not drawn),
+    navy shorts and socks. Away white with a blue polo collar. Third midnight blue
+    with red fleur-de-lys details (not drawn), navy shorts and socks. Footy Headlines:
+    https://www.footyheadlines.com/0556758375/lille-26-27-home-kit-released.html ;
+    https://www.footyheadlines.com/8012212533/lille-26-27-away-kit-released.html ;
+    https://www.footyheadlines.com/0870197710/lille-26-27-third-kit-released-tribute-to-fleur-de-lys.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

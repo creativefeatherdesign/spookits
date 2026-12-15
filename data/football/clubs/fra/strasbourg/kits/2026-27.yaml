@@ -1,0 +1,42 @@
+team: football/team/fra/strasbourg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000DD'
+  away:
+    shirt:
+      colour: '#FAF7F0'
+    shorts:
+      colour: '#FAF7F0'
+    socks:
+      colour: '#FAF7F0'
+  third:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#000088'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home royal blue with a darker blue chest block (not
+    drawn). Away off-white with light and royal blue diamond bands (not drawn). Third
+    navy and black vertical stripes; black socks from the infobox, shorts matched.
+    Footy Headlines: https://www.footyheadlines.com/2026/04/rc-strasbourg-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2015849919/rc-strasbourg-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/7748883805/rc-strasbourg-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

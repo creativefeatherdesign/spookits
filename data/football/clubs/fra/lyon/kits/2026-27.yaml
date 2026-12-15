@@ -1,0 +1,39 @@
+team: football/team/fra/lyon
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#F45764'
+    shorts:
+      colour: '#8C2B4C'
+    socks:
+      colour: '#F35764'
+  third:
+    shirt:
+      colour: '#101010'
+    shorts:
+      colour: '#101010'
+    socks:
+      colour: '#101010'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Olympique_Lyonnais
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home white with blue raglan sleeves and a central red
+    and blue stripe (not drawn), blue shorts and white socks. Away red with tonal
+    stripes (not drawn). Third black with multicolour wavy shoulder stripes. Footy
+    Headlines: https://www.footyheadlines.com/2025/09/lyon-26-27-home-kit.html ; https://www.footyheadlines.com/2026/02/adidas-lyon-26-27-away-kit.html
+    ; https://www.footyheadlines.com/2025/09/lyon-26-27-third-kit.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

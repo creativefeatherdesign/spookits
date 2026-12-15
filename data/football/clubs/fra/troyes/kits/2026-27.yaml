@@ -1,0 +1,40 @@
+team: football/team/fra/troyes
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#FCEDDE'
+    shorts:
+      colour: '#FCEDDE'
+    socks:
+      colour: '#FCEDDE'
+  third:
+    shirt:
+      colour: '#01C59D'
+    shorts:
+      colour: '#01C59D'
+    socks:
+      colour: '#006D50'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/ES_Troyes_AC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home blue with a tonal half-timbered pattern. Away
+    cream ("Cat Alley" sunset tones); away shorts not in the infobox, matched to the
+    shirt. Third water green with a ripple pattern (not drawn), dark green socks;
+    shorts not stated. Footy Headlines: https://www.footyheadlines.com/5812662587/estac-troyes-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3152549953/es-troyes-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/3282921882/estac-troyes-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

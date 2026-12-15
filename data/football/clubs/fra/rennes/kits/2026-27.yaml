@@ -1,0 +1,39 @@
+team: football/team/fra/rennes
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#FFA8C8'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFA8C8'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Stade_Rennais_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red with black collar and cuffs. Away white with
+    a large painted black cross (not drawn). Third pastel pink with black shorts and
+    pink socks. Footy Headlines: https://www.footyheadlines.com/2026/05/puma-stade-rennais-26-27-home-kit.html
+    ; https://www.footyheadlines.com/6910392023/stade-rennais-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/9963219724/stade-rennais-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

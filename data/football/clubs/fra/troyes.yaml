@@ -1,0 +1,27 @@
+id: football/club/fra/troyes
+country: football/country/fra
+names:
+  en: Troyes
+short: Troyes
+city: Troyes
+colours:
+  primary: '#0000FF'
+  secondary: '#FCEDDE'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FF'
+  initials: TRO
+teams:
+- id: football/team/fra/troyes
+  category: men
+  names:
+    en: Troyes
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/ES_Troyes_AC
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ligue 1 Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

@@ -1,0 +1,43 @@
+team: football/team/fra/le-mans
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      pattern: stripes
+      patternColour: '#FFFF00'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#FFFF00'
+    socks:
+      colour: '#FFFF00'
+  third:
+    shirt:
+      colour: '#00534D'
+      pattern: checks
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#00514B'
+    socks:
+      colour: '#00514B'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Le_Mans_FC
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red and yellow vertical stripes with a beige centre
+    stripe (drawn red and yellow). Away yellow with a red chest band (not drawn).
+    Third green and white checks. Footy Headlines: https://www.footyheadlines.com/6164729849/no-more-kappa-adidas-le-mans-fc-26-27-home-and-away-kits-released.html
+    ; https://www.footyheadlines.com/7759034861/no-more-kappa-adidas-le-mans-26-27-third-kit-released.html
+    ; https://www.footyheadlines.com/1438064256/first-by-adidas-le-mans-fc-26-27-ligue-1-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

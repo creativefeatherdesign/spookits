@@ -1,0 +1,28 @@
+id: football/club/fra/angers
+country: football/country/fra
+names:
+  en: Angers
+short: Angers
+city: Angers
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#FFFFFF'
+  initials: ANG
+teams:
+- id: football/team/fra/angers
+  category: men
+  names:
+    en: Angers
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Angers_SCO
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ligue 1 Wikipedia article; club colours follow
+    the sourced 2026-27 home kit. Badge initials are generic, built from the name.

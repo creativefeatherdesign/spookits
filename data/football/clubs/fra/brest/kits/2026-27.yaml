@@ -1,0 +1,38 @@
+team: football/team/fra/brest
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E00000'
+    shorts:
+      colour: '#E00000'
+    socks:
+      colour: '#E00000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#00003A'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Stade_Brestois_29
+  note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
+    so shades are approximate. Home red in two shades with a white collar. Away white
+    (shorts and socks from the infobox). Third dark navy with yellow accents, dark
+    navy shorts and socks. Footy Headlines: https://www.footyheadlines.com/2882504147/brest-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/4004300634/brest-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/5903301629/stade-brestois-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks
