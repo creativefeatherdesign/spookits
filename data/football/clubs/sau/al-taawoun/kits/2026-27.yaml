@@ -1,0 +1,25 @@
+team: football/team/sau/al-taawoun
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FDCF17'
+    shorts:
+      colour: '#FDCF17'
+    socks:
+      colour: '#FDCF17'
+source:
+  verified: true
+  url: https://de.wikipedia.org/wiki/Al-Taawoun
+  note: 'No 2026-27 colour description could be read: Footy Headlines lists the kits
+    but links only to Football Kit Archive, which serves a bot check, and web search
+    found none. Home shown in club colours from the infobox, which still shows an
+    older season. Base colour from the German Wikipedia infobox, whose kits are older;
+    the English one has pattern images only.'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

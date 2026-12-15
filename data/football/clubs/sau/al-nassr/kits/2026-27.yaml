@@ -1,0 +1,40 @@
+team: football/team/sau/al-nassr
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#000044'
+    socks:
+      colour: '#FFFF00'
+  away:
+    shirt:
+      colour: '#00122C'
+    shorts:
+      colour: '#00122C'
+    socks:
+      colour: '#00122C'
+  third:
+    shirt:
+      colour: '#F5F3E8'
+    shorts:
+      colour: '#F5F3E8'
+    socks:
+      colour: '#F5F3E8'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Al-Nassr_FC
+  note: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern
+    images not measured), checked against Footy Headlines, so shades are approximate.
+    Home yellow with patterned collar and cuffs, navy shorts and yellow socks. Away
+    deep navy with pale yellow accents. Third off-white with subtle ornamental stripes
+    and gold details (not drawn), off-white shorts and socks (Footy Headlines). Footy
+    Headlines: https://www.footyheadlines.com/2026/05/adidas-al-nassr-26-27-home-kit.html
+    ; https://www.footyheadlines.com/8789600570/al-nassr-26-27-away-kit-released-first-with-trefoil.html
+    ; https://www.footyheadlines.com/8943542124/al-nassr-26-27-third-kit-leaked-official-images.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

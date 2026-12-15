@@ -1,0 +1,32 @@
+team: football/team/sau/neom
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#334CEB'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#0000DE'
+    socks:
+      colour: '#0000DD'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0000DE'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Neom_SC
+  note: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern
+    images not measured), checked against Footy Headlines, so shades are approximate.
+    Home vibrant blue with a pixelated pattern (not drawn) and white accents; away
+    white with light blue wavy horizontal stripes (not drawn) and blue trim (Footy
+    Headlines). Base colours from the German Wikipedia 2026-27 kits (the English infobox
+    still shows an older season). Footy Headlines: https://www.footyheadlines.com/8222116139/adidas-neom-sc-26-27-home-away-kits-released-no-more-puma.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades

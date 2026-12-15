@@ -1,7 +1,8 @@
 # Writes Saudi Pro League 2026-27 data. Where a club's Wikipedia infobox (English, or German for Al-Hilal,
-# Abha and Neom) shows 2026-27 pattern files, colours are measured from them; otherwise the kit comes from
-# Footy Headlines text (basis press) and hex values only approximate the named colours. Six clubs have no
-# readable 2026-27 description: their home kit shows club colours from the older infobox (home-kit gap).
+# Abha and Neom) shows the 2026-27 kits, its base hex values are used, checked against Footy Headlines text;
+# the pattern images were not measured (upload.wikimedia.org kept answering 429). Otherwise the kit comes
+# from Footy Headlines text (basis press) and hex values only approximate the named colours. Six clubs have
+# no readable 2026-27 description: their home kit shows club colours from an older infobox (home-kit gap).
 import os, sys, json, yaml, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 from bl_meta import initials
@@ -16,6 +17,7 @@ P = lambda c, p, k, **x: S(c, pattern=p, patternColour=k, **x)
 WIKI, PRESS, OLD = 'wikipedia', 'press', 'old'
 NOFH = ('No 2026-27 colour description could be read: Footy Headlines lists the kits but links only to Football Kit Archive, '
         'which serves a bot check, and web search found none. Home shown in club colours from the infobox, which still shows an older season.')
+OLDW = ' Base colour from the {} Wikipedia infobox, whose kits are older; the English one has pattern images only.'
 # slug, Wikipedia page (url), en name, city, FH key, basis, kits, note, extra gaps
 C = [
  ('abha', W + 'Abha_Club', 'Abha', 'Abha', 'Abha', PRESS,
@@ -38,18 +40,18 @@ C = [
   'Shades and away shorts and socks from the older infobox kit.', ['away-shorts-socks']),
  ('al-faisaly', W + 'Al_Faisaly_FC', 'Al-Faisaly', 'Harmah', None, OLD,
   {'home': same('#600020')}, NOFH, ['home-kit', 'away-kit', 'season-details']),
- ('al-fateh', W + 'Al_Fateh_SC', 'Al-Fateh', 'Al-Mubarraz', None, OLD,
-  {'home': same('@fateh')}, NOFH, ['home-kit', 'away-kit', 'season-details']),
+ ('al-fateh', 'https://it.wikipedia.org/wiki/Al-Fateh_Saudi_Club', 'Al-Fateh', 'Al-Mubarraz', None, OLD,
+  {'home': same('#0434B1')}, NOFH + ' Club colour blue (hex from the Italian Wikipedia infobox colour swatch; the infobox kits have pattern images only).', ['home-kit', 'away-kit', 'season-details']),
  ('al-fayha', W + 'Al-Fayha_Club', 'Al-Fayha', 'Majmaah', 'Al-Fayha', PRESS,
   {'home': kit(S('#F36532', trim='#000040'), '#F36532', '#F36532'), 'away': kit(S('#FFFFFF', trim='#F36532'), '#FFFFFF', '#FFFFFF'),
    'third': kit(S('#000080', trim='#87CEEB'), '#000080', '#000080')},
   'Home orange with navy cuff patterning; away white with orange side panels (not drawn) and orange trims; third deep blue with sky blue collar and cuffs (Footy Headlines). '
   'Orange shade from the older infobox. Shorts and socks not stated, matched to the shirt.', ['home-shorts-socks', 'away-shorts-socks']),
- ('al-hazem', W + 'Al-Hazem_FC', 'Al-Hazem', 'Ar Rass', None, OLD,
-  {'home': same('@hazem')}, NOFH, ['home-kit', 'away-kit', 'season-details']),
+ ('al-hazem', WDE + 'Al-Hazem', 'Al-Hazem', 'Ar Rass', None, OLD,
+  {'home': same('#FAEB20')}, NOFH + OLDW.format('German'), ['home-kit', 'away-kit', 'season-details']),
  ('al-hilal', WDE + urllib.parse.quote('Al-Hilal_(Saudi-Arabien)'), 'Al-Hilal', 'Riyadh', 'Al-Hilal', WIKI,
   {'home': same('#0839C3'), 'away': kit(S('#FFFFFF', trim='#000040'), '#FFFFFF', '#FFFFFF'), 'third': same('#000040')},
-  'Home "Blue Intense" with a tonal wavy dune graphic (not drawn) and silver logos; measured from the German Wikipedia 2026-27 kit (the English infobox still shows 2025-26). '
+  'Home "Blue Intense" with a tonal wavy dune graphic (not drawn) and silver logos; base colour from the German Wikipedia 2026-27 kit (the English infobox still shows 2025-26). '
   'Away white with a light blue swirl (not drawn) and navy details; third deep navy with navy shorts and socks (Footy Headlines).', ['away-shorts-socks']),
  ('al-ittihad', W + 'Al-Ittihad_Club_(Jeddah)', 'Al-Ittihad', 'Jeddah', 'Al-Ittihad', WIKI,
   {'home': kit(S('#FFDD00'), '#000000', '#000000'), 'away': kit(S('#D3D3D3', trim='#000000'), '#D3D3D3', '#D3D3D3'), 'third': same('#000000')},
@@ -75,14 +77,13 @@ C = [
   {'home': kit(P('#FFFFFF', 'stripes', '#000000', collar='#000000'), '#FFFFFF', '#FFFFFF'), 'away': kit(S('#000000', trim='#C9A227'), '#000000', '#000000')},
   'Home bold black and white vertical stripes with a black collar; away black with gold details and a subtle graphic (Footy Headlines). Shorts and socks not stated, matched to the shirt.',
   ['home-shorts-socks', 'away-shorts-socks']),
- ('al-taawoun', W + 'Al_Taawoun_FC', 'Al-Taawoun', 'Buraidah', None, OLD,
-  {'home': same('@taawoun')}, NOFH, ['home-kit', 'away-kit', 'season-details']),
+ ('al-taawoun', WDE + 'Al-Taawoun', 'Al-Taawoun', 'Buraidah', None, OLD,
+  {'home': same('#FDCF17')}, NOFH + OLDW.format('German'), ['home-kit', 'away-kit', 'season-details']),
  ('neom', W + 'Neom_SC', 'Neom', 'Tabuk', 'Neom', WIKI,
   {'home': kit(S('#334CEB', trim='#FFFFFF'), '#0000DE', '#0000DD'), 'away': kit(S('#FFFFFF', trim='#0000DE'), '#FFFFFF', '#FFFFFF')},
   'Home vibrant blue with a pixelated pattern (not drawn) and white accents; away white with light blue wavy horizontal stripes (not drawn) and blue trim (Footy Headlines). '
-  'Measured from the German Wikipedia 2026-27 kits (the English infobox still shows an older season).', []),
+  'Base colours from the German Wikipedia 2026-27 kits (the English infobox still shows an older season).', []),
 ]
-CLUB_COLOURS = json.load(open(os.path.join(os.path.dirname(__file__), 'saudipro-old-colours.json')))
 def dump(rel, obj):
     p = os.path.join(D, rel); os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, 'w') as f: yaml.safe_dump(obj, f, sort_keys=False, allow_unicode=True)
@@ -95,9 +96,6 @@ dump('competitions/sau/saudi-pro-league/2026-27.yaml', {'id': 'football/season/s
              'note': '18 clubs, cities and dates from the 2026-27 Saudi Pro League Wikipedia article (Arabic league name from its infobox). The league\'s own site was not checked.'}})
 WHITE = ('#FFFFFF',)
 for slug, wurl, en, city, fhk, basis, kits, note, gaps in C:
-    for k in kits.values():  # resolve club colours measured from older infobox images
-        for part in (k['shirt'], k['shorts'], k['socks']):
-            if part['colour'].startswith('@'): part['colour'] = CLUB_COLOURS[part['colour'][1:]]
     h = kits['home']['shirt']; prim = h['colour']; pat = h.get('pattern')
     if pat in ('stripes', 'hoops'):
         sec = h['patternColour']
@@ -106,6 +104,7 @@ for slug, wurl, en, city, fhk, basis, kits, note, gaps in C:
     else:
         sec = h.get('sleeves') or h.get('trim') or h.get('patternColour') or kits['home']['shorts']['colour']
         if sec == prim and 'away' in kits: sec = kits['away']['shirt']['colour']
+        if sec == prim and 'third' in kits: sec = kits['third']['shirt']['colour']
         if sec == prim: sec = '#000000' if prim == '#FFFFFF' else '#FFFFFF'
         if prim in WHITE: prim, sec = sec, prim
         badge = {'shape': 'shield-a', 'pattern': 'solid', 'colours': [prim]}
@@ -116,7 +115,7 @@ for slug, wurl, en, city, fhk, basis, kits, note, gaps in C:
         'teams': [{'id': f'football/team/sau/{slug}', 'category': 'men', 'names': {'en': en}}],
         'source': {'verified': True, 'url': W + urllib.parse.quote('2026–27_Saudi_Pro_League'), 'checked': CHECKED, 'basis': 'wikipedia',
                    'note': 'Name and city from the 2026-27 Saudi Pro League Wikipedia article; club colours follow the home kit as sourced. Badge initials are generic, built from the name.'}})
-    lead = {WIKI: 'Colours from the Wikipedia kit infobox (base hex and 2026-27 pattern images, measured), so shades are approximate. ',
+    lead = {WIKI: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern images not measured), checked against Footy Headlines, so shades are approximate. ',
             PRESS: 'Kit described by Footy Headlines; hex values approximate the named colours. ',
             OLD: ''}[basis]
     full = lead + note + (' Footy Headlines: ' + ' ; '.join(arts) if arts else '')

@@ -1,0 +1,40 @@
+team: football/team/sau/al-ittihad
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFDD00'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#D3D3D3'
+      trim: '#000000'
+    shorts:
+      colour: '#D3D3D3'
+    socks:
+      colour: '#D3D3D3'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)
+  note: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern
+    images not measured), checked against Footy Headlines, so shades are approximate.
+    Home yellow with two vertical stripes and a claw design (not drawn), black shorts
+    and socks. Away light grey with black trim; third black with light grey trim and
+    gold branding, black shorts and socks (Footy Headlines). Footy Headlines: https://www.footyheadlines.com/2928483225/al-ittihad-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0596276445/al-ittihad-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/6460676170/al-ittihad-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

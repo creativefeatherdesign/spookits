@@ -1,0 +1,27 @@
+id: football/club/sau/al-qadsiah
+country: football/country/sau
+names:
+  en: Al-Qadsiah
+short: Al-Qadsiah
+city: Khobar
+colours:
+  primary: '#FC1C14'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FC1C14'
+  initials: QAD
+teams:
+- id: football/team/sau/al-qadsiah
+  category: men
+  names:
+    en: Al-Qadsiah
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Saudi Pro League Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

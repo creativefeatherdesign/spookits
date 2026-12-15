@@ -1,0 +1,40 @@
+team: football/team/sau/al-hilal
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0839C3'
+    shorts:
+      colour: '#0839C3'
+    socks:
+      colour: '#0839C3'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#000040'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000040'
+    shorts:
+      colour: '#000040'
+    socks:
+      colour: '#000040'
+source:
+  verified: true
+  url: https://de.wikipedia.org/wiki/Al-Hilal_%28Saudi-Arabien%29
+  note: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern
+    images not measured), checked against Footy Headlines, so shades are approximate.
+    Home "Blue Intense" with a tonal wavy dune graphic (not drawn) and silver logos;
+    base colour from the German Wikipedia 2026-27 kit (the English infobox still shows
+    2025-26). Away white with a light blue swirl (not drawn) and navy details; third
+    deep navy with navy shorts and socks (Footy Headlines). Footy Headlines: https://www.footyheadlines.com/4586351155/al-hilal-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2026/05/al-hilal-26-27-away-kit.html ; https://www.footyheadlines.com/2026/05/al-hilal-26-27-third-kit.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades

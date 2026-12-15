@@ -1,0 +1,41 @@
+team: football/team/sau/al-kholood
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#8B0000'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#8B0000'
+    socks:
+      colour: '#8B0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#00563F'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3476010080/al-kholood-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home deep red with a tonal zig-zag graphic (not drawn) and white trim; away white
+    with deep green raglan sleeves; third black with dark green geometric patterns,
+    black shorts and socks (Footy Headlines). Home and away shorts and socks not stated,
+    matched to the shirt. Footy Headlines: https://www.footyheadlines.com/3476010080/al-kholood-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/1162959174/al-kholood-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

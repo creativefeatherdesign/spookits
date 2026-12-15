@@ -1,0 +1,24 @@
+team: football/team/sau/al-khaleej
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#FFFF00'
+    socks:
+      colour: '#FFFF00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Al-Khaleej_FC
+  note: 'No 2026-27 colour description could be read: Footy Headlines lists the kits
+    but links only to Football Kit Archive, which serves a bot check, and web search
+    found none. Home shown in club colours from the infobox, which still shows an
+    older season.'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,41 @@
+team: football/team/sau/al-fayha
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F36532'
+      trim: '#000040'
+    shorts:
+      colour: '#F36532'
+    socks:
+      colour: '#F36532'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#F36532'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000080'
+      trim: '#87CEEB'
+    shorts:
+      colour: '#000080'
+    socks:
+      colour: '#000080'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3762559963/al-fayha-fc-26-27-home-away-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home orange with navy cuff patterning; away white with orange side panels (not
+    drawn) and orange trims; third deep blue with sky blue collar and cuffs (Footy
+    Headlines). Orange shade from the older infobox. Shorts and socks not stated,
+    matched to the shirt. Footy Headlines: https://www.footyheadlines.com/3762559963/al-fayha-fc-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

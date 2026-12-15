@@ -1,0 +1,30 @@
+team: football/team/sau/al-ettifaq
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#006B3C'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FF0000'
+      trim: '#006B3C'
+    shorts:
+      colour: '#006B3C'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0023468090/al-ettifaq-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home green with a tonal wavy pattern (not drawn), white shorts and red socks;
+    away red with green trim (Footy Headlines leak and release). Shades and away shorts
+    and socks from the older infobox kit. Footy Headlines: https://www.footyheadlines.com/0023468090/al-ettifaq-26-27-home-away-kits-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

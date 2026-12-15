@@ -1,0 +1,40 @@
+team: football/team/sau/al-ahli
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#008456'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#008456'
+  away:
+    shirt:
+      colour: '#F5F3E8'
+      sleeves: '#008456'
+    shorts:
+      colour: '#008456'
+    socks:
+      colour: '#008456'
+  third:
+    shirt:
+      colour: '#87CEEB'
+    shorts:
+      colour: '#87CEEB'
+    socks:
+      colour: '#87CEEB'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC
+  note: 'Colours from the Wikipedia 2026-27 kit infobox (base hex values; pattern
+    images not measured), checked against Footy Headlines, so shades are approximate.
+    Home green with a scale-like texture (not drawn) and white raglan sleeves. Away
+    off-white with faint pinstripes (not drawn), deep green sleeves and gold details.
+    Third light sky blue with a water-inspired graphic and green trim (Footy Headlines,
+    matching the infobox). Footy Headlines: https://www.footyheadlines.com/9592686186/al-ahli-saudi-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/8029910887/al-ahli-26-27-third-kit-released.html'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - exact-shades

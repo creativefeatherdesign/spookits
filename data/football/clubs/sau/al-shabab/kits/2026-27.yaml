@@ -1,0 +1,34 @@
+team: football/team/sau/al-shabab
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#000000'
+      collar: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+      trim: '#C9A227'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6647542441/al-shabab-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home bold black and white vertical stripes with a black collar; away black with
+    gold details and a subtle graphic (Footy Headlines). Shorts and socks not stated,
+    matched to the shirt. Footy Headlines: https://www.footyheadlines.com/6647542441/al-shabab-26-27-home-away-kits-released.html'
+  checked: '2026-12-15'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

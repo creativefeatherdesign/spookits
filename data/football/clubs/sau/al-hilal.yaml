@@ -1,0 +1,27 @@
+id: football/club/sau/al-hilal
+country: football/country/sau
+names:
+  en: Al-Hilal
+short: Al-Hilal
+city: Riyadh
+colours:
+  primary: '#0839C3'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0839C3'
+  initials: HIL
+teams:
+- id: football/team/sau/al-hilal
+  category: men
+  names:
+    en: Al-Hilal
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Saudi Pro League Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

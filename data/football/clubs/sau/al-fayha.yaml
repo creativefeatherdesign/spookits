@@ -1,0 +1,27 @@
+id: football/club/sau/al-fayha
+country: football/country/sau
+names:
+  en: Al-Fayha
+short: Al-Fayha
+city: Majmaah
+colours:
+  primary: '#F36532'
+  secondary: '#000040'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#F36532'
+  initials: FAY
+teams:
+- id: football/team/sau/al-fayha
+  category: men
+  names:
+    en: Al-Fayha
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Saudi Pro League Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

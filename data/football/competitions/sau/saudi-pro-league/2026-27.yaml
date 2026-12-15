@@ -1,0 +1,31 @@
+id: football/season/sau-saudi-pro-league-2026-27
+competition: football/competition/sau/saudi-pro-league
+season: 2026-27
+start: '2026-08-13'
+end: '2027-05-29'
+teams:
+- football/team/sau/abha
+- football/team/sau/al-ahli
+- football/team/sau/al-diriyah
+- football/team/sau/al-ettifaq
+- football/team/sau/al-faisaly
+- football/team/sau/al-fateh
+- football/team/sau/al-fayha
+- football/team/sau/al-hazem
+- football/team/sau/al-hilal
+- football/team/sau/al-ittihad
+- football/team/sau/al-khaleej
+- football/team/sau/al-kholood
+- football/team/sau/al-nassr
+- football/team/sau/al-qadsiah
+- football/team/sau/al-riyadh
+- football/team/sau/al-shabab
+- football/team/sau/al-taawoun
+- football/team/sau/neom
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League
+  checked: '2026-12-15'
+  basis: wikipedia
+  note: 18 clubs, cities and dates from the 2026-27 Saudi Pro League Wikipedia article
+    (Arabic league name from its infobox). The league's own site was not checked.

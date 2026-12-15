@@ -1,0 +1,10 @@
+id: football/competition/sau/saudi-pro-league
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/sau
+names:
+  en: Saudi Pro League
+  ar: دوري روشن السعودي
+short: Saudi Pro League

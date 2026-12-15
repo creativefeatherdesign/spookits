@@ -1,0 +1,25 @@
+team: football/team/sau/al-fateh
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0434B1'
+    shorts:
+      colour: '#0434B1'
+    socks:
+      colour: '#0434B1'
+source:
+  verified: true
+  url: https://it.wikipedia.org/wiki/Al-Fateh_Saudi_Club
+  note: 'No 2026-27 colour description could be read: Footy Headlines lists the kits
+    but links only to Football Kit Archive, which serves a bot check, and web search
+    found none. Home shown in club colours from the infobox, which still shows an
+    older season. Club colour blue (hex from the Italian Wikipedia infobox colour
+    swatch; the infobox kits have pattern images only).'
+  checked: '2026-12-15'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details
