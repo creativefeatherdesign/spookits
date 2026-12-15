@@ -51,6 +51,13 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 - Figma overlays for shorts and socks (currently drawn in code in `shortsBody` / `socksBody`).
 - Close gaps listed in `VERIFICATION.md` (shorts/socks, Serbian 2026-27 shirt details, Železničar away, Liverpool home).
 - Third and goalkeeper kits (schema, renderer and build handle them; no data yet); women's kits.
-- Next leagues, in order: La Liga, Bundesliga, Serie A, Ligue 1, then by UEFA country ranking; all 55 UEFA national teams as their own batch.
+- Required set (2026-27): Premier League, La Liga, Bundesliga, Serie A, Ligue 1 (done), then one at a time:
+  1. Liga Portugal: `countries/prt` + 18 clubs (covers Sporting, Porto, Benfica, Braga, Torreense in Europe).
+  2. Saudi Pro League: `countries/sau` (AFC) + 18 clubs.
+  3. Champions League season (36 teams): 13 new clubs, 10 new countries (AUT AZE BEL CZE GRE NED NOR SVK TUR UKR).
+  4. Europa League season: 22 new clubs, 9 new countries (ARM BUL CRO CYP HUN ISR POL SCO SVN).
+  5. Conference League season: 29 new clubs, 13 new countries (ALB AND BIH DEN FIN GEO GIB KAZ LAT LTU ROM SUI SWE).
+  European entries add only the clubs that play in them, not their whole domestic leagues. Team lists come from the Wikipedia league-phase articles.
+- Later: other leagues by UEFA country ranking; all 55 UEFA national teams as their own batch.
 - Name: Sportikit (repo still `spookits`). Domain not yet registered or checked.
 - Undecided: licence for the free data (CC BY 4.0 vs ODbL); legal review before charging.
