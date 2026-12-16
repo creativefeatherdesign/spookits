@@ -1,0 +1,39 @@
+team: football/team/nld/nec
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#000000'
+      trim: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#1A3E3D'
+    shorts:
+      colour: '#1A3E3D'
+    socks:
+      colour: '#1A3E3D'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6403484087/nec-nijmegen-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home an artistic take on red, green and black (graffiti and tifo details not drawn);
+    away predominantly black with red and green trims. Shirt shades, shorts and socks,
+    and the third colour (not described), from the 2026-27 infobox. Footy Headlines:
+    https://www.footyheadlines.com/6403484087/nec-nijmegen-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/8682712024/nijmegen-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/2108120569/nec-nijmegen-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

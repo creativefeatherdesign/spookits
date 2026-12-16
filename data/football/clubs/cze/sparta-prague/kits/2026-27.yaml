@@ -1,0 +1,28 @@
+team: football/team/cze/sparta-prague
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#8A1014'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#8A1014'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/04/sparta-prague-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home red with a gradient from dark stripes (not drawn); away predominantly white.
+    Shade, shorts and socks from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/2026/04/sparta-prague-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2264526577/sparta-prague-26-27-away-kit-released-trefoil.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

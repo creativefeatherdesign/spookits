@@ -1,0 +1,28 @@
+id: football/club/bgr/levski-sofia
+country: football/country/bgr
+names:
+  en: Levski Sofia
+short: Levski Sofia
+city: Sofia
+colours:
+  primary: '#0000DD'
+  secondary: '#EFD478'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000DD'
+  initials: LS
+teams:
+- id: football/team/bgr/levski-sofia
+  category: men
+  names:
+    en: Levski Sofia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/PFC_Levski_Sofia
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

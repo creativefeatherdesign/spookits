@@ -1,0 +1,40 @@
+team: football/team/pol/lech-poznan
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  third:
+    shirt:
+      colour: '#C0C0C0'
+    shorts:
+      colour: '#C0C0C0'
+    socks:
+      colour: '#C0C0C0'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1622663533/lech-poznan-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home blue and white stripes; away white with blue and gold details; third metallic
+    silver with matching silver shorts and socks. Home and away shorts and socks from
+    the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/1622663533/lech-poznan-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/4542063600/lech-poznan-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/4997761643/lech-poznan-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

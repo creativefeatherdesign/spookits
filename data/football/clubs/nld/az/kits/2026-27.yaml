@@ -1,0 +1,40 @@
+team: football/team/nld/az
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0032FC'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#0032FC'
+    socks:
+      colour: '#0032FC'
+  third:
+    shirt:
+      colour: '#000000'
+      trim: '#FF0000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/4794992554/az-alkmaar-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home predominantly red with a subtle stadium graphic; away blue body with white
+    sleeves; third black with red collar, cuffs and side stripes. Home and away shorts
+    and socks from the 2026-27 infobox; third shorts and socks not stated, matched
+    to the shirt. Footy Headlines: https://www.footyheadlines.com/4794992554/az-alkmaar-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2026/05/nike-az-alkmaar-26-27-away-kit.html ;
+    https://www.footyheadlines.com/3237911911/az-alkmaar-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

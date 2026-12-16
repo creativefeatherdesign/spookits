@@ -1,0 +1,40 @@
+team: football/team/bel/union-saint-gilloise
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE000'
+      trim: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+  away:
+    shirt:
+      colour: '#B9E9FF'
+    shorts:
+      colour: '#00A8E0'
+    socks:
+      colour: '#00A8E0'
+  third:
+    shirt:
+      colour: '#37654B'
+      pattern: pinstripes
+      patternColour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#37654B'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7621882806/no-more-nike-o-neills-royale-union-saint-gilloise-26-27-home-kit-revealed.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home in the traditional yellow and blue; away light sky blue; third dark green
+    with thin navy pinstripes. Shades, shorts and socks from the 2026-27 infobox.
+    Footy Headlines: https://www.footyheadlines.com/7621882806/no-more-nike-o-neills-royale-union-saint-gilloise-26-27-home-kit-revealed.html
+    ; https://www.footyheadlines.com/9723738531/no-more-nike-o-neills-royale-union-saint-gilloise-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/3100382895/o-neills-royale-union-saint-gilloise-26-27-third-kit-released-no-more-nike.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

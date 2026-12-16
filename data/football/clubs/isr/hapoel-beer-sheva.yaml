@@ -1,0 +1,28 @@
+id: football/club/isr/hapoel-beer-sheva
+country: football/country/isr
+names:
+  en: Hapoel Be'er Sheva
+short: Hapoel Be'er Sheva
+city: Be'er Sheva
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: HBE
+teams:
+- id: football/team/isr/hapoel-beer-sheva
+  category: men
+  names:
+    en: Hapoel Be'er Sheva
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Hapoel_Be%27er_Sheva_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

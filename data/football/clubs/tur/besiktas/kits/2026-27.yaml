@@ -1,0 +1,42 @@
+team: football/team/tur/besiktas
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/besiktas-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Nike kits (the striped Adidas home seen in one article was an unreleased prototype).
+    Home white with black collar and cuffs; away black and white stripes; third black
+    with a square pattern (not drawn). Shorts and socks from the 2026-27 infobox;
+    away shorts not stated, drawn black. Footy Headlines: https://www.footyheadlines.com/2026/05/besiktas-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2706198315/besiktas-26-27-away-kit-features-15-year-old-barcelona-design.html
+    ; https://www.footyheadlines.com/2026/02/new-no-more-adidas-nike-besiktas-26-27-home-away-third-kits.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

@@ -1,0 +1,41 @@
+team: football/team/sco/celtic
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: hoops
+      patternColour: '#018749'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#8FA89B'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#F4EEDC'
+      trim: '#000000'
+    shorts:
+      colour: '#183F1F'
+    socks:
+      colour: '#183F1F'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/01/new-celtic-26-27-home-away-kits.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home green and white hoops with gold logos; away pale steel green and black stripes
+    with zig-zag detailing; third off-white with black details and a tonal pattern
+    (not drawn). Shorts and socks from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/2026/01/new-celtic-26-27-home-away-kits.html
+    ; https://www.footyheadlines.com/2026/02/adidas-celtic-26-27-away-kit.html ; https://www.footyheadlines.com/2026/03/celtic-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,29 @@
+id: football/club/sco/celtic
+country: football/country/sco
+names:
+  en: Celtic
+short: Celtic
+city: Glasgow
+colours:
+  primary: '#018749'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: hoops
+  colours:
+  - '#018749'
+  - '#FFFFFF'
+  initials: CEL
+teams:
+- id: football/team/sco/celtic
+  category: men
+  names:
+    en: Celtic
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Celtic_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

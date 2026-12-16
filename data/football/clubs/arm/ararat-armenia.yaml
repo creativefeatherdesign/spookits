@@ -1,0 +1,28 @@
+id: football/club/arm/ararat-armenia
+country: football/country/arm
+names:
+  en: Ararat-Armenia
+short: Ararat-Armenia
+city: Yerevan
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: AA
+teams:
+- id: football/team/arm/ararat-armenia
+  category: men
+  names:
+    en: Ararat-Armenia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Ararat-Armenia
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

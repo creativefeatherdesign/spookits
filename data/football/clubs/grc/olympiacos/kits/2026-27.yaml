@@ -1,0 +1,41 @@
+team: football/team/grc/olympiacos
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#E30613'
+      sleeves: '#E30613'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFBE9'
+    shorts:
+      colour: '#FFFBE9'
+    socks:
+      colour: '#FFFBE9'
+  third:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/olympiacos-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home red and white vertical stripes with solid red raglan sleeves and a white
+    collar; away off-white with red and gold accents; third deep navy with a tonal
+    checkerboard (not drawn). Shorts and socks from the 2026-27 infobox. Footy Headlines:
+    https://www.footyheadlines.com/2026/05/olympiacos-26-27-home-kit.html ; https://www.footyheadlines.com/1237864594/olympiacos-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/7578300195/olympiacos-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

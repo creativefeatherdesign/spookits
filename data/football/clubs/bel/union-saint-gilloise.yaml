@@ -1,0 +1,28 @@
+id: football/club/bel/union-saint-gilloise
+country: football/country/bel
+names:
+  en: Union Saint-Gilloise
+short: Union Saint-Gilloise
+city: Brussels
+colours:
+  primary: '#FFE000'
+  secondary: '#000055'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFE000'
+  initials: USG
+teams:
+- id: football/team/bel/union-saint-gilloise
+  category: men
+  names:
+    en: Union Saint-Gilloise
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

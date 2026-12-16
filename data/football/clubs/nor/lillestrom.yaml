@@ -1,0 +1,28 @@
+id: football/club/nor/lillestrom
+country: football/country/nor
+names:
+  en: Lillestrøm
+short: Lillestrøm
+city: Lillestrøm
+colours:
+  primary: '#FFFF00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: LIL
+teams:
+- id: football/team/nor/lillestrom
+  category: men
+  names:
+    en: Lillestrøm
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Lillestr%C3%B8m_SK
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

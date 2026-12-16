@@ -1,0 +1,29 @@
+id: football/club/grc/olympiacos
+country: football/country/grc
+names:
+  en: Olympiacos
+short: Olympiacos
+city: Piraeus
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: OLY
+teams:
+- id: football/team/grc/olympiacos
+  category: men
+  names:
+    en: Olympiacos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Olympiacos_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

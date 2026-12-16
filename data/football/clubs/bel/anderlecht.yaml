@@ -1,0 +1,28 @@
+id: football/club/bel/anderlecht
+country: football/country/bel
+names:
+  en: Anderlecht
+short: Anderlecht
+city: Anderlecht
+colours:
+  primary: '#5C2195'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#5C2195'
+  initials: AND
+teams:
+- id: football/team/bel/anderlecht
+  category: men
+  names:
+    en: Anderlecht
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RSC_Anderlecht
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

@@ -1,0 +1,6 @@
+id: football/country/hrv
+iso: hr
+names:
+  en: Croatia
+continent: europe
+confederation: football/confederation/uefa

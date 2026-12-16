@@ -1,0 +1,28 @@
+id: football/club/aut/sturm-graz
+country: football/country/aut
+names:
+  en: Sturm Graz
+short: Sturm Graz
+city: Graz
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: SG
+teams:
+- id: football/team/aut/sturm-graz
+  category: men
+  names:
+    en: Sturm Graz
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Sturm_Graz
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

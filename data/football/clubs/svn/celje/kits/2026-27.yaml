@@ -1,0 +1,24 @@
+team: football/team/svn/celje
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000055'
+      sleeves: '#4169E1'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/8560437842/nk-celje-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home dark navy with royal blue raglan sleeves and yellow details. Shorts from
+    the infobox; socks not stated, matched. Away left out: the infobox shows a generic
+    template of no stated season. Footy Headlines: https://www.footyheadlines.com/8560437842/nk-celje-26-27-home-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

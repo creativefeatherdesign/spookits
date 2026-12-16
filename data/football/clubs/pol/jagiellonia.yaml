@@ -1,0 +1,28 @@
+id: football/club/pol/jagiellonia
+country: football/country/pol
+names:
+  en: Jagiellonia Białystok
+short: Jagiellonia Białystok
+city: Białystok
+colours:
+  primary: '#FFCC00'
+  secondary: '#FF0000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFCC00'
+  initials: JBY
+teams:
+- id: football/team/pol/jagiellonia
+  category: men
+  names:
+    en: Jagiellonia Białystok
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Jagiellonia_Bia%C5%82ystok
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

@@ -1,0 +1,37 @@
+team: football/team/prt/torreense
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#AA0000'
+    shorts:
+      colour: '#003B6F'
+    socks:
+      colour: '#AA0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#ADD8E6'
+      trim: '#800000'
+    shorts:
+      colour: '#ADD8E6'
+    socks:
+      colour: '#ADD8E6'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7879975219/scu-torreense-26-27-third-kit-released-tribute-to-club-legend-toinha.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home and away not described by Footy Headlines: from the 2026-27 infobox. Third
+    light blue with maroon polo collar, cuffs and side panels; shorts and socks not
+    stated, matched to the shirt. Footy Headlines: https://www.footyheadlines.com/7879975219/scu-torreense-26-27-third-kit-released-tribute-to-club-legend-toinha.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

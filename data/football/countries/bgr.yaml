@@ -1,0 +1,6 @@
+id: football/country/bgr
+iso: bg
+names:
+  en: Bulgaria
+continent: europe
+confederation: football/confederation/uefa

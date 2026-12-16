@@ -1,0 +1,28 @@
+id: football/club/hun/ferencvaros
+country: football/country/hun
+names:
+  en: Ferencváros
+short: Ferencváros
+city: Budapest
+colours:
+  primary: '#00843D'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#00843D'
+  initials: FER
+teams:
+- id: football/team/hun/ferencvaros
+  category: men
+  names:
+    en: Ferencváros
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

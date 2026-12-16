@@ -1,0 +1,6 @@
+id: football/country/sco
+iso: gb-sct
+names:
+  en: Scotland
+continent: europe
+confederation: football/confederation/uefa

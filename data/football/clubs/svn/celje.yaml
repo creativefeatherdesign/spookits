@@ -1,0 +1,28 @@
+id: football/club/svn/celje
+country: football/country/svn
+names:
+  en: Celje
+short: Celje
+city: Celje
+colours:
+  primary: '#000055'
+  secondary: '#4169E1'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000055'
+  initials: CEL
+teams:
+- id: football/team/svn/celje
+  category: men
+  names:
+    en: Celje
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/NK_Celje
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

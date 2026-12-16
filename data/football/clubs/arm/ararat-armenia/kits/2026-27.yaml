@@ -1,0 +1,23 @@
+team: football/team/arm/ararat-armenia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Ararat-Armenia
+  note: 'No 2026-27 colour description found: no Footy Headlines article, and the
+    infobox shows generic templates of no stated season (white home, black away).
+    Home shown white.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

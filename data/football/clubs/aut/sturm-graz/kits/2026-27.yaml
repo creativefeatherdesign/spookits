@@ -1,0 +1,39 @@
+team: football/team/aut/sturm-graz
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: quartered
+      patternColour: '#3A3A3A'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#004300'
+    shorts:
+      colour: '#004300'
+    socks:
+      colour: '#004300'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0956188148/sturm-graz-26-27-home-away-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black and anthracite quarters with white details; away white with black pinstripes.
+    Third ("Steiermark") colour not described: dark green from the 2026-27 infobox.
+    Shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/0956188148/sturm-graz-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

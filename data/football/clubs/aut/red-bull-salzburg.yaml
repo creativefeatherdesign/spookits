@@ -1,0 +1,28 @@
+id: football/club/aut/red-bull-salzburg
+country: football/country/aut
+names:
+  en: Red Bull Salzburg
+short: Red Bull Salzburg
+city: Wals-Siezenheim
+colours:
+  primary: '#D0021B'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#D0021B'
+  initials: RBS
+teams:
+- id: football/team/aut/red-bull-salzburg
+  category: men
+  names:
+    en: Red Bull Salzburg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

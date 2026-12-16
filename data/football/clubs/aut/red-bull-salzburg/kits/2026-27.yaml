@@ -1,0 +1,32 @@
+team: football/team/aut/red-bull-salzburg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#D0021B'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#900018'
+    shorts:
+      colour: '#900018'
+    socks:
+      colour: '#900018'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/salzburg-26-27-kits.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with red collar, cuffs and logos and a tonal wavy pattern (not drawn).
+    The away article gives no colours: away from the 2026-27 infobox only. A navy
+    European kit with a marbled graphic also exists (not included). Shorts and socks
+    from the infobox. Footy Headlines: https://www.footyheadlines.com/2026/05/salzburg-26-27-kits.html
+    ; https://www.footyheadlines.com/9618834794/red-bull-salzburg-26-27-away-kit-released-tribute-to-mozart.html
+    ; https://www.footyheadlines.com/2979503955/red-bull-salzburg-26-27-european-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

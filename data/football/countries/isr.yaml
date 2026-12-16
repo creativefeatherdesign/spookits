@@ -1,0 +1,6 @@
+id: football/country/isr
+iso: il
+names:
+  en: Israel
+continent: asia
+confederation: football/confederation/uefa

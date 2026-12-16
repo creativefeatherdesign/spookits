@@ -1,0 +1,6 @@
+id: football/country/hun
+iso: hu
+names:
+  en: Hungary
+continent: europe
+confederation: football/confederation/uefa

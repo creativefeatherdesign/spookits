@@ -1,0 +1,29 @@
+id: football/club/pol/lech-poznan
+country: football/country/pol
+names:
+  en: Lech Poznań
+short: Lech Poznań
+city: Poznań
+colours:
+  primary: '#0000FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0000FF'
+  - '#FFFFFF'
+  initials: LP
+teams:
+- id: football/team/pol/lech-poznan
+  category: men
+  names:
+    en: Lech Poznań
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Lech_Pozna%C5%84
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

@@ -1,0 +1,31 @@
+team: football/team/bgr/levski-sofia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#0000DD'
+  away:
+    shirt:
+      colour: '#EFD478'
+      pattern: pinstripes
+      patternColour: '#000055'
+    shorts:
+      colour: '#EFD478'
+    socks:
+      colour: '#EFD478'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2388736748/levski-sofia-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home blue with a tonal blue and navy chevron pattern (not drawn) and white trim;
+    away pale gold and navy pinstripes. Shades, shorts and socks from the 2026-27
+    infobox. Third: infobox has no colour value. Footy Headlines: https://www.footyheadlines.com/2388736748/levski-sofia-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/5642681030/levski-sofia-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

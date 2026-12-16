@@ -1,0 +1,49 @@
+id: football/season/uefa-europa-league-2026-27
+competition: football/competition/uefa/europa-league
+season: 2026-27
+start: '2026-09-16'
+end: '2027-01-28'
+teams:
+- football/team/deu/bayer-leverkusen
+- football/team/prt/benfica
+- football/team/ita/juventus
+- football/team/ita/ac-milan
+- football/team/fra/lyon
+- football/team/nld/az
+- football/team/grc/olympiacos
+- football/team/esp/real-sociedad
+- football/team/fra/marseille
+- football/team/hun/ferencvaros
+- football/team/cze/viktoria-plzen
+- football/team/bel/union-saint-gilloise
+- football/team/hrv/dinamo-zagreb
+- football/team/aut/red-bull-salzburg
+- football/team/sco/celtic
+- football/team/cze/sparta-prague
+- football/team/fra/rennes
+- football/team/bel/anderlecht
+- football/team/aut/sturm-graz
+- football/team/pol/lech-poznan
+- football/team/eng/crystal-palace
+- football/team/eng/bournemouth
+- football/team/eng/sunderland
+- football/team/svn/celje
+- football/team/pol/jagiellonia
+- football/team/cyp/omonia
+- football/team/esp/celta-vigo
+- football/team/deu/hoffenheim
+- football/team/tur/besiktas
+- football/team/prt/torreense
+- football/team/isr/hapoel-beer-sheva
+- football/team/nld/nec
+- football/team/grc/ofi-crete
+- football/team/nor/lillestrom
+- football/team/bgr/levski-sofia
+- football/team/arm/ararat-armenia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: The 36 league-phase teams and its dates (16 September 2026 to 28 January 2027)
+    from the Wikipedia league-phase article; knockout rounds not included.

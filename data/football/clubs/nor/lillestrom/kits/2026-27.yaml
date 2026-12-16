@@ -1,0 +1,26 @@
+team: football/team/nor/lillestrom
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+      trim: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFDD00'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0228784892/lillestrom-26-27-european-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The European home shirt: yellow with a black band across the chest (not drawn)
+    and black sleeve accents. Shorts and socks from the infobox, which shows the 2025
+    kit. Norway plays a calendar-year season. Away not described: left out. Footy
+    Headlines: https://www.footyheadlines.com/0228784892/lillestrom-26-27-european-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks
+  - season-details

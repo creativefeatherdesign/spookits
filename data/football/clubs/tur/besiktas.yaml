@@ -1,0 +1,28 @@
+id: football/club/tur/besiktas
+country: football/country/tur
+names:
+  en: Beşiktaş
+short: Beşiktaş
+city: Istanbul
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: BI
+teams:
+- id: football/team/tur/besiktas
+  category: men
+  names:
+    en: Beşiktaş
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

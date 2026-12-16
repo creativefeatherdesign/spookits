@@ -1,0 +1,38 @@
+team: football/team/hrv/dinamo-zagreb
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FE'
+    shorts:
+      colour: '#0000FE'
+    socks:
+      colour: '#0000FE'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0000FE'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/edinamo-zagreb-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home blue with a geometric pattern of dark blue lines (not drawn); away white
+    with blue accents; third black with gold and red. Shades, shorts and socks from
+    the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/2026/05/edinamo-zagreb-26-27-home-kit.html
+    ; https://www.footyheadlines.com/8185473675/dinamo-zagreb-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0707644111/dinamo-zagreb-26-27-third-kit-revealed.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

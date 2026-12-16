@@ -1,0 +1,31 @@
+team: football/team/cze/viktoria-plzen
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#8C6D1F'
+      trim: '#000000'
+    shorts:
+      colour: '#3C2324'
+    socks:
+      colour: '#3C2324'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0512074253/viktoria-plzen-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home in the traditional red and blue (layout not described; drawn from the 2026-27
+    infobox base: blue shirt and shorts, red socks). Away dark gold with brown shades
+    and black collar and cuffs; brown shorts and socks from the infobox. Footy Headlines:
+    https://www.footyheadlines.com/0512074253/viktoria-plzen-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2184809896/viktoria-plzen-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

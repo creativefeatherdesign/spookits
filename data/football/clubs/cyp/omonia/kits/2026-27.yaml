@@ -1,0 +1,28 @@
+team: football/team/cyp/omonia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#007711'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#AAFF55'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AC_Omonia
+  note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. No 2026-27 kit article found on Footy Headlines;
+    home white with green socks and away black, from the 2026-27 infobox only. Third
+    left out: generic template.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

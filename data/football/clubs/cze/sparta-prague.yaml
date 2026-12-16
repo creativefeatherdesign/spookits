@@ -1,0 +1,28 @@
+id: football/club/cze/sparta-prague
+country: football/country/cze
+names:
+  en: Sparta Prague
+short: Sparta Prague
+city: Prague
+colours:
+  primary: '#8A1014'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#8A1014'
+  initials: SP
+teams:
+- id: football/team/cze/sparta-prague
+  category: men
+  names:
+    en: Sparta Prague
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AC_Sparta_Prague
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

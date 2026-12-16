@@ -1,0 +1,28 @@
+id: football/club/hrv/dinamo-zagreb
+country: football/country/hrv
+names:
+  en: Dinamo Zagreb
+short: Dinamo Zagreb
+city: Zagreb
+colours:
+  primary: '#0000FE'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FE'
+  initials: DZ
+teams:
+- id: football/team/hrv/dinamo-zagreb
+  category: men
+  names:
+    en: Dinamo Zagreb
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

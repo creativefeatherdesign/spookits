@@ -1,0 +1,28 @@
+id: football/club/nld/nec
+country: football/country/nld
+names:
+  en: NEC
+short: NEC
+city: Nijmegen
+colours:
+  primary: '#FF0000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: NEC
+teams:
+- id: football/team/nld/nec
+  category: men
+  names:
+    en: NEC
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/NEC_Nijmegen
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.

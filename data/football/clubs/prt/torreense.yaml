@@ -1,0 +1,28 @@
+id: football/club/prt/torreense
+country: football/country/prt
+names:
+  en: Torreense
+short: Torreense
+city: Torres Vedras
+colours:
+  primary: '#AA0000'
+  secondary: '#003B6F'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#AA0000'
+  initials: TOR
+teams:
+- id: football/team/prt/torreense
+  category: men
+  names:
+    en: Torreense
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/S.C.U._Torreense
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Europa League league-phase article, city from the club
+    article. Club colours follow the home kit as sourced. Badge initials are generic,
+    built from the name.
