@@ -1,0 +1,28 @@
+id: football/club/cze/slovacko
+country: football/country/cze
+names:
+  en: Slovácko
+short: Slovácko
+city: Uherské Hradiště
+colours:
+  primary: '#000060'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000060'
+  initials: SLO
+teams:
+- id: football/team/cze/slovacko
+  category: men
+  names:
+    en: Slovácko
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_Slov%C3%A1cko
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Czech First League Wikipedia article; club
+    colours follow the kits as sourced. Badge initials are generic, built from the
+    name.

@@ -1,0 +1,35 @@
+team: football/team/cze/slovacko
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000060'
+    shorts:
+      colour: '#000060'
+    socks:
+      colour: '#000060'
+  third:
+    shirt:
+      colour: '#F3DDD5'
+    shorts:
+      colour: '#521900'
+    socks:
+      colour: '#F3DDD5'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/1._FC_Slov%C3%A1cko
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: all white home; navy away on a plain Puma template;
+    cream third with brown shorts. The shirt pattern images could not be checked (Wikimedia
+    rate limit), so any graphic is not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

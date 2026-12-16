@@ -1,0 +1,30 @@
+id: football/season/cze-first-league-2026-27
+competition: football/competition/cze/first-league
+season: 2026-27
+start: '2026-07-25'
+end: '2027-05-29'
+teams:
+- football/team/cze/artis-brno
+- football/team/cze/banik-ostrava
+- football/team/cze/bohemians-1905
+- football/team/cze/hradec-kralove
+- football/team/cze/jablonec
+- football/team/cze/mlada-boleslav
+- football/team/cze/pardubice
+- football/team/cze/sigma-olomouc
+- football/team/cze/slavia-prague
+- football/team/cze/slovacko
+- football/team/cze/slovan-liberec
+- football/team/cze/sparta-prague
+- football/team/cze/teplice
+- football/team/cze/viktoria-plzen
+- football/team/cze/zbrojovka-brno
+- football/team/cze/zlin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Czech_First_League
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 16 clubs and dates from the 2026-27 Czech First League Wikipedia article (stadiums
+    table; Artis Brno replaced Karviná, which withdrew). The official chanceliga.cz
+    list was not checked.

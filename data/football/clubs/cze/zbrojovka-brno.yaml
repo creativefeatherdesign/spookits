@@ -1,0 +1,28 @@
+id: football/club/cze/zbrojovka-brno
+country: football/country/cze
+names:
+  en: Zbrojovka Brno
+short: Zbrojovka Brno
+city: Brno
+colours:
+  primary: '#FF0000'
+  secondary: '#0044FF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: ZB
+teams:
+- id: football/team/cze/zbrojovka-brno
+  category: men
+  names:
+    en: Zbrojovka Brno
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Zbrojovka_Brno
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Czech First League Wikipedia article; club
+    colours follow the kits as sourced. Badge initials are generic, built from the
+    name.

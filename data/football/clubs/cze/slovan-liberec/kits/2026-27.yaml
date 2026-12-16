@@ -1,0 +1,41 @@
+team: football/team/cze/slovan-liberec
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#77BBFF'
+  third:
+    shirt:
+      colour: '#DBAF2D'
+      pattern: band
+      patternColour: '#77BBFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#77BBFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0940019392/slovan-liberec-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black and blue, away white with blue details (Footy Headlines). The home
+    kit''s light blue asymmetric bands on the right half and the away kit''s off-centre
+    light blue stripe are not drawn. Shorts and socks, and the gold third with a light
+    blue centre band edged in white (edging not drawn), from the 2026-27 infobox and
+    its pattern images. Footy Headlines: https://www.footyheadlines.com/0940019392/slovan-liberec-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/3900793744/fc-slovan-liberec-26-27-home-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

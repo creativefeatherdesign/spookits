@@ -1,0 +1,28 @@
+id: football/club/cze/sigma-olomouc
+country: football/country/cze
+names:
+  en: Sigma Olomouc
+short: Sigma Olomouc
+city: Olomouc
+colours:
+  primary: '#000066'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000066'
+  initials: SO
+teams:
+- id: football/team/cze/sigma-olomouc
+  category: men
+  names:
+    en: Sigma Olomouc
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Sigma_Olomouc
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Czech First League Wikipedia article; club
+    colours follow the kits as sourced. Badge initials are generic, built from the
+    name.

@@ -1,0 +1,30 @@
+team: football/team/cze/mlada-boleslav
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0042FF'
+    shorts:
+      colour: '#0042FF'
+    socks:
+      colour: '#0042FF'
+  away:
+    shirt:
+      colour: '#FFDD00'
+    shorts:
+      colour: '#FFDD00'
+    socks:
+      colour: '#FFDD00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the 2025-26 infobox: all blue home and all
+    yellow away, patterns not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

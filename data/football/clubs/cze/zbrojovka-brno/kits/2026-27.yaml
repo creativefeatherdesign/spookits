@@ -1,0 +1,36 @@
+team: football/team/cze/zbrojovka-brno
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#0044FF'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#0044FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Zbrojovka_Brno
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Away (all
+    white) and third (all blue) from the 2026-27 infobox; home still shows the 2025-26
+    kit: red with blue shorts and red socks. The shirt pattern images could not be
+    checked (Wikimedia rate limit), so any graphic is not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-kit

@@ -1,0 +1,28 @@
+id: football/club/cze/hradec-kralove
+country: football/country/cze
+names:
+  en: Hradec Králové
+short: Hradec Králové
+city: Hradec Králové
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: HK
+teams:
+- id: football/team/cze/hradec-kralove
+  category: men
+  names:
+    en: Hradec Králové
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Czech First League Wikipedia article; club
+    colours follow the kits as sourced. Badge initials are generic, built from the
+    name.

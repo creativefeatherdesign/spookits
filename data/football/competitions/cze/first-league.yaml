@@ -1,0 +1,9 @@
+id: football/competition/cze/first-league
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/cze
+names:
+  en: Czech First League
+short: Chance Liga

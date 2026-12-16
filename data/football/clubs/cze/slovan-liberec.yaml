@@ -1,0 +1,28 @@
+id: football/club/cze/slovan-liberec
+country: football/country/cze
+names:
+  en: Slovan Liberec
+short: Slovan Liberec
+city: Liberec
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: SL
+teams:
+- id: football/team/cze/slovan-liberec
+  category: men
+  names:
+    en: Slovan Liberec
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Slovan_Liberec
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Czech First League Wikipedia article; club
+    colours follow the kits as sourced. Badge initials are generic, built from the
+    name.

@@ -1,0 +1,31 @@
+team: football/team/cze/bohemians-1905
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#009150'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#009150'
+  away:
+    shirt:
+      colour: '#5F04B4'
+    shorts:
+      colour: '#5F04B4'
+    socks:
+      colour: '#5F04B4'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bohemians_1905
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the infobox: 2024-25 home (green body, white
+    sleeves and shorts, green socks; pattern not drawn) and 2025-26 purple away.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

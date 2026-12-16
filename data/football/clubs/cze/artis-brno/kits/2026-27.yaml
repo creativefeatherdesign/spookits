@@ -1,0 +1,32 @@
+team: football/team/cze/artis-brno
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#D4AF37'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0000CD'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000CD'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Artis_Brno
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found (first top-flight season). Shown as in the infobox, which
+    uses generic templates and names no season: white with a gold collar, white shorts
+    and socks; blue away with white shorts (dark red trim not drawn).'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,28 @@
+team: football/team/cze/sigma-olomouc
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000066'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Sigma_Olomouc
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: navy home with navy shorts and socks; white away with
+    navy shorts and white socks. The shirt pattern images could not be checked (Wikimedia
+    rate limit), so any graphic is not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
