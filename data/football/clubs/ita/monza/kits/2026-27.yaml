@@ -4,6 +4,7 @@ kits:
   home:
     shirt:
       colour: '#FF0000'
+      collar: '#FFFFFF'
     shorts:
       colour: '#FF0000'
     socks:
@@ -11,6 +12,7 @@ kits:
   away:
     shirt:
       colour: '#F1F1F1'
+      collar: '#FF0000'
     shorts:
       colour: '#F1F1F1'
     socks:
@@ -26,14 +28,15 @@ source:
   verified: true
   url: https://en.wikipedia.org/wiki/AC_Monza
   note: 'Colours from the Wikipedia kit infobox (base hex and pattern images, measured),
-    so shades are approximate. Home red and away white from the infobox only (no Footy
-    Headlines article). Third black with a red vertical stripe on one side (not drawn).
-    Footy Headlines: https://www.footyheadlines.com/3027538331/ac-monza-26-27-third-kit-released.html'
+    so shades are approximate. First Nike kits. Home plain red with white accents
+    and a distinctive collar (Footy Headlines); no side stripe, unlike the older Lotto
+    kits. Away primarily white with red detailing and a subtle wavy, dotted pattern
+    (not drawn). Collar colours, shorts and socks from the infobox. Third black with
+    a red vertical stripe on one side (not drawn). Footy Headlines: https://www.footyheadlines.com/7123095983/nike-ac-monza-26-27-serie-a-home-away-kits-released-no-more-lotto.html
+    ; https://www.footyheadlines.com/3027538331/ac-monza-26-27-third-kit-released.html'
   checked: '2026-12-04'
   basis: wikipedia
   gaps:
-  - away-kit
   - away-shorts-socks
   - exact-shades
-  - home-kit
   - home-shorts-socks
