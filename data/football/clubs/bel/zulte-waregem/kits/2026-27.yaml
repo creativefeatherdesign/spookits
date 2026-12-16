@@ -1,0 +1,38 @@
+team: football/team/bel/zulte-waregem
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E4002B'
+      pattern: stripes
+      patternColour: '#00703C'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#E4002B'
+    socks:
+      colour: '#E4002B'
+  third:
+    shirt:
+      colour: '#000000'
+      pattern: pinstripes
+      patternColour: '#C0C0C0'
+      collar: '#C0C0C0'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/9006964488/sv-zulte-waregem-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home bold red panels separated by thinner green stripes with white piping (drawn
+    as even stripes), white V-neck collar; red shorts and socks from the older infobox.
+    Third black with silver pinstripes and silver collar; shorts and socks not stated.
+    The only away article is for the women''s team: left out. Footy Headlines: https://www.footyheadlines.com/9006964488/sv-zulte-waregem-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/6199047163/sv-zulte-waregem-26-27-third-kit-released-25th-anniversary-design.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

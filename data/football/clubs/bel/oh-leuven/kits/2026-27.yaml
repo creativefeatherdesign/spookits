@@ -1,0 +1,36 @@
+team: football/team/bel/oh-leuven
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#1A1A1A'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#0B4D2C'
+      collar: '#0B4D2C'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5450964597/oh-leuven-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with a tonal pattern, red-black-green gradient side panels (not drawn)
+    and dark trim. Away black with deep green vertical stripes and orange pinstripes
+    (pinstripes not drawn), dark green collar and cuffs. Shorts and socks not stated,
+    matched to the shirts. Footy Headlines: https://www.footyheadlines.com/5450964597/oh-leuven-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/7852257892/oh-leuven-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

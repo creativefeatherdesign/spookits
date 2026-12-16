@@ -1,0 +1,28 @@
+id: football/club/bel/charleroi
+country: football/country/bel
+names:
+  en: Charleroi
+short: Charleroi
+city: Charleroi
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: CHA
+teams:
+- id: football/team/bel/charleroi
+  category: men
+  names:
+    en: Charleroi
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Royal_Charleroi_SC
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

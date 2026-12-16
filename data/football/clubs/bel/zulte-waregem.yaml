@@ -1,0 +1,29 @@
+id: football/club/bel/zulte-waregem
+country: football/country/bel
+names:
+  en: Zulte Waregem
+short: Zulte Waregem
+city: Waregem
+colours:
+  primary: '#E4002B'
+  secondary: '#00703C'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#E4002B'
+  - '#00703C'
+  initials: ZW
+teams:
+- id: football/team/bel/zulte-waregem
+  category: men
+  names:
+    en: Zulte Waregem
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SV_Zulte_Waregem
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

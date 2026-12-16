@@ -1,0 +1,28 @@
+id: football/club/bel/standard-liege
+country: football/country/bel
+names:
+  en: Standard Liège
+short: Standard Liège
+city: Liège
+colours:
+  primary: '#DD0000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#DD0000'
+  initials: SL
+teams:
+- id: football/team/bel/standard-liege
+  category: men
+  names:
+    en: Standard Liège
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

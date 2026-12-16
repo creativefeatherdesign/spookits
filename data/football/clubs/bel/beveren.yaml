@@ -1,0 +1,28 @@
+id: football/club/bel/beveren
+country: football/country/bel
+names:
+  en: Beveren
+short: Beveren
+city: Beveren
+colours:
+  primary: '#FFE500'
+  secondary: '#0033A0'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFE500'
+  initials: BEV
+teams:
+- id: football/team/bel/beveren
+  category: men
+  names:
+    en: Beveren
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Beveren
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

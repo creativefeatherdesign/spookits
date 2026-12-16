@@ -1,0 +1,28 @@
+id: football/club/bel/la-louviere
+country: football/country/bel
+names:
+  en: La Louvière
+short: La Louvière
+city: La Louvière
+colours:
+  primary: '#009150'
+  secondary: '#000060'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#009150'
+  initials: LL
+teams:
+- id: football/team/bel/la-louviere
+  category: men
+  names:
+    en: La Louvière
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

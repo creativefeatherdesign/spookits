@@ -1,0 +1,31 @@
+id: football/season/bel-pro-league-2026-27
+competition: football/competition/bel/pro-league
+season: 2026-27
+start: '2026-08-07'
+end: '2027-05-23'
+teams:
+- football/team/bel/anderlecht
+- football/team/bel/antwerp
+- football/team/bel/beveren
+- football/team/bel/cercle-brugge
+- football/team/bel/charleroi
+- football/team/bel/club-brugge
+- football/team/bel/genk
+- football/team/bel/gent
+- football/team/bel/kortrijk
+- football/team/bel/la-louviere
+- football/team/bel/lommel
+- football/team/bel/mechelen
+- football/team/bel/oh-leuven
+- football/team/bel/sint-truiden
+- football/team/bel/standard-liege
+- football/team/bel/union-saint-gilloise
+- football/team/bel/westerlo
+- football/team/bel/zulte-waregem
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Belgian Pro League Wikipedia article (stadiums
+    table). The official proleague.be list was not checked.

@@ -1,0 +1,43 @@
+team: football/team/bel/antwerp
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#E30613'
+  away:
+    shirt:
+      colour: '#F2EEE3'
+      collar: '#7A1F2B'
+    shorts:
+      colour: '#F2EEE3'
+    socks:
+      colour: '#F2EEE3'
+  third:
+    shirt:
+      colour: '#14275A'
+      collar: '#C9A227'
+    shorts:
+      colour: '#14275A'
+    socks:
+      colour: '#14275A'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6062253378/royal-antwerp-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home traditional red with a tonal jacquard, white side panels and piping (not
+    drawn) and a white collar, white shorts and red socks. Away off-white with maroon
+    and gold details; shorts and socks not stated, matched to the shirt. Third deep
+    blue with gold accents, matching deep blue shorts and socks. Footy Headlines:
+    https://www.footyheadlines.com/6062253378/royal-antwerp-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0908892166/royal-antwerp-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/9913417010/royal-antwerp-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

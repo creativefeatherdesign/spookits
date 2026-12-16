@@ -1,0 +1,29 @@
+id: football/club/bel/mechelen
+country: football/country/bel
+names:
+  en: Mechelen
+short: Mechelen
+city: Mechelen
+colours:
+  primary: '#FFD700'
+  secondary: '#E30613'
+badge:
+  shape: shield-a
+  pattern: band
+  colours:
+  - '#E30613'
+  - '#FFD700'
+  initials: MEC
+teams:
+- id: football/team/bel/mechelen
+  category: men
+  names:
+    en: Mechelen
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/KV_Mechelen
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

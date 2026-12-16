@@ -1,0 +1,28 @@
+id: football/club/bel/antwerp
+country: football/country/bel
+names:
+  en: Antwerp
+short: Antwerp
+city: Antwerp
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#E30613'
+  initials: ANT
+teams:
+- id: football/team/bel/antwerp
+  category: men
+  names:
+    en: Antwerp
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Royal_Antwerp_FC
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

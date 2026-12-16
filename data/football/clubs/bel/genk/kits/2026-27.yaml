@@ -1,0 +1,39 @@
+team: football/team/bel/genk
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#007AFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#9CC9EA'
+    shorts:
+      colour: '#9CC9EA'
+    socks:
+      colour: '#9CC9EA'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3967056568/krc-genk-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Footy Headlines says only that the 2026-27 home and away shirts keep the traditional
+    blue and white; they are shown as in the 2025-26 infobox (blue home with white
+    shorts, white away with blue shorts). Third light blue with a darker diagonal
+    graphic (not drawn), light blue shorts and socks. Footy Headlines: https://www.footyheadlines.com/3967056568/krc-genk-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/6267326282/krc-genk-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit

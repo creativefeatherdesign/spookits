@@ -1,0 +1,25 @@
+team: football/team/bel/beveren
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE500'
+    shorts:
+      colour: '#0033A0'
+    socks:
+      colour: '#FFE500'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Beveren
+  note: Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. No 2026-27 kit description could be
+    read (no Footy Headlines article; the infobox has no kit). Home shown in the club
+    colours named in the Wikipedia article, yellow and blue; the layout (yellow shirt
+    and socks, blue shorts) is not confirmed. Away left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

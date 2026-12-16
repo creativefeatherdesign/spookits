@@ -1,0 +1,11 @@
+id: football/competition/bel/pro-league
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/bel
+names:
+  en: Belgian Pro League
+  nl: Jupiler Pro League
+  fr: Jupiler Pro League
+short: Pro League

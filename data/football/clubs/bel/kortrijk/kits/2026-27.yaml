@@ -1,0 +1,39 @@
+team: football/team/bel/kortrijk
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+    shorts:
+      colour: '#E30613'
+    socks:
+      colour: '#E30613'
+  away:
+    shirt:
+      colour: '#F3EBD8'
+    shorts:
+      colour: '#F3EBD8'
+    socks:
+      colour: '#F3EBD8'
+  third:
+    shirt:
+      colour: '#141B2D'
+      collar: '#F0E6CC'
+    shorts:
+      colour: '#141B2D'
+    socks:
+      colour: '#141B2D'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/4012573046/kv-kortrijk-26-27-third-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The third-kit article mentions the red home shirt and ivory away kit (no separate
+    articles); shorts and socks not stated, matched to the shirt. Third dark navy
+    and black with a cream polo collar and cuffs; shorts and socks not stated. Footy
+    Headlines: https://www.footyheadlines.com/4012573046/kv-kortrijk-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

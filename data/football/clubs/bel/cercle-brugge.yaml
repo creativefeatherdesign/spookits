@@ -1,0 +1,29 @@
+id: football/club/bel/cercle-brugge
+country: football/country/bel
+names:
+  en: Cercle Brugge
+short: Cercle Brugge
+city: Bruges
+colours:
+  primary: '#00852D'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#00852D'
+  - '#000000'
+  initials: CB
+teams:
+- id: football/team/bel/cercle-brugge
+  category: men
+  names:
+    en: Cercle Brugge
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Cercle_Brugge_KSV
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Belgian Pro League Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

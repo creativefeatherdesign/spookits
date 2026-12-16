@@ -1,0 +1,30 @@
+team: football/team/bel/westerlo
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFFF00'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5133167418/kvc-westerlo-26-27-away-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Footy Headlines says only that the 2026-27 home shirt keeps the traditional yellow
+    and blue; shown as in the 2025-26 infobox (yellow shirt and socks, blue shorts).
+    Away white with tonal shadow stripes and red and orange collar accents (not drawn),
+    white shorts and socks. Footy Headlines: https://www.footyheadlines.com/5133167418/kvc-westerlo-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades
+  - home-kit

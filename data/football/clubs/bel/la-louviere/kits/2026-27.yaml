@@ -1,0 +1,31 @@
+team: football/team/bel/la-louviere
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#009150'
+    shorts:
+      colour: '#009150'
+    socks:
+      colour: '#009150'
+  away:
+    shirt:
+      colour: '#000060'
+    shorts:
+      colour: '#000060'
+    socks:
+      colour: '#000060'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. No 2026-27 kit description found (no
+    Footy Headlines article). Shown as in the 2025-26 infobox: green home, navy away,
+    patterns not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details
