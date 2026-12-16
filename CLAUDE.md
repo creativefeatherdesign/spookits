@@ -35,6 +35,7 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 - `data/football/` — YAML, one file per entity: `confederations/`, `countries/` (ISO code = flag code), `associations/` (+ `kits/`), `competitions/{cc}/{comp}.yaml` and `/{season}.yaml` (team membership per season), `clubs/{cc}/{slug}.yaml` and `clubs/{cc}/{slug}/kits/{season}.yaml`.
 - `packages/render/index.js` — spec → SVG, isomorphic, no dependencies. `renderKit(kit, { parts, style, size })`, `renderBadge(badge, { style })`, `renderChip()`.
 - `library/garments/shirt-3d-overlay.svg` — the 3D shading layer, designed by Vlad in Figma (400×424 shirt shape, black/white at low opacity, root `fill="none"`). Replace the file to change the 3D look; do not hand-edit it.
+- `library/garments/shirt-elegant.svg` — the Elegant tee (shirts only), generated from the designer's Illustrator export by `python3 scripts/dev/elegant-template.py tee.svg`. Panels are tagged `{body}`, `{sleeve}`, `{collar}`, `{cuff}` and filled from the kit; patterns go in at `<!--PATTERN-->`. When the designer sends a new export, rerun the script (and fix its ROLE list if the panels changed); do not hand-edit the output.
 - `scripts/` — `load.js`, `validate.js`, `build.js`, `build-demo.js`, `report.js`.
 - `apps/demo/template.html` — browse page; `build-demo.js` inlines data and renderer.
 
@@ -42,7 +43,7 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 
 - IDs are permanent slugs: `football/club/srb/crvena-zvezda`, `football/team/srb/crvena-zvezda`, `football/season/srb-superliga-2026-27`. A renamed club keeps its ID and gets an alias.
 - Names: `en` required; Serbian clubs also `sr-Latn` and `sr-Cyrl`.
-- Kit options: `parts` = `shirt` | `shirt-shorts` | `kit` | list; `style` = `flat` | `3d`.
+- Kit options: `parts` = `shirt` | `shirt-shorts` | `kit` | list; `style` = `flat` | `3d` | `elegant` (Elegant draws the shirt only and ignores `parts`; Pro).
 - Badges are generic: our own shapes (`shield-a`, `shield-b`, `round`) + team colours + optional initials in a neutral font. Never draw or describe a real crest's symbols or silhouette.
 - Flags come from the MIT `flag-icons` package; don't redraw them.
 

@@ -4,13 +4,14 @@
 // dist/football.json is the full data (used by the demo); never publish dist/pro or dist/football.json.
 // Image paths (under each tier): img/{sport}/{kind}/{country}/{slug}/badge[-3d].svg
 //              img/{sport}/team/{country}/{slug}/{season}/{kit}-{parts}[-3d].svg
+//              img/{sport}/team/{country}/{slug}/{season}/{kit}-shirt-elegant.svg   (Elegant style: shirt only)
 //              img/flags/{iso}.svg
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { load as yamlLoad } from 'js-yaml';
 import { loadAll, ROOT } from './load.js';
-import { renderBadge, renderKit, setShirtOverlay } from '../packages/render/index.js';
+import { renderBadge, renderKit, setShirtOverlay, setShirtElegant } from '../packages/render/index.js';
 
 const require = createRequire(import.meta.url);
 const DIST = path.join(ROOT, 'dist');
@@ -23,6 +24,7 @@ const write = (rel, content) => {
 };
 
 setShirtOverlay(fs.readFileSync(path.join(ROOT, 'library/garments/shirt-3d-overlay.svg'), 'utf8'));
+setShirtElegant(fs.readFileSync(path.join(ROOT, 'library/garments/shirt-elegant.svg'), 'utf8'));
 const data = loadAll();
 const TIERS = yamlLoad(fs.readFileSync(path.join(ROOT, 'config/tiers.yaml'), 'utf8'));
 const FREE = TIERS.free;
@@ -93,6 +95,10 @@ for (const team of teams) {
           count++;
         }
       }
+      writeImg(`img/football/team/${cc}/${slug}/${season}/${name}-shirt-elegant.svg`,
+        renderKit(kit, { style: 'elegant', label: `${team.names.en} ${name} shirt ${season}`, uid: `k${count}` }),
+        isFree.team(team.id) && isFree.season(season) && isFree.kit(name) && isFree.style('elegant'));
+      count++;
     }
   }
 }

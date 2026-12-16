@@ -1,6 +1,6 @@
 // @sportikit/render — turns a badge or kit spec into an SVG string.
 // Isomorphic: no Node or DOM dependencies. The 3D shirt overlay (designed in Figma)
-// is passed in once with setShirtOverlay(svgString).
+// is passed in once with setShirtOverlay(svgString); the "elegant" tee template with setShirtElegant(svgString).
 
 let counter = 0;
 const uidNext = () => `si${(counter++).toString(36)}`;
@@ -8,6 +8,9 @@ let SHIRT_OVERLAY = null;
 
 /** Register the Figma-exported shirt shading overlay (library/garments/shirt-3d-overlay.svg). */
 export function setShirtOverlay(svg) { SHIRT_OVERLAY = svg; }
+let SHIRT_ELEGANT = null;
+/** Register the elegant tee template (library/garments/shirt-elegant.svg, made by scripts/dev/elegant-template.py). */
+export function setShirtElegant(svg) { SHIRT_ELEGANT = svg; }
 
 // ---------- colour helpers ----------
 const hexToRgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -90,6 +93,24 @@ function shirtBody(spec, style, id) {
   return g;
 }
 
+// ---------- elegant tee (460x454 template; shirts only) ----------
+// Panels carry fill="{body|sleeve|collar|cuff}" placeholders; the pattern goes in at <!--PATTERN-->,
+// clipped to the body panels (and the sleeves unless they have their own colour).
+const ELEGANT_BOX = { x: 104, y: 70, w: 252, h: 320 };
+function elegantShirt(spec, id) {
+  const inner = SHIRT_ELEGANT.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+  const sleeve = spec.sleeves || spec.colour;
+  const fills = { body: spec.colour, sleeve, collar: spec.collar || shade(spec.colour, luminance(spec.colour) > 0.5 ? -0.25 : 0.3), cuff: spec.cuffs || sleeve };
+  let g = inner.replace(/fill="\{(body|sleeve|collar|cuff)\}"/g, (m, r) => `fill="${fills[r]}"`);
+  if (spec.pattern && spec.pattern !== 'solid') {
+    const roles = spec.sleeves ? ['body'] : ['body', 'sleeve'];
+    const clip = [...g.matchAll(/<path data-part="(\w+)" d="([^"]+)"/g)].filter((m) => roles.includes(m[1])).map((m) => `<path d="${m[2]}"/>`).join('');
+    const B = ELEGANT_BOX;
+    g = g.replace('<!--PATTERN-->', `<clipPath id="pat">${clip}</clipPath><g clip-path="url(#pat)"><g transform="translate(${B.x} ${B.y})">${pattern(spec.pattern, B.w, B.h, spec.patternColour, B.w / 400, spec.patternColour2)}</g></g>`);
+  }
+  return scopeIds(g, `${id}-el`);
+}
+
 // ---------- shorts (300x186) ----------
 const SHORTS = 'M22 0H278L300 168C262 182 214 184 168 176L150 92L132 176C86 184 38 182 0 168Z';
 function shortsBody(spec, style, id) {
@@ -132,12 +153,16 @@ const LAYOUT = { shirt: { h: 424, x: 0 }, shorts: { h: 186, x: 50 }, socks: { h:
 /**
  * Render a kit.
  * @param {object} kit  { shirt, shorts, socks } part specs
- * @param {object} opts { parts: 'shirt'|'shirt-shorts'|'kit'|string[], style: 'flat'|'3d', size: px (height) }
+ * @param {object} opts { parts: 'shirt'|'shirt-shorts'|'kit'|string[], style: 'flat'|'3d'|'elegant' (shirt only), size: px (height) }
  */
 export function renderKit(kit, opts = {}) {
   const parts = Array.isArray(opts.parts) ? opts.parts : (PARTS[opts.parts || 'shirt'] || String(opts.parts).split(','));
-  const style = opts.style === '3d' ? '3d' : 'flat';
   const id = opts.uid || uidNext();
+  if (opts.style === 'elegant' && SHIRT_ELEGANT && kit.shirt) {  // shirt only, in the template's own frame
+    const size = opts.size ? ` height="${opts.size}" width="${opts.size}"` : '';
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 454"${size} role="img" aria-label="${esc(opts.label || 'Kit')}">${elegantShirt(kit.shirt, id)}</svg>`;
+  }
+  const style = opts.style === '3d' ? '3d' : 'flat';
   let y = 0, body = '';
   for (const p of ['shirt', 'shorts', 'socks']) {
     if (!parts.includes(p) || !kit[p]) continue;

@@ -6,7 +6,7 @@ currentSeason: '2026-27'
 free:
   kits: [home, away]        # third and goalkeeper kits are Pro
   parts: [shirt]            # shorts and socks are Pro
-  styles: [flat]            # 3D is Pro (kits and badges)
+  styles: [flat]            # 3D and Elegant are Pro (Elegant: shirts only)
   categories: [men]         # women's teams' kits are Pro (team.category)
   seasons: current          # older seasons are Pro
 pro:
