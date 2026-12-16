@@ -1,0 +1,30 @@
+team: football/team/est/estonia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Estonia_national_football_team
+  note: No 2026 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows maker-template (no season stated) kits (not confirmed for 2026-27).
+    home blue with black shorts and white socks, away all white.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

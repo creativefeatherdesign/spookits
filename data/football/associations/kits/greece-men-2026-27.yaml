@@ -1,0 +1,33 @@
+team: football/team/grc/greece-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0D5EAF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#032F70'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#151F3A'
+    socks:
+      colour: '#151F3A'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7044561164/adidas-greece-2026-27-away-kit-debuted.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas kits (Nike until 2025). Home white with royal blue stripes, sleeve details
+    and V-collar; away deep blue with tonal vertical stripes (not drawn) and a white
+    collar, debuted in 2026-27. Shades, shorts and socks from the infobox. Footy Headlines:
+    https://www.footyheadlines.com/7044561164/adidas-greece-2026-27-away-kit-debuted.html
+    ; https://www.footyheadlines.com/2025/03/greece-2026-home-kit.html ; https://www.footyheadlines.com/2026/01/adidas-greece-2026-away-kit.html
+    ; https://www.footyheadlines.com/2025/03/greece-2026-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

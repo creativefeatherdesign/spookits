@@ -1,0 +1,27 @@
+id: football/association/gib-gfa
+country: football/country/gib
+short: GFA
+names:
+  en: Gibraltar Football Association
+colours:
+  primary: '#EF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#EF0000'
+  initials: GIB
+teams:
+- id: football/team/gib/gibraltar-men
+  category: men
+  names:
+    en: Gibraltar
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Gibraltar_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

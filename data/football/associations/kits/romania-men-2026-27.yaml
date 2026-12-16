@@ -1,0 +1,30 @@
+team: football/team/rou/romania-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FEEE00'
+      trim: '#175EAB'
+    shorts:
+      colour: '#FEEE00'
+    socks:
+      colour: '#FEEE00'
+  away:
+    shirt:
+      colour: '#175EAB'
+    shorts:
+      colour: '#175EAB'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2024/10/romania-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Joma 2025-26 kits (no newer kit found): home yellow with blue side panels and
+    shoulder accents and tonal stripes, inspired by 1994; away blue from the infobox.
+    Shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2024/10/romania-2026-home-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades
+  - season-details

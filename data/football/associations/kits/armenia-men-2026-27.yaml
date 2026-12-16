@@ -1,0 +1,31 @@
+team: football/team/arm/armenia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#B70000'
+      trim: '#C9A227'
+    shorts:
+      colour: '#6F0000'
+    socks:
+      colour: '#B70000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#B70000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5693210702/armenia-26-27-home-away-kits-released.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    2026-27 kits. Home deep red with gold collar, sleeve and logo details and an embossed
+    bird-script graphic (not drawn); away white with deep red collar and cuffs and
+    a multi-coloured vertical band (not drawn). Shades, shorts and socks from the
+    infobox. Footy Headlines: https://www.footyheadlines.com/5693210702/armenia-26-27-home-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

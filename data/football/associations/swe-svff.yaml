@@ -1,0 +1,27 @@
+id: football/association/swe-svff
+country: football/country/swe
+short: SvFF
+names:
+  en: Swedish Football Association
+colours:
+  primary: '#FFF200'
+  secondary: '#000040'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#FFF200'
+  initials: SWE
+teams:
+- id: football/team/swe/sweden-men
+  category: men
+  names:
+    en: Sweden
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sweden_men%27s_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

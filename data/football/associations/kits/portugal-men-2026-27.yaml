@@ -1,0 +1,30 @@
+team: football/team/prt/portugal-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#A73737'
+      trim: '#2D7F7B'
+    shorts:
+      colour: '#A73737'
+    socks:
+      colour: '#2D7F7B'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/05/portugal-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Puma 2026 kits. Home predominantly red with green collar and cuffs and a wave
+    pattern (not drawn). The away kit is not described in the text read: white from
+    the 2026 infobox. Shades, shorts and socks from the infobox. Footy Headlines:
+    https://www.footyheadlines.com/2025/05/portugal-2026-home-kit.html ; https://www.footyheadlines.com/2090245038/portugal-2026-away-kit-debut-at-the-2026-world-cup.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

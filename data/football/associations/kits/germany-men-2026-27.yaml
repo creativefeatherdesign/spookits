@@ -1,0 +1,42 @@
+team: football/team/deu/germany-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#1B2340'
+      trim: '#98E2C6'
+    shorts:
+      colour: '#241E76'
+    socks:
+      colour: '#241E76'
+  third:
+    shirt:
+      colour: '#000000'
+      pattern: pinstripes
+      patternColour: '#C9A227'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/02/dfb-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits, worn until Nike takes over in 2027. Home white with a black,
+    red and gold V-design; away navy with mint details and a zig-zag pattern (not
+    drawn; the infobox base shows pink, which the article does not support); third
+    black with gold pinstripes (released October 2026). Shorts and socks from the
+    infobox. Footy Headlines: https://www.footyheadlines.com/2025/02/dfb-2026-home-kit.html
+    ; https://www.footyheadlines.com/2024/12/germany-2026-away-kit.html ; https://www.footyheadlines.com/2026/02/breaking-adidas-germany-2026-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,27 @@
+id: football/association/nir-ifa
+country: football/country/nir
+short: IFA
+names:
+  en: Irish Football Association
+colours:
+  primary: '#1F504C'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#1F504C'
+  initials: NIR
+teams:
+- id: football/team/nir/northern-ireland-men
+  category: men
+  names:
+    en: Northern Ireland
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

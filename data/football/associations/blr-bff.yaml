@@ -1,0 +1,27 @@
+id: football/association/blr-bff
+country: football/country/blr
+short: BFF
+names:
+  en: Football Federation of Belarus
+colours:
+  primary: '#600020'
+  secondary: '#BFFF00'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#600020'
+  initials: BLR
+teams:
+- id: football/team/blr/belarus-men
+  category: men
+  names:
+    en: Belarus
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Belarus_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

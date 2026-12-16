@@ -1,0 +1,27 @@
+id: football/association/ukr-uaf
+country: football/country/ukr
+short: UAF
+names:
+  en: Ukrainian Association of Football
+colours:
+  primary: '#F9E733'
+  secondary: '#085CB9'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#F9E733'
+  initials: UKR
+teams:
+- id: football/team/ukr/ukraine-men
+  category: men
+  names:
+    en: Ukraine
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Ukraine_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

@@ -1,0 +1,27 @@
+id: football/association/mda-fmf
+country: football/country/mda
+short: FMF
+names:
+  en: Moldovan Football Federation
+colours:
+  primary: '#0000DD'
+  secondary: '#FFBB00'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#0000DD'
+  initials: MDA
+teams:
+- id: football/team/mda/moldova-men
+  category: men
+  names:
+    en: Moldova
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Moldova_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

@@ -1,0 +1,27 @@
+id: football/association/geo-gff
+country: football/country/geo
+short: GFF
+names:
+  en: Georgian Football Federation
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: GEO
+teams:
+- id: football/team/geo/georgia-men
+  category: men
+  names:
+    en: Georgia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Georgia_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

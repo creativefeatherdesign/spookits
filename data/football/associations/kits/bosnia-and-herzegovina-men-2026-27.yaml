@@ -1,0 +1,34 @@
+team: football/team/bih/bosnia-and-herzegovina-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#001970'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#001970'
+    socks:
+      colour: '#001970'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#001970'
+      collar: '#001970'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/bosnia-2026-away-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    2026 World Cup kits. Home deep navy with alternating white and yellow pinstripes
+    (drawn white only); away white with blue raglan sleeves, a blue V-neck and thin
+    blue and yellow pinstripes (not drawn). Shade, shorts and socks from the infobox.
+    Footy Headlines: https://www.footyheadlines.com/2026/05/bosnia-2026-away-kit.html
+    ; https://www.footyheadlines.com/2026/04/bosnia-2026-kits.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

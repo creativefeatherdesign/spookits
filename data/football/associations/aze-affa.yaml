@@ -1,0 +1,27 @@
+id: football/association/aze-affa
+country: football/country/aze
+short: AFFA
+names:
+  en: Association of Football Federations of Azerbaijan
+colours:
+  primary: '#007FFF'
+  secondary: '#0048BA'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#007FFF'
+  initials: AZE
+teams:
+- id: football/team/aze/azerbaijan-men
+  category: men
+  names:
+    en: Azerbaijan
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Azerbaijan_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

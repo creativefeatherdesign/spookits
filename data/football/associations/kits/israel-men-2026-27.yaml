@@ -1,0 +1,29 @@
+team: football/team/isr/israel-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Israel_national_football_team
+  note: No 2026 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows 2025 kits (not confirmed for 2026-27). home all white, away all blue.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,28 @@
+team: football/team/fro/faroe-islands-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#0000E0'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#0000E0'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Faroe_Islands_national_football_team
+  note: Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. No kit article found on Footy Headlines;
+    colours from the 2026 kits in the Wikipedia infobox only. home white with blue
+    shorts, away navy with red shorts and blue socks.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

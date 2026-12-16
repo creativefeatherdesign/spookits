@@ -1,0 +1,33 @@
+team: football/team/dnk/denmark-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/03/denmark-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Hummel 2026 kits. Home classic red with tonal vertical stripes (not drawn) and
+    a white-lined V-neck and cuffs (red or white shorts); away white with a subtle
+    Danish-flag graphic of crossing pinstripes (not drawn). Shorts and socks from
+    the infobox. Special lifestyle kits (pink Joe & The Juice, ALIS) not included.
+    Footy Headlines: https://www.footyheadlines.com/2026/03/denmark-2026-home-kit.html
+    ; https://www.footyheadlines.com/2026/03/new-denmark-2026-world-cup-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,27 @@
+id: football/association/prt-fpf
+country: football/country/prt
+short: FPF
+names:
+  en: Portuguese Football Federation
+colours:
+  primary: '#A73737'
+  secondary: '#2D7F7B'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#A73737'
+  initials: POR
+teams:
+- id: football/team/prt/portugal-men
+  category: men
+  names:
+    en: Portugal
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Portugal_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

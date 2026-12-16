@@ -1,0 +1,6 @@
+id: football/country/wal
+iso: gb-wls
+names:
+  en: Wales
+continent: europe
+confederation: football/confederation/uefa

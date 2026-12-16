@@ -1,0 +1,28 @@
+team: football/team/and/andorra-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Andorra_national_football_team
+  note: Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. No kit article found on Footy Headlines;
+    colours from the 2026 kits in the Wikipedia infobox only. home all red, away all
+    white.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

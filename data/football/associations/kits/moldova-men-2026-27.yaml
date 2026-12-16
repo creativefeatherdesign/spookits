@@ -1,0 +1,31 @@
+team: football/team/mda/moldova-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#0000DD'
+  away:
+    shirt:
+      colour: '#FFBB00'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FFBB00'
+    socks:
+      colour: '#FFBB00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Moldova_national_football_team
+  note: No 2026 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows 2022 kits (not confirmed for 2026-27). home all blue, away yellow
+    with white sleeves.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

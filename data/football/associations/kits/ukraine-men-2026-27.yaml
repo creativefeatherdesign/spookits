@@ -1,0 +1,32 @@
+team: football/team/ukr/ukraine-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F9E733'
+      trim: '#085CB9'
+    shorts:
+      colour: '#F9E733'
+    socks:
+      colour: '#F9E733'
+  away:
+    shirt:
+      colour: '#085CB9'
+      trim: '#000055'
+    shorts:
+      colour: '#085CB9'
+    socks:
+      colour: '#085CB9'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/10/ukraine-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits. Home yellow with a geometric base pattern (not drawn) and blue
+    collar, cuffs and stripes; away royal blue with a tonal embroidery pattern (not
+    drawn) and navy and gold trim. Shades, shorts and socks from the infobox. Footy
+    Headlines: https://www.footyheadlines.com/2025/10/ukraine-2026-home-kit.html ;
+    https://www.footyheadlines.com/2025/11/adidas-ukraine-2026-world-cup-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,6 @@
+id: football/country/rus
+iso: ru
+names:
+  en: Russia
+continent: europe
+confederation: football/confederation/uefa

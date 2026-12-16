@@ -1,0 +1,31 @@
+team: football/team/svk/slovakia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#1F4E9C'
+      trim: '#FF0000'
+    shorts:
+      colour: '#0B1F4D'
+    socks:
+      colour: '#0B1F4D'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3435031040/slovakia-26-27-home-away-kits-released.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Macron 2026-27 kits. Home in shades of blue with an all-over High Tatras graphic
+    (not drawn), red collar accents and dark blue shorts and socks; away white with
+    a blue falcon graphic (not drawn). Away shorts and socks not stated. Footy Headlines:
+    https://www.footyheadlines.com/3435031040/slovakia-26-27-home-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

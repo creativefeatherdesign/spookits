@@ -1,0 +1,27 @@
+id: football/association/deu-dfb
+country: football/country/deu
+short: DFB
+names:
+  en: German Football Association
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: GER
+teams:
+- id: football/team/deu/germany-men
+  category: men
+  names:
+    en: Germany
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Germany_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

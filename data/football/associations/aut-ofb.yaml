@@ -1,0 +1,27 @@
+id: football/association/aut-ofb
+country: football/country/aut
+short: ÖFB
+names:
+  en: Austrian Football Association
+colours:
+  primary: '#FF0000'
+  secondary: '#000000'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: AUT
+teams:
+- id: football/team/aut/austria-men
+  category: men
+  names:
+    en: Austria
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Austria_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

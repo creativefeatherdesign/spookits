@@ -1,0 +1,27 @@
+id: football/association/rus-rfs
+country: football/country/rus
+short: RFS
+names:
+  en: Russian Football Union
+colours:
+  primary: '#D62718'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#D62718'
+  initials: RUS
+teams:
+- id: football/team/rus/russia-men
+  category: men
+  names:
+    en: Russia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Russia_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

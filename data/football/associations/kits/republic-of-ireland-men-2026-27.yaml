@@ -1,0 +1,30 @@
+team: football/team/irl/republic-of-ireland-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#005F31'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#005F31'
+    socks:
+      colour: '#005F31'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#005F31'
+    shorts:
+      colour: '#001F4E'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/01/ireland-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Castore 2026 kits. Home deep green with white V-neck, cuffs and branding; away
+    white with a geometric pattern in shades of green (not drawn). Shades, shorts
+    and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2026/01/ireland-2026-home-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

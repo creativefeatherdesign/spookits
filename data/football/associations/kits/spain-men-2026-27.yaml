@@ -1,0 +1,35 @@
+team: football/team/esp/spain-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#C60B1E'
+      pattern: pinstripes
+      patternColour: '#FFC400'
+      sleeves: '#0B1F4D'
+    shorts:
+      colour: '#0B1F4D'
+    socks:
+      colour: '#0B1F4D'
+  away:
+    shirt:
+      colour: '#F5F0E6'
+      trim: '#6A2335'
+    shorts:
+      colour: '#6A2335'
+    socks:
+      colour: '#6A2335'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1474703079/adidas-spain-26-27-2-star-home-away-kits-released-available-now.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits, re-released for 2026-27 with a second star. Home deep red with
+    dark navy sleeves and thin yellow pinstripes, deep blue shorts and socks; away
+    off-white with a manuscript-inspired pattern (not drawn) and burgundy details.
+    Away shorts and socks from the infobox (whose home kit uses unrelated templates).
+    Footy Headlines: https://www.footyheadlines.com/1474703079/adidas-spain-26-27-2-star-home-away-kits-released-available-now.html
+    ; https://www.footyheadlines.com/2025/08/spain-2026-home-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

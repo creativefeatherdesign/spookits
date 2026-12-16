@@ -1,0 +1,27 @@
+id: football/association/bgr-bfu
+country: football/country/bgr
+short: BFU
+names:
+  en: Bulgarian Football Union
+colours:
+  primary: '#008800'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#008800'
+  initials: BUL
+teams:
+- id: football/team/bgr/bulgaria-men
+  category: men
+  names:
+    en: Bulgaria
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Bulgaria_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

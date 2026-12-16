@@ -1,0 +1,6 @@
+id: football/country/lux
+iso: lu
+names:
+  en: Luxembourg
+continent: europe
+confederation: football/confederation/uefa

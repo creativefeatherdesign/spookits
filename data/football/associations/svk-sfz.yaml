@@ -1,0 +1,27 @@
+id: football/association/svk-sfz
+country: football/country/svk
+short: SFZ
+names:
+  en: Slovak Football Association
+colours:
+  primary: '#1F4E9C'
+  secondary: '#FF0000'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#1F4E9C'
+  initials: SVK
+teams:
+- id: football/team/svk/slovakia-men
+  category: men
+  names:
+    en: Slovakia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Slovakia_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

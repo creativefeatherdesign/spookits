@@ -1,0 +1,6 @@
+id: football/country/isl
+iso: is
+names:
+  en: Iceland
+continent: europe
+confederation: football/confederation/uefa

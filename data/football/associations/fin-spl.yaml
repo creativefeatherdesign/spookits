@@ -1,0 +1,27 @@
+id: football/association/fin-spl
+country: football/country/fin
+short: SPL
+names:
+  en: Football Association of Finland
+colours:
+  primary: '#0044FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#0044FF'
+  initials: FIN
+teams:
+- id: football/team/fin/finland-men
+  category: men
+  names:
+    en: Finland
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Finland_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

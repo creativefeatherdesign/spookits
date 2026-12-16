@@ -1,0 +1,32 @@
+team: football/team/sco/scotland-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000040'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#000040'
+    socks:
+      colour: '#000040'
+  away:
+    shirt:
+      colour: '#FA4D4F'
+      trim: '#000040'
+    shorts:
+      colour: '#4C2882'
+    socks:
+      colour: '#FA4D4F'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/11/scotland-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits. Home dark navy with a tonal St Andrew''s Cross pattern (not
+    drawn) and white trim; away "trace scarlet" light coral with navy details and
+    thin blue pinstripes (not drawn). Shades, shorts and socks from the infobox. Footy
+    Headlines: https://www.footyheadlines.com/2025/11/scotland-2026-home-kit.html
+    ; https://www.footyheadlines.com/2025/08/scotland-2026-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

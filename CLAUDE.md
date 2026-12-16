@@ -10,7 +10,7 @@ npm run validate          # schema, IDs, references, sources — must pass
 npm run build             # validate + dist/free (public subset) + dist/pro (everything)
 npm run demo              # apps/demo/index.html (self-contained browse page)
 node scripts/report.js    # regenerate VERIFICATION.md
-node scripts/dev/sheet.mjs srb/partizan eng/arsenal   # preview sheet → check visually
+node scripts/dev/sheet.mjs srb/partizan nat/fra-fff   # preview sheet (clubs cc/slug, national teams nat/<association>) → check visually
 ```
 
 Run `npm run build` and `node scripts/report.js` before every commit. CI (`.github/workflows/validate.yml`) runs the same on every push and pull request.
@@ -53,6 +53,7 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 - Third and goalkeeper kits (schema, renderer and build handle them; no data yet); women's kits.
 - Required set (2026-27): Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Liga Portugal, Saudi Pro League, Champions League, Europa League and Conference League league phases (all done).
   European entries add only the clubs that play in them, not their whole domestic leagues. Team lists come from the Wikipedia league-phase articles.
-- Later: other leagues by UEFA country ranking; all 55 UEFA national teams as their own batch.
+- All 55 UEFA men's national teams (done; England and Serbia predate the batch and still use their older infobox-only kits).
+- Later: other leagues by UEFA country ranking.
 - Name: Sportikit (repo still `spookits`). Domain not yet registered or checked.
 - Undecided: licence for the free data (CC BY 4.0 vs ODbL); legal review before charging.

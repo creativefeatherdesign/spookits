@@ -1,0 +1,6 @@
+id: football/country/irl
+iso: ie
+names:
+  en: Ireland
+continent: europe
+confederation: football/confederation/uefa

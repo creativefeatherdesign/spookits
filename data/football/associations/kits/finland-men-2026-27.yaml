@@ -1,0 +1,30 @@
+team: football/team/fin/finland-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0044FF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0044FF'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#0044FF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/03/nike-finland-2026-home-away-kits.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Nike 2026 kits. Home predominantly white with royal blue blocks on the sleeves
+    recreating the flag cross (drawn as trim); away deep royal blue with a white polo
+    collar and gold accents. Shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2026/03/nike-finland-2026-home-away-kits.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,31 @@
+team: football/team/bel/belgium-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#EE3137'
+      trim: '#F2A900'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#8BDDF5'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/01/belgium-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits. Home deep red with gold and black details and an all-over pattern
+    of tulips and flames (not drawn), black shorts and socks; away "frozen blue" light
+    sky blue with carbon, white and pink accents and white shorts and socks. Shades
+    from the infobox. Footy Headlines: https://www.footyheadlines.com/2025/01/belgium-2026-home-kit.html
+    ; https://www.footyheadlines.com/2025/01/belgium-2026-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

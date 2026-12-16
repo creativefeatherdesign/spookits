@@ -1,0 +1,27 @@
+id: football/association/ita-figc
+country: football/country/ita
+short: FIGC
+names:
+  en: Italian Football Federation
+colours:
+  primary: '#0048BA'
+  secondary: '#C9A227'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#0048BA'
+  initials: ITA
+teams:
+- id: football/team/ita/italy-men
+  category: men
+  names:
+    en: Italy
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Italy_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

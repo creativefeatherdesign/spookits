@@ -1,0 +1,29 @@
+team: football/team/ltu/lithuania-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFDD00'
+    shorts:
+      colour: '#FFDD00'
+    socks:
+      colour: '#FFDD00'
+  away:
+    shirt:
+      colour: '#00711A'
+    shorts:
+      colour: '#00711A'
+    socks:
+      colour: '#00711A'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Lithuania_national_football_team
+  note: No 2026 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows 2024 kits (not confirmed for 2026-27). home all yellow, away all green.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

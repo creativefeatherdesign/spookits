@@ -1,0 +1,29 @@
+team: football/team/gib/gibraltar-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#EF0000'
+    shorts:
+      colour: '#EF0000'
+    socks:
+      colour: '#EF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Gibraltar_national_football_team
+  note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. No national-team kit article found on Footy
+    Headlines; home all red from the 2026 infobox. The away in the infobox mixes 2022
+    and 2025 templates: white, not confirmed.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

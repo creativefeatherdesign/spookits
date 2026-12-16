@@ -1,0 +1,29 @@
+team: football/team/isl/iceland-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0044FF'
+      trim: '#002A99'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#0044FF'
+  away:
+    shirt:
+      colour: '#D9D9D9'
+    shorts:
+      colour: '#D9D9D9'
+    socks:
+      colour: '#D9D9D9'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/12/iceland-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Puma 2026 kits. Home clean blue with a deeper blue collar and side panels. The
+    away kit is not described: light grey from the 2026 infobox. Shorts and socks
+    from the infobox. Footy Headlines: https://www.footyheadlines.com/2025/12/iceland-2026-home-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

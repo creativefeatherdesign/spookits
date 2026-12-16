@@ -1,0 +1,30 @@
+team: football/team/tur/turkey-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30A17'
+    shorts:
+      colour: '#E30A17'
+    socks:
+      colour: '#E30A17'
+  away:
+    shirt:
+      colour: '#F5F3EE'
+      trim: '#E30A17'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/06/turkey-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Nike 2026 kits, worn until Adidas takes over in 2027. Home red (the home changed
+    from white to red for 2026); away off-white with a red marbled front panel (not
+    drawn). Shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2025/06/turkey-2026-home-kit.html
+    ; https://www.footyheadlines.com/2025/06/nike-turkey-2026-home-away-kits-first-glimpse-of-nikes-2026-world-cup-template.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

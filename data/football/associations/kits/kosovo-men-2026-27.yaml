@@ -1,0 +1,30 @@
+team: football/team/kos/kosovo-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#0000DD'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#000055'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/02/new-adidas-kosovo-deal-announced--trefoil-2026-away-kit-revealed.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 away: white with navy logos, navy and gold details and subtle pinstripes
+    (not drawn). The home kit is not described: all blue from the 2026 infobox. Shorts
+    and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2026/02/new-adidas-kosovo-deal-announced--trefoil-2026-away-kit-revealed.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades
+  - home-kit

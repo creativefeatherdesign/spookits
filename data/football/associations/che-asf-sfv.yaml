@@ -1,0 +1,27 @@
+id: football/association/che-asf-sfv
+country: football/country/che
+short: ASF-SFV
+names:
+  en: Swiss Football Association
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: SUI
+teams:
+- id: football/team/che/switzerland-men
+  category: men
+  names:
+    en: Switzerland
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Switzerland_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

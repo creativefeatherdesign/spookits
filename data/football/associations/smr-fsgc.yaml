@@ -1,0 +1,27 @@
+id: football/association/smr-fsgc
+country: football/country/smr
+short: FSGC
+names:
+  en: San Marino Football Federation
+colours:
+  primary: '#000055'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#000055'
+  initials: SMR
+teams:
+- id: football/team/smr/san-marino-men
+  category: men
+  names:
+    en: San Marino
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/San_Marino_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

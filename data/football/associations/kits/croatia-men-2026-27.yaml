@@ -1,0 +1,37 @@
+team: football/team/hrv/croatia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: checks
+      patternColour: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#1F3FBF'
+      trim: '#FF5A4E'
+    shorts:
+      colour: '#0000BC'
+    socks:
+      colour: '#0000BC'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1334890120/croatia-debuts-adidas-26-27-away-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026-27 kits (Nike until the World Cup). Home the red and white checkerboard
+    (Glagolitic script in the red squares, not drawn) with white collar and cuffs
+    striped red and blue; away EQT blue with a tonal lace-inspired graphic (not drawn),
+    red-coral details and deep blue shorts and socks (debuted in the Nations League).
+    Home shorts and socks from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/1334890120/croatia-debuts-adidas-26-27-away-kit.html
+    ; https://www.footyheadlines.com/2025/08/adidas-croatia-2026-away-kit.html ; https://www.footyheadlines.com/1934368368/adidas-croatia-2026-27-away-kit-leaked-no-more-nike-3-new-images-of-authentic-version.html
+    ; https://www.footyheadlines.com/0818875741/adidas-croatia-26-27-away-kit-leaked-replica-version.html
+    ; https://www.footyheadlines.com/0246095450/adidas-croatia-2026-27-home-kit-spotted-for-sale-no-more-nike.html
+    ; https://www.footyheadlines.com/5980769489/adidas-croatia-2026-27-home-kit-leaked-new-images.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

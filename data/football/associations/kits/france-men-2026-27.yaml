@@ -1,0 +1,31 @@
+team: football/team/fra/france-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#17367F'
+      trim: '#B87333'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#BDE4D7'
+      trim: '#B87333'
+    shorts:
+      colour: '#BDE4D7'
+    socks:
+      colour: '#BDE4D7'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/02/france-2026-home-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Nike 2026 World Cup kits. Home "game royal" blue with metallic copper details,
+    a navy pattern (not drawn) and a polo collar; away mint green with copper logos.
+    Shades, shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/2025/02/france-2026-home-kit.html
+    ; https://www.footyheadlines.com/2025/04/france-2026-away-kit.html ; https://www.footyheadlines.com/2025/09/france-2026-world-cup-home-away-kits.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

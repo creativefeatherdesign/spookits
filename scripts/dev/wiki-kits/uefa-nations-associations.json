@@ -1,0 +1,222 @@
+{
+ "ALB": {
+  "name": "Albanian Football Federation",
+  "short": "FSHF"
+ },
+ "AND": {
+  "name": "Andorran Football Federation",
+  "short": "FAF"
+ },
+ "ARM": {
+  "name": "Football Federation of Armenia",
+  "short": "FFA"
+ },
+ "AUT": {
+  "name": "Austrian Football Association",
+  "short": "ÖFB"
+ },
+ "AZE": {
+  "name": "Association of Football Federations of Azerbaijan",
+  "short": "AFFA"
+ },
+ "BLR": {
+  "name": "Football Federation of Belarus",
+  "short": "BFF"
+ },
+ "BEL": {
+  "name": "Royal Belgian Football Association",
+  "short": "RBFA"
+ },
+ "BIH": {
+  "name": "Football Association of Bosnia and Herzegovina",
+  "short": "N/FSBiH"
+ },
+ "BUL": {
+  "name": "Bulgarian Football Union",
+  "short": "BFU"
+ },
+ "CRO": {
+  "name": "Croatian Football Federation",
+  "short": "HNS"
+ },
+ "CYP": {
+  "name": "Cyprus Football Association",
+  "short": "CFA"
+ },
+ "CZE": {
+  "name": "Football Association of the Czech Republic",
+  "short": "FAČR"
+ },
+ "DEN": {
+  "name": "Danish Football Association",
+  "short": "DBU"
+ },
+ "ENG": {
+  "name": "The Football Association",
+  "short": "The FA"
+ },
+ "EST": {
+  "name": "Estonian Football Association",
+  "short": "EJL"
+ },
+ "FRO": {
+  "name": "Faroe Islands Football Association",
+  "short": "FSF"
+ },
+ "FIN": {
+  "name": "Football Association of Finland",
+  "short": "SPL"
+ },
+ "FRA": {
+  "name": "French Football Federation",
+  "short": "FFF"
+ },
+ "GEO": {
+  "name": "Georgian Football Federation",
+  "short": "GFF"
+ },
+ "GER": {
+  "name": "German Football Association",
+  "short": "DFB"
+ },
+ "GIB": {
+  "name": "Gibraltar Football Association",
+  "short": "GFA"
+ },
+ "GRE": {
+  "name": "Hellenic Football Federation",
+  "short": "HFF"
+ },
+ "HUN": {
+  "name": "Hungarian Football Federation",
+  "short": "MLSZ"
+ },
+ "ISL": {
+  "name": "Football Association of Iceland",
+  "short": "KSÍ"
+ },
+ "ISR": {
+  "name": "Israel Football Association",
+  "short": "IFA"
+ },
+ "ITA": {
+  "name": "Italian Football Federation",
+  "short": "FIGC"
+ },
+ "KAZ": {
+  "name": "Kazakhstan Football Federation",
+  "short": "KFF"
+ },
+ "KOS": {
+  "name": "Football Federation of Kosovo",
+  "short": "FFK"
+ },
+ "LVA": {
+  "name": "Latvian Football Federation",
+  "short": "LFF"
+ },
+ "LIE": {
+  "name": "Liechtenstein Football Association",
+  "short": "LFV"
+ },
+ "LTU": {
+  "name": "Lithuanian Football Federation",
+  "short": "LFF"
+ },
+ "LUX": {
+  "name": "Luxembourg Football Federation",
+  "short": "FLF"
+ },
+ "MLT": {
+  "name": "Malta Football Association",
+  "short": "MFA"
+ },
+ "MDA": {
+  "name": "Moldovan Football Federation",
+  "short": "FMF"
+ },
+ "MNE": {
+  "name": "Football Association of Montenegro",
+  "short": "FSCG"
+ },
+ "NED": {
+  "name": "Royal Dutch Football Association",
+  "short": "KNVB"
+ },
+ "MKD": {
+  "name": "Football Federation of Macedonia",
+  "short": "FFM"
+ },
+ "NIR": {
+  "name": "Irish Football Association",
+  "short": "IFA"
+ },
+ "NOR": {
+  "name": "Norwegian Football Federation",
+  "short": "NFF"
+ },
+ "POL": {
+  "name": "Polish Football Association",
+  "short": "PZPN"
+ },
+ "POR": {
+  "name": "Portuguese Football Federation",
+  "short": "FPF"
+ },
+ "IRL": {
+  "name": "Football Association of Ireland",
+  "short": "FAI"
+ },
+ "ROU": {
+  "name": "Romanian Football Federation",
+  "short": "FRF"
+ },
+ "RUS": {
+  "name": "Russian Football Union",
+  "short": "RFS"
+ },
+ "SMR": {
+  "name": "San Marino Football Federation",
+  "short": "FSGC"
+ },
+ "SCO": {
+  "name": "Scottish Football Association",
+  "short": "SFA"
+ },
+ "SRB": {
+  "name": "Football Association of Serbia",
+  "short": "FSS"
+ },
+ "SVK": {
+  "name": "Slovak Football Association",
+  "short": "SFZ"
+ },
+ "SVN": {
+  "name": "Football Association of Slovenia",
+  "short": "NZS"
+ },
+ "ESP": {
+  "name": "Royal Spanish Football Federation",
+  "short": "RFEF"
+ },
+ "SWE": {
+  "name": "Swedish Football Association",
+  "short": "SvFF"
+ },
+ "SUI": {
+  "name": "Swiss Football Association",
+  "short": "ASF-SFV"
+ },
+ "TUR": {
+  "name": "Turkish Football Federation",
+  "short": "TFF"
+ },
+ "UKR": {
+  "name": "Ukrainian Association of Football",
+  "short": "UAF"
+ },
+ "WAL": {
+  "name": "Football Association of Wales",
+  "short": "FAW"
+ }
+}

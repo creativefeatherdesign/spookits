@@ -1,0 +1,30 @@
+team: football/team/mkd/north-macedonia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      trim: '#FFD300'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/05/macedonia-2026-kit.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026 kits, from a teaser article: home red with yellow brushstroke stripes
+    across the chest (not drawn), away a simple white base. Home shorts and socks
+    from the infobox; away shorts and socks not stated. Footy Headlines: https://www.footyheadlines.com/2026/05/macedonia-2026-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

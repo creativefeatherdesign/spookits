@@ -1,0 +1,6 @@
+id: football/country/est
+iso: ee
+names:
+  en: Estonia
+continent: europe
+confederation: football/confederation/uefa

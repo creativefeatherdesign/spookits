@@ -1,0 +1,27 @@
+id: football/association/arm-ffa
+country: football/country/arm
+short: FFA
+names:
+  en: Football Federation of Armenia
+colours:
+  primary: '#B70000'
+  secondary: '#C9A227'
+badge:
+  shape: shield-b
+  pattern: solid
+  colours:
+  - '#B70000'
+  initials: ARM
+teams:
+- id: football/team/arm/armenia-men
+  category: men
+  names:
+    en: Armenia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Armenia_national_football_team
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: UEFA member (Members table of the Wikipedia UEFA article). Federation name
+    and abbreviation from the national team infobox. Colours follow the home kit as
+    sourced; the badge is generic, with the FIFA code as initials.

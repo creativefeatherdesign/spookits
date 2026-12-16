@@ -1,0 +1,32 @@
+team: football/team/pol/poland-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      sleeves: '#D3D3D3'
+      collar: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#C60000'
+    shorts:
+      colour: '#C60000'
+    socks:
+      colour: '#C60000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2025/06/new-poland-2026-world-cup-home-away-kits.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Nike 2026 kits, worn until Adidas takes over in January 2027. Home white with
+    a red V-neck and light grey marbled sleeves; away deep crimson with a marble-vein
+    graphic (not drawn). Shades, shorts and socks from the infobox. Footy Headlines:
+    https://www.footyheadlines.com/2025/06/new-poland-2026-world-cup-home-away-kits.html
+    ; https://www.footyheadlines.com/2025/06/poland-2026-away-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

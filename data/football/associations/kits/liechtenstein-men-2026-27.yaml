@@ -1,0 +1,28 @@
+team: football/team/lie/liechtenstein-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000E0'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#0000E0'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Liechtenstein_national_football_team
+  note: Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. No kit article found on Footy Headlines;
+    colours from the 2026 kits in the Wikipedia infobox only. home blue with red shorts,
+    away all white.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

@@ -1,0 +1,30 @@
+team: football/team/cze/czech-republic-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F6090F'
+      trim: '#001553'
+    shorts:
+      colour: '#001553'
+    socks:
+      colour: '#001553'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#001553'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#222F52'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1341180530/adidas-czechia-26-27-home-away-kits-released-puma-era-ends-after-33-years.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026-27 kits (Puma until the World Cup). Home classic red with navy and
+    white collar and cuffs; away white with navy and red trim. Shades, shorts and
+    socks from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/1341180530/adidas-czechia-26-27-home-away-kits-released-puma-era-ends-after-33-years.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

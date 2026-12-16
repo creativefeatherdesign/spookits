@@ -1,0 +1,31 @@
+team: football/team/lva/latvia-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#A90000'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#A90000'
+    socks:
+      colour: '#A90000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7617006023/latvia-debuts-new-adidas-2026-home-kit-after-wearing-makeshift-strips.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas home debuted November 2026: deep carmine red with a white-edged polo collar
+    and a broad white chest hoop (not drawn). Latvia had worn makeshift black and
+    white Adidas teamwear before; the away is that white teamwear shirt per the infobox.
+    Shorts and socks from the infobox. Footy Headlines: https://www.footyheadlines.com/7617006023/latvia-debuts-new-adidas-2026-home-kit-after-wearing-makeshift-strips.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades

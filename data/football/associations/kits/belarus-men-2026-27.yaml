@@ -1,0 +1,31 @@
+team: football/team/blr/belarus-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#600020'
+      trim: '#BFFF00'
+    shorts:
+      colour: '#600020'
+    socks:
+      colour: '#600020'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#BFFF00'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5053613477/belarus-26-27-home-away-kits-released.html
+  note: 'Kits described by Footy Headlines; hex values approximate the named colours.
+    Adidas 2026-27 kits. Home deep maroon with a tonal all-over pattern (not drawn)
+    and lime green stripes, logo and numbers; away white with subtle grey diagonal
+    bands (not drawn) and lime accents. Shade, shorts and socks from the infobox.
+    Footy Headlines: https://www.footyheadlines.com/5053613477/belarus-26-27-home-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

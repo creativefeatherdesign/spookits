@@ -1,0 +1,29 @@
+team: football/team/smr/san-marino-men
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000055'
+    shorts:
+      colour: '#000055'
+    socks:
+      colour: '#000055'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/San_Marino_national_football_team
+  note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. Adidas (UEFA kit assistance scheme) 2026-27
+    kits on a teamwear template with a diagonal brushstroke graphic (Footy Headlines,
+    colours not named). Colours from the 2026 infobox: home all white, away all navy.
+    Footy Headlines: https://www.footyheadlines.com/9080888843/adidas-uses-identical-locker-room-template-for-koln-yokohama-f-marinos-and-san-marino-26-27-kits.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
