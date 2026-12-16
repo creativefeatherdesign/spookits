@@ -1,0 +1,38 @@
+team: football/team/grc/atromitos
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000077'
+      sleeves: '#92B6DC'
+    shorts:
+      colour: '#92B6DC'
+    socks:
+      colour: '#92B6DC'
+  third:
+    shirt:
+      colour: '#FF5A00'
+    shorts:
+      colour: '#FF5A00'
+    socks:
+      colour: '#FF5A00'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Atromitos_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the 2025-26 infobox: white home (pattern not
+    drawn), navy away with light blue sleeves, shorts and socks, orange third.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

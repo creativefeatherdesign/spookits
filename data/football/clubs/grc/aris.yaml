@@ -1,0 +1,28 @@
+id: football/club/grc/aris
+country: football/country/grc
+names:
+  en: Aris
+short: Aris
+city: Thessaloniki
+colours:
+  primary: '#F0E600'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#F0E600'
+  initials: ARI
+teams:
+- id: football/team/grc/aris
+  category: men
+  names:
+    en: Aris
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

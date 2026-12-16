@@ -1,0 +1,28 @@
+id: football/club/grc/volos
+country: football/country/grc
+names:
+  en: Volos
+short: Volos
+city: Volos
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: VOL
+teams:
+- id: football/team/grc/volos
+  category: men
+  names:
+    en: Volos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Volos_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

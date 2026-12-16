@@ -1,0 +1,33 @@
+team: football/team/grc/kifisia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#002147'
+      pattern: pinstripes
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#002147'
+    socks:
+      colour: '#002147'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/A.E._Kifisia_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the infobox, which uses generic templates and
+    names no season: navy with thin white stripes, navy shorts (socks not given, drawn
+    navy); white away.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

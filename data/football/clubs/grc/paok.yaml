@@ -1,0 +1,29 @@
+id: football/club/grc/paok
+country: football/country/grc
+names:
+  en: PAOK
+short: PAOK
+city: Thessaloniki
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#FFFFFF'
+  initials: PAO
+teams:
+- id: football/team/grc/paok
+  category: men
+  names:
+    en: PAOK
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/PAOK_FC
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

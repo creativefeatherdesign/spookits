@@ -1,0 +1,30 @@
+team: football/team/grc/iraklis
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000066'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Iraklis_F.C._%28Thessaloniki%29
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the infobox (generic templates, no season):
+    navy home, white away; the article names blue and white as the club colours.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,30 @@
+team: football/team/grc/levadiakos
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#005754'
+    shorts:
+      colour: '#005754'
+    socks:
+      colour: '#005754'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Levadiakos_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the 2025-26 infobox: dark green home and white
+    away, patterns not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

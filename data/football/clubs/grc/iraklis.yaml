@@ -1,0 +1,28 @@
+id: football/club/grc/iraklis
+country: football/country/grc
+names:
+  en: Iraklis
+short: Iraklis
+city: Thessaloniki
+colours:
+  primary: '#000066'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000066'
+  initials: IRA
+teams:
+- id: football/team/grc/iraklis
+  category: men
+  names:
+    en: Iraklis
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Iraklis_F.C._%28Thessaloniki%29
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

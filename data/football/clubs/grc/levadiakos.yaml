@@ -1,0 +1,28 @@
+id: football/club/grc/levadiakos
+country: football/country/grc
+names:
+  en: Levadiakos
+short: Levadiakos
+city: Livadeia
+colours:
+  primary: '#005754'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#005754'
+  initials: LEV
+teams:
+- id: football/team/grc/levadiakos
+  category: men
+  names:
+    en: Levadiakos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Levadiakos_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

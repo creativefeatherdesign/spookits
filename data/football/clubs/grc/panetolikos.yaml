@@ -1,0 +1,28 @@
+id: football/club/grc/panetolikos
+country: football/country/grc
+names:
+  en: Panetolikos
+short: Panetolikos
+city: Agrinio
+colours:
+  primary: '#FFEA00'
+  secondary: '#0033CC'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFEA00'
+  initials: PAN
+teams:
+- id: football/team/grc/panetolikos
+  category: men
+  names:
+    en: Panetolikos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Panetolikos_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

@@ -1,0 +1,27 @@
+id: football/season/grc-super-league-2026-27
+competition: football/competition/grc/super-league
+season: 2026-27
+start: '2026-08-22'
+end: '2027-05-23'
+teams:
+- football/team/grc/aek-athens
+- football/team/grc/aris
+- football/team/grc/asteras-tripolis
+- football/team/grc/atromitos
+- football/team/grc/iraklis
+- football/team/grc/kalamata
+- football/team/grc/kifisia
+- football/team/grc/levadiakos
+- football/team/grc/ofi-crete
+- football/team/grc/olympiacos
+- football/team/grc/panathinaikos
+- football/team/grc/panetolikos
+- football/team/grc/paok
+- football/team/grc/volos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 14 clubs and dates from the 2026-27 Super League Greece Wikipedia article
+    (stadiums table). The official slgr.gr list was not checked.

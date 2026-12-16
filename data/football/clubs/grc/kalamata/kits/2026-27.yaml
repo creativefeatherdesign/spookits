@@ -1,0 +1,25 @@
+team: football/team/grc/kalamata
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: band
+      patternColour: '#000000'
+      sleeves: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kalamata_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Home measured
+    from the 2026-27 infobox pattern image: white with a broad black centre band edged
+    in orange (edging not drawn), black sleeves, shorts and socks. Away left out:
+    the infobox shows only a template. No Footy Headlines article.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

@@ -1,0 +1,33 @@
+team: football/team/grc/panetolikos
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFEA00'
+      collar: '#0033CC'
+    shorts:
+      colour: '#FFEA00'
+    socks:
+      colour: '#FFEA00'
+  away:
+    shirt:
+      colour: '#0033CC'
+      collar: '#FFEA00'
+    shorts:
+      colour: '#0033CC'
+    socks:
+      colour: '#0033CC'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3857065610/panetolikos-26-27-home-and-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home traditional yellow with royal blue collar and cuffs; away blue with yellow
+    collar and cuffs; both with a graphic of the hero Titormos (not drawn). Shorts
+    and socks not stated, drawn as in the 2025-26 infobox (matching the shirt). Footy
+    Headlines: https://www.footyheadlines.com/3857065610/panetolikos-26-27-home-and-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

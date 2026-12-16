@@ -1,0 +1,29 @@
+id: football/club/grc/kalamata
+country: football/country/grc
+names:
+  en: Kalamata
+short: Kalamata
+city: Kalamata
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: band
+  colours:
+  - '#FFFFFF'
+  - '#000000'
+  initials: KAL
+teams:
+- id: football/team/grc/kalamata
+  category: men
+  names:
+    en: Kalamata
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kalamata_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.

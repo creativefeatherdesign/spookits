@@ -1,0 +1,30 @@
+team: football/team/grc/asteras-tripolis
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#FFFF00'
+    socks:
+      colour: '#FFFF00'
+  away:
+    shirt:
+      colour: '#0000FF'
+      pattern: pinstripes
+      patternColour: '#FFFF00'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Home yellow
+    and blue on a Nike template (blue trim not drawn); away navy blue with thin yellow
+    and grey stripes (Footy Headlines). Base colours, shorts and socks from the 2026-27
+    infobox. Footy Headlines: https://www.footyheadlines.com/1776837581/asteras-tripolis-26-27-kits-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

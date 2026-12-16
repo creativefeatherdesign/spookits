@@ -1,0 +1,25 @@
+team: football/team/grc/aris
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F0E600'
+      pattern: hoops
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Home measured
+    from the 2026-27 infobox pattern image: yellow with a jagged black horizontal
+    graphic (drawn as hoops), black shorts and socks. Footy Headlines confirms plain
+    Nike templates but gives no colours. Away left out: its template colours were
+    not confirmed. Footy Headlines: https://www.footyheadlines.com/5453981666/massive-downgrade-from-kappa-aris-thessaloniki-26-27-home-away-kits-feature-standard-nike-designs.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

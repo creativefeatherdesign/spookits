@@ -1,0 +1,10 @@
+id: football/competition/grc/super-league
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/grc
+names:
+  en: Super League Greece
+  el: Σούπερ Λίγκα Ελλάδα
+short: Super League

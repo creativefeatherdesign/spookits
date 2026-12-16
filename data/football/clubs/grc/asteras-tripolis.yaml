@@ -1,0 +1,28 @@
+id: football/club/grc/asteras-tripolis
+country: football/country/grc
+names:
+  en: Asteras Tripolis
+short: Asteras Tripolis
+city: Tripoli
+colours:
+  primary: '#FFFF00'
+  secondary: '#0000FF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: AT
+teams:
+- id: football/team/grc/asteras-tripolis
+  category: men
+  names:
+    en: Asteras Tripolis
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Asteras_Tripolis_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Super League Greece Wikipedia article; club
+    colours follow the home kit as sourced. Badge initials are generic, built from
+    the name.
