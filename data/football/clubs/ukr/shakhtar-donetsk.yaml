@@ -1,0 +1,29 @@
+id: football/club/ukr/shakhtar-donetsk
+country: football/country/ukr
+names:
+  en: Shakhtar Donetsk
+short: Shakhtar Donetsk
+city: Donetsk
+colours:
+  primary: '#FD7D28'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#FD7D28'
+  - '#000000'
+  initials: SD
+teams:
+- id: football/team/ukr/shakhtar-donetsk
+  category: men
+  names:
+    en: Shakhtar Donetsk
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

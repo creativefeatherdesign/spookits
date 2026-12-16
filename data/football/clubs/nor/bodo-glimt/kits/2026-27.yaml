@@ -1,0 +1,32 @@
+team: football/team/nor/bodo-glimt
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFDD00'
+      collar: '#000000'
+    shorts:
+      colour: '#FFDD00'
+    socks:
+      colour: '#FFDD00'
+  away:
+    shirt:
+      colour: '#00093B'
+    shorts:
+      colour: '#EDE8D0'
+    socks:
+      colour: '#EDE8D0'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt
+  note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. Norway plays a calendar-year season: these
+    are the 2026 kits from the infobox, worn in the autumn 2026 league phase. Home
+    yellow with tonal pinstripes (not drawn) and a polo collar with black trim (Footy
+    Headlines). Away navy with cream shorts and socks (infobox only). Footy Headlines:
+    https://www.footyheadlines.com/2026/03/bodo-2026-home-kit.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - season-details

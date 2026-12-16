@@ -1,0 +1,6 @@
+id: football/country/nld
+iso: nl
+names:
+  en: Netherlands
+continent: europe
+confederation: football/confederation/uefa

@@ -1,0 +1,42 @@
+team: football/team/grc/aek-athens
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE200'
+      pattern: stripes
+      patternColour: '#000000'
+      collar: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFE200'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#1E5BC6'
+      collar: '#000000'
+    shorts:
+      colour: '#77BBFF'
+    socks:
+      colour: '#77BBFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7400066029/aek-athens-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black and yellow vertical stripes with a black collar; away black with charcoal
+    pinstripes (not drawn), black shorts and socks; third blue with black collar and
+    cuffs. Home shorts and socks and third shorts and socks from the 2026-27 infobox.
+    Footy Headlines: https://www.footyheadlines.com/7400066029/aek-athens-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/7576055584/aek-athens-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0311114590/aek-athens-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,28 @@
+id: football/club/nor/viking
+country: football/country/nor
+names:
+  en: Viking
+short: Viking
+city: Stavanger
+colours:
+  primary: '#061528'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#061528'
+  initials: VIK
+teams:
+- id: football/team/nor/viking
+  category: men
+  names:
+    en: Viking
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Viking_FK
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

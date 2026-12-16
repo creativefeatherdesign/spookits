@@ -1,0 +1,29 @@
+id: football/club/bel/club-brugge
+country: football/country/bel
+names:
+  en: Club Brugge
+short: Club Brugge
+city: Bruges
+colours:
+  primary: '#0057B8'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0057B8'
+  - '#000000'
+  initials: CB
+teams:
+- id: football/team/bel/club-brugge
+  category: men
+  names:
+    en: Club Brugge
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Club_Brugge_KV
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

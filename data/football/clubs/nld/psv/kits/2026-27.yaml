@@ -1,0 +1,43 @@
+team: football/team/nld/psv
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+      pattern: stripes
+      patternColour: '#FFFFFF'
+      collar: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#FF7F00'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#00245A'
+    shorts:
+      colour: '#00245A'
+    socks:
+      colour: '#00245A'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0717673831/psv-26-27-home-kit-leaked.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home red and white vertical stripes with black collar and cuffs; away white with
+    a purple, pink and orange sunrise graphic (not drawn), orange collar, white shorts
+    and white socks with orange hoops; third navy with turquoise logos. Home shorts
+    and socks and third shade from the 2026-27 infobox base values. Footy Headlines:
+    https://www.footyheadlines.com/0717673831/psv-26-27-home-kit-leaked.html ; https://www.footyheadlines.com/2026/05/puma-psv-26-27-away-kit.html
+    ; https://www.footyheadlines.com/2024/08/new-psv-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades
+  - home-shorts-socks

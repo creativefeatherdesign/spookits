@@ -1,0 +1,28 @@
+id: football/club/svk/slovan-bratislava
+country: football/country/svk
+names:
+  en: Slovan Bratislava
+short: Slovan Bratislava
+city: Bratislava
+colours:
+  primary: '#4169E1'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#4169E1'
+  initials: SB
+teams:
+- id: football/team/svk/slovan-bratislava
+  category: men
+  names:
+    en: Slovan Bratislava
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/%C5%A0K_Slovan_Bratislava
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

@@ -1,0 +1,29 @@
+id: football/club/nld/feyenoord
+country: football/country/nld
+names:
+  en: Feyenoord
+short: Feyenoord
+city: Rotterdam
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: FEY
+teams:
+- id: football/team/nld/feyenoord
+  category: men
+  names:
+    en: Feyenoord
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Feyenoord
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

@@ -1,0 +1,6 @@
+id: football/country/aut
+iso: at
+names:
+  en: Austria
+continent: europe
+confederation: football/confederation/uefa

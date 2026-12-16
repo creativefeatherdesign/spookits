@@ -1,0 +1,29 @@
+id: football/club/tur/galatasaray
+country: football/country/tur
+names:
+  en: Galatasaray
+short: Galatasaray
+city: Istanbul
+colours:
+  primary: '#F7A823'
+  secondary: '#8B0E2C'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#F7A823'
+  - '#8B0E2C'
+  initials: GAL
+teams:
+- id: football/team/tur/galatasaray
+  category: men
+  names:
+    en: Galatasaray
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Galatasaray_S.K._%28football%29
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

@@ -1,0 +1,29 @@
+id: football/club/cze/slavia-prague
+country: football/country/cze
+names:
+  en: Slavia Prague
+short: Slavia Prague
+city: Prague
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: SP
+teams:
+- id: football/team/cze/slavia-prague
+  category: men
+  names:
+    en: Slavia Prague
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Slavia_Prague
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

@@ -1,0 +1,42 @@
+team: football/team/nld/feyenoord
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: halves
+      patternColour: '#E30613'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#87CEEB'
+    shorts:
+      colour: '#87CEEB'
+    socks:
+      colour: '#87CEEB'
+  third:
+    shirt:
+      colour: '#3D3F56'
+    shorts:
+      colour: '#3D3F56'
+    socks:
+      colour: '#3D3F56'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/06/feyenoord-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home split half and half: red right side, white left side, alternating sleeves
+    (not drawn) and black shoulder panels; black shorts and socks from the 2026-27
+    infobox. Away sky blue with red, white and black details (the article is headed
+    "away" but its text says third). Third dark navy with a camouflage pattern (not
+    drawn); shade from the infobox. Footy Headlines: https://www.footyheadlines.com/2026/06/feyenoord-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2923445883/feyenoord-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/2026/05/feyenoord-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

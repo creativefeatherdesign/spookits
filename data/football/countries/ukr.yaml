@@ -1,0 +1,6 @@
+id: football/country/ukr
+iso: ua
+names:
+  en: Ukraine
+continent: europe
+confederation: football/confederation/uefa

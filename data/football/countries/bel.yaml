@@ -1,0 +1,6 @@
+id: football/country/bel
+iso: be
+names:
+  en: Belgium
+continent: europe
+confederation: football/confederation/uefa

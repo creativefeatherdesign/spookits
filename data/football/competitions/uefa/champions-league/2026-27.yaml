@@ -1,0 +1,49 @@
+id: football/season/uefa-champions-league-2026-27
+competition: football/competition/uefa/champions-league
+season: 2026-27
+start: '2026-09-08'
+end: '2027-01-27'
+teams:
+- football/team/fra/paris-saint-germain
+- football/team/deu/bayern-munich
+- football/team/esp/real-madrid
+- football/team/eng/liverpool
+- football/team/ita/inter-milan
+- football/team/eng/manchester-city
+- football/team/eng/arsenal
+- football/team/esp/barcelona
+- football/team/esp/atletico-madrid
+- football/team/deu/borussia-dortmund
+- football/team/ita/roma
+- football/team/prt/sporting-cp
+- football/team/eng/aston-villa
+- football/team/prt/porto
+- football/team/eng/manchester-united
+- football/team/bel/club-brugge
+- football/team/esp/real-betis
+- football/team/nld/psv
+- football/team/nld/feyenoord
+- football/team/fra/lille
+- football/team/nor/bodo-glimt
+- football/team/ita/napoli
+- football/team/deu/rb-leipzig
+- football/team/esp/villarreal
+- football/team/tur/fenerbahce
+- football/team/ukr/shakhtar-donetsk
+- football/team/tur/galatasaray
+- football/team/cze/slavia-prague
+- football/team/svk/slovan-bratislava
+- football/team/deu/stuttgart
+- football/team/grc/aek-athens
+- football/team/aut/lask
+- football/team/ita/como
+- football/team/fra/lens
+- football/team/nor/viking
+- football/team/aze/sabah
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: The 36 league-phase teams and its dates (8 September 2026 to 27 January 2027)
+    from the Wikipedia league-phase article; knockout rounds not included.

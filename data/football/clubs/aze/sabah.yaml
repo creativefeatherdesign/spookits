@@ -1,0 +1,28 @@
+id: football/club/aze/sabah
+country: football/country/aze
+names:
+  en: Sabah
+short: Sabah
+city: Mardakan
+colours:
+  primary: '#000000'
+  secondary: '#FF69B4'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: SAB
+teams:
+- id: football/team/aze/sabah
+  category: men
+  names:
+    en: Sabah
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sabah_FK_%28Azerbaijan%29
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

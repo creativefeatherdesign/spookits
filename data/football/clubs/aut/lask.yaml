@@ -1,0 +1,29 @@
+id: football/club/aut/lask
+country: football/country/aut
+names:
+  en: LASK
+short: LASK
+city: Linz
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#000000'
+  - '#FFFFFF'
+  initials: LAS
+teams:
+- id: football/team/aut/lask
+  category: men
+  names:
+    en: LASK
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/LASK
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

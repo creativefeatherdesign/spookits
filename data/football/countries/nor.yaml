@@ -1,0 +1,6 @@
+id: football/country/nor
+iso: 'no'
+names:
+  en: Norway
+continent: europe
+confederation: football/confederation/uefa

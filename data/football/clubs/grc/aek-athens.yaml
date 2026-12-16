@@ -1,0 +1,29 @@
+id: football/club/grc/aek-athens
+country: football/country/grc
+names:
+  en: AEK Athens
+short: AEK Athens
+city: Nea Filadelfeia
+colours:
+  primary: '#FFE200'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#FFE200'
+  - '#000000'
+  initials: AA
+teams:
+- id: football/team/grc/aek-athens
+  category: men
+  names:
+    en: AEK Athens
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AEK_Athens_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

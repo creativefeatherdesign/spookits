@@ -1,0 +1,29 @@
+id: football/club/tur/fenerbahce
+country: football/country/tur
+names:
+  en: Fenerbahçe
+short: Fenerbahçe
+city: Istanbul
+colours:
+  primary: '#FFED00'
+  secondary: '#002A5C'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#FFED00'
+  - '#002A5C'
+  initials: FEN
+teams:
+- id: football/team/tur/fenerbahce
+  category: men
+  names:
+    en: Fenerbahçe
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._%28football%29
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Champions League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

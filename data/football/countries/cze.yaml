@@ -1,0 +1,6 @@
+id: football/country/cze
+iso: cz
+names:
+  en: Czech Republic
+continent: europe
+confederation: football/confederation/uefa

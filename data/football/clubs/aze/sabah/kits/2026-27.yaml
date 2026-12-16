@@ -1,0 +1,29 @@
+team: football/team/aze/sabah
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      trim: '#FF69B4'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/8872658146/champions-league-debut-sabah-fc-26-27-kits-carried-over-for-multiple-seasons.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black with pink accents, worn for a fourth season; away white, worn for a
+    third season (Footy Headlines). Shorts and socks from the infobox. Third left
+    out: infobox only, generic template. Footy Headlines: https://www.footyheadlines.com/8872658146/champions-league-debut-sabah-fc-26-27-kits-carried-over-for-multiple-seasons.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

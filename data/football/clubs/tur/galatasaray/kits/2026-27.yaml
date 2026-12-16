@@ -1,0 +1,43 @@
+team: football/team/tur/galatasaray
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F7A823'
+      pattern: halves
+      patternColour: '#8B0E2C'
+    shorts:
+      colour: '#8B0E2C'
+    socks:
+      colour: '#8B0E2C'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#2C2C2C'
+      trim: '#5B2A86'
+    shorts:
+      colour: '#2C2C2C'
+    socks:
+      colour: '#2C2C2C'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7854387378/galatasaray-26-27-home-away-third-kits-leaked.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home the split red-and-yellow "parçalı" in "Summer Sunset" and "Dark Cherry" tones
+    (which half is which not stated); away white with the same accents; third dark
+    grey with purple collar and cuffs. Dark cherry and grey shades from the 2026-27
+    infobox; home shorts not stated, drawn dark cherry like the infobox socks. Footy
+    Headlines: https://www.footyheadlines.com/7854387378/galatasaray-26-27-home-away-third-kits-leaked.html
+    ; https://www.footyheadlines.com/2025/11/galatasaray-26-27-kits.html ; https://www.footyheadlines.com/2026/01/puma-galatasaray-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks
