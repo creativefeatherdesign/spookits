@@ -98,5 +98,5 @@ for row in C:
     full = lead + note + (' Footy Headlines: ' + ' ; '.join(arts) if arts else '')
     url = ov.get('url') or (wurl if basis == WIKI else arts[0])
     dump(f'clubs/cze/{slug}/kits/2026-27.yaml', {'team': f'football/team/cze/{slug}', 'season': '2026-27', 'kits': kits,
-        'source': {'verified': True, 'url': url, 'note': full, 'checked': CHECKED, 'basis': basis, 'gaps': sorted(set(['exact-shades'] + gaps))}})
+        'source': {'verified': True, 'url': url, 'note': full, 'checked': CHECKED, 'basis': basis, 'gaps': sorted(set(['exact-shades'] + gaps + (['main-pattern'] if 'not checked' in note or 'could not be checked' in note else [])))}})
 print('wrote', len(C), 'clubs')

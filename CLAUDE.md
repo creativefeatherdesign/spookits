@@ -19,11 +19,12 @@ Run `npm run build` and `node scripts/report.js` before every commit. CI (`.gith
 
 1. **Never enter real-world facts from memory.** Team lists, colours, kits, names, cities: look them up and link the source. If it cannot be sourced, it does not go in.
 2. Every club, association, season and kit file needs `source` with `verified: true`, `url`, `basis` (`official` | `press` | `wikipedia`) and `checked` (YYYY-MM-DD). Validation fails otherwise.
-3. Record what the source did **not** confirm in `source.gaps` (`home-kit`, `home-shorts-socks`, `away-shorts-socks`, `away-kit`, `season-details`, `exact-shades`). Never claim more than the source says.
+3. Record what the source did **not** confirm in `source.gaps` (`home-kit`, `home-shorts-socks`, `away-shorts-socks`, `away-kit`, `season-details`, `main-pattern`, `exact-shades`). Never claim more than the source says. Use `main-pattern` when only base colours were seen (pattern image not checked).
 4. Prefer sources in this order: club / league / kit maker → kit news (Footy Headlines, club press releases) → Wikipedia kit infobox (read it via `https://en.wikipedia.org/w/api.php?action=parse&page=TITLE&prop=wikitext&section=0&format=json`).
 5. Do not get around bot checks or paywalls on kit sites. Record the gap instead.
 6. Tell the user up front — not at the end — anything that could not be verified.
 7. When adding a league, do it one league at a time; after it, regenerate `VERIFICATION.md` and summarise what was and was not confirmed.
+8. **Fidelity: recognisable, not exact.** A kit is an icon: get the main colour, second colour, the main pattern from our set (stripes, hoops, halves, sash, band, chevron, quartered, pinstripes, checks), and sleeves or collar right. Do not draw unique graphics (illustrations, maps, mascots, tonal or bespoke prints): describe them in the note as "not drawn". This keeps icons generic, which is also the safer side legally. What matters is the right season, right main colours and the right main pattern; `VERIFICATION.md` reports this as "Icon level".
 
 ## Plans (Free vs Pro)
 

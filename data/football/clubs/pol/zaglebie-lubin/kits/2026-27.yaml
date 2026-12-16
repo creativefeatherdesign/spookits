@@ -33,3 +33,4 @@ source:
   basis: wikipedia
   gaps:
   - exact-shades
+  - main-pattern
