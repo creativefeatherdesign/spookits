@@ -1,0 +1,36 @@
+team: football/team/tur/gaziantep
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: sash
+      patternColour: '#E30613'
+      patternColour2: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0561719672/turkish-clubs-copy-germany-world-cup-jersey-designs-for-26-27-season.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Away white with a red and black diagonal chest band (Footy Headlines); shorts
+    and socks not stated, drawn white as in the 2023-24 infobox. No 2026-27 home description:
+    home shown all red as in the German Wikipedia infobox (season not stated; club
+    colours black, white and red: https://de.wikipedia.org/wiki/Gaziantep_FK). Footy
+    Headlines: https://www.footyheadlines.com/0561719672/turkish-clubs-copy-germany-world-cup-jersey-designs-for-26-27-season.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-kit
+  - season-details

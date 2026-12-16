@@ -1,0 +1,27 @@
+id: football/club/tur/goztepe
+country: football/country/tur
+names:
+  en: Göztepe
+short: Göztepe
+city: İzmir
+colours:
+  primary: '#FF0005'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0005'
+  initials: GÖZ
+teams:
+- id: football/team/tur/goztepe
+  category: men
+  names:
+    en: Göztepe
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/G%C3%B6ztepe_S.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

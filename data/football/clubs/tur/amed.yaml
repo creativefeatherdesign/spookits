@@ -1,0 +1,27 @@
+id: football/club/tur/amed
+country: football/country/tur
+names:
+  en: Amed
+short: Amed
+city: Diyarbakır
+colours:
+  primary: '#008000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#008000'
+  initials: AME
+teams:
+- id: football/team/tur/amed
+  category: men
+  names:
+    en: Amed
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Amed_S.F.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

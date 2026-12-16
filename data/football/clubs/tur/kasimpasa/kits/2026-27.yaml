@@ -1,0 +1,31 @@
+team: football/team/tur/kasimpasa
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kas%C4%B1mpa%C5%9Fa_S.K.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Shown as in the infobox (season not stated): white home
+    with a stripe template (not drawn), blue away with navy shorts and socks. The
+    German Wikipedia names blue and white as the club colours.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

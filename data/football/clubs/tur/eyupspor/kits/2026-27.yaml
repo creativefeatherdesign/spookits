@@ -1,0 +1,23 @@
+team: football/team/tur/eyupspor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FCF366'
+    shorts:
+      colour: '#FCF366'
+    socks:
+      colour: '#FCF366'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Ey%C3%BCpspor
+  note: Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Home shown as in the infobox (all yellow; season not stated);
+    the article names purple and yellow as the club colours. Away left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

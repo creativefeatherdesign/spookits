@@ -1,0 +1,27 @@
+id: football/club/tur/basaksehir
+country: football/country/tur
+names:
+  en: Başakşehir
+short: Başakşehir
+city: Istanbul
+colours:
+  primary: '#FF7B0D'
+  secondary: '#000060'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF7B0D'
+  initials: BAŞ
+teams:
+- id: football/team/tur/basaksehir
+  category: men
+  names:
+    en: Başakşehir
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

@@ -1,0 +1,24 @@
+team: football/team/tur/basaksehir
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF7B0D'
+    shorts:
+      colour: '#FF7B0D'
+    socks:
+      colour: '#FF7B0D'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.
+  note: Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Home shown in the orange named in the Wikipedia article
+    (orange and navy), with the orange shorts and socks of the 2025-26 infobox; shirt
+    layout not confirmed. Away left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

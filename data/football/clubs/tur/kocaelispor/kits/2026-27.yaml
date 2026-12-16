@@ -1,0 +1,41 @@
+team: football/team/tur/kocaelispor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#006000'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#006600'
+    socks:
+      colour: '#006600'
+  away:
+    shirt:
+      colour: '#F0F0F0'
+      collar: '#006000'
+    shorts:
+      colour: '#004400'
+    socks:
+      colour: '#004400'
+  third:
+    shirt:
+      colour: '#006078'
+      pattern: pinstripes
+      patternColour: '#004848'
+    shorts:
+      colour: '#007783'
+    socks:
+      colour: '#007783'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kocaelispor
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Measured
+    from the 2026-27 infobox pattern images: home green with jagged black stripes
+    (drawn straight), away white with green trim and a dotted graphic (not drawn),
+    third teal with darker stripes. Shorts and socks from the same infobox. Footy
+    Headlines gives no colours. Footy Headlines: https://www.footyheadlines.com/6710023332/kocaelispor-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

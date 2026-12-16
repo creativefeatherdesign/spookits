@@ -54,6 +54,6 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 - Required set (2026-27): Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Liga Portugal, Saudi Pro League, Champions League, Europa League and Conference League league phases (all done).
   European entries add only the clubs that play in them, not their whole domestic leagues. Team lists come from the Wikipedia league-phase articles.
 - All 55 UEFA men's national teams (done; England and Serbia predate the batch and still use their older infobox-only kits).
-- Other leagues by UEFA country ranking, one at a time: Eredivisie and Belgian Pro League 2026-27 done; next Süper Lig.
+- Other leagues by UEFA country ranking, one at a time: Eredivisie, Belgian Pro League and Süper Lig 2026-27 done; next by ranking (check the current UEFA coefficients).
 - Name: Sportikit (repo still `spookits`). Domain not yet registered or checked.
 - Undecided: licence for the free data (CC BY 4.0 vs ODbL); legal review before charging.

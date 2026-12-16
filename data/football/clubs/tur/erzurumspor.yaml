@@ -1,0 +1,27 @@
+id: football/club/tur/erzurumspor
+country: football/country/tur
+names:
+  en: Erzurumspor
+short: Erzurumspor
+city: Erzurum
+colours:
+  primary: '#0044FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0044FF'
+  initials: ERZ
+teams:
+- id: football/team/tur/erzurumspor
+  category: men
+  names:
+    en: Erzurumspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Erzurumspor_F.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

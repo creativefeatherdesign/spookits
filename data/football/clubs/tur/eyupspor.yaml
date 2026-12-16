@@ -1,0 +1,27 @@
+id: football/club/tur/eyupspor
+country: football/country/tur
+names:
+  en: Eyüpspor
+short: Eyüpspor
+city: Istanbul
+colours:
+  primary: '#6600D7'
+  secondary: '#FCF366'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#6600D7'
+  initials: EYÜ
+teams:
+- id: football/team/tur/eyupspor
+  category: men
+  names:
+    en: Eyüpspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Ey%C3%BCpspor
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

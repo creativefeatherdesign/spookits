@@ -1,0 +1,25 @@
+team: football/team/tur/corum
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0966610448/corum-fk-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home classic red and black vertical stripes with matching shorts and socks (Footy
+    Headlines; the shorts and socks colour is not named, drawn black as in the 2025-26
+    infobox). Away not described: left out. Footy Headlines: https://www.footyheadlines.com/0966610448/corum-fk-26-27-home-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

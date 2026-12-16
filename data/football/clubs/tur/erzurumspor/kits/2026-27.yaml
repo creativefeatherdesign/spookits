@@ -1,0 +1,23 @@
+team: football/team/tur/erzurumspor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Erzurumspor_F.K.
+  note: Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found. Home shown as in the older infobox (white shirt and shorts,
+    blue socks); the article names blue and white as the club colours. Away left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

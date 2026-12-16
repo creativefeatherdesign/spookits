@@ -1,0 +1,27 @@
+id: football/club/tur/gaziantep
+country: football/country/tur
+names:
+  en: Gaziantep
+short: Gaziantep
+city: Gaziantep
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: GAZ
+teams:
+- id: football/team/tur/gaziantep
+  category: men
+  names:
+    en: Gaziantep
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Gaziantep_F.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

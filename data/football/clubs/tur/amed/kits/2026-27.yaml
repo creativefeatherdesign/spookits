@@ -1,0 +1,34 @@
+team: football/team/tur/amed
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#008000'
+    shorts:
+      colour: '#008000'
+    socks:
+      colour: '#008000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#B01C25'
+    shorts:
+      colour: '#B01C25'
+    socks:
+      colour: '#B01C25'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Amed_S.F.K.
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. From the
+    2026-27 infobox base values: green home, black away and red third, each with matching
+    shorts and socks. Patterns and trim not drawn; no Footy Headlines article.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

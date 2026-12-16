@@ -1,0 +1,27 @@
+id: football/club/tur/alanyaspor
+country: football/country/tur
+names:
+  en: Alanyaspor
+short: Alanyaspor
+city: Alanya
+colours:
+  primary: '#E67019'
+  secondary: '#1F8633'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#E67019'
+  initials: ALA
+teams:
+- id: football/team/tur/alanyaspor
+  category: men
+  names:
+    en: Alanyaspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Alanyaspor
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

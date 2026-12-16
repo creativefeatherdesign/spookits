@@ -1,0 +1,31 @@
+id: football/season/tur-super-lig-2026-27
+competition: football/competition/tur/super-lig
+season: 2026-27
+start: '2026-08-14'
+end: '2027-05-23'
+teams:
+- football/team/tur/alanyaspor
+- football/team/tur/amed
+- football/team/tur/basaksehir
+- football/team/tur/besiktas
+- football/team/tur/corum
+- football/team/tur/erzurumspor
+- football/team/tur/eyupspor
+- football/team/tur/fenerbahce
+- football/team/tur/galatasaray
+- football/team/tur/gaziantep
+- football/team/tur/genclerbirligi
+- football/team/tur/goztepe
+- football/team/tur/kasimpasa
+- football/team/tur/kocaelispor
+- football/team/tur/konyaspor
+- football/team/tur/rizespor
+- football/team/tur/samsunspor
+- football/team/tur/trabzonspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Süper Lig Wikipedia article (stadiums
+    table). The official TFF list was not checked.

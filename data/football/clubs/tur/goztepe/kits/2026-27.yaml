@@ -1,0 +1,24 @@
+team: football/team/tur/goztepe
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0005'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://de.wikipedia.org/wiki/G%C3%B6ztepe_Izmir
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. The 2026-27
+    kit article gives no colours. Home shown as in the 2022-23 German Wikipedia infobox
+    (red shirt, black shorts and socks; pattern not drawn). Away left out. Footy Headlines:
+    https://www.footyheadlines.com/4296948462/goztepe-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

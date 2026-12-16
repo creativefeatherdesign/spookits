@@ -1,0 +1,10 @@
+id: football/competition/tur/super-lig
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/tur
+names:
+  en: Süper Lig
+  tr: Süper Lig
+short: Süper Lig

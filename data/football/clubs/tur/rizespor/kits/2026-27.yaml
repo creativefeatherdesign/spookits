@@ -1,0 +1,43 @@
+team: football/team/tur/rizespor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000D8'
+      pattern: band
+      patternColour: '#006000'
+    shorts:
+      colour: '#008000'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#0030D8'
+      pattern: hoops
+      patternColour: '#007800'
+    shorts:
+      colour: '#008000'
+    socks:
+      colour: '#008000'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: hoops
+      patternColour: '#0060A8'
+    shorts:
+      colour: '#008000'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/%C3%87aykur_Rizespor
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Measured
+    from the 2026-27 infobox pattern images: home blue with a broad green centre stripe
+    (green side panels not drawn), away blue and green zigzag waves and third white
+    with blue waves (both drawn as hoops). Shorts and socks from the same infobox.
+    Footy Headlines confirms Adidas templates in the traditional blue and green. Footy
+    Headlines: https://www.footyheadlines.com/3302598577/no-more-nike-caykur-rizespor-26-27-adidas-kits-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

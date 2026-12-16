@@ -1,0 +1,24 @@
+team: football/team/tur/alanyaspor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E67019'
+    shorts:
+      colour: '#1F8633'
+    socks:
+      colour: '#E67019'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Alanyaspor
+  note: Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit description found (no Footy Headlines article). Home shown in the traditional
+    orange and green named in the Wikipedia article, with green shorts and orange
+    socks from the 2024-26 infobox; shirt layout not confirmed. Away left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

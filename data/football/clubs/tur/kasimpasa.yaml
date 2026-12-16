@@ -1,0 +1,27 @@
+id: football/club/tur/kasimpasa
+country: football/country/tur
+names:
+  en: Kasımpaşa
+short: Kasımpaşa
+city: Istanbul
+colours:
+  primary: '#000066'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000066'
+  initials: KAS
+teams:
+- id: football/team/tur/kasimpasa
+  category: men
+  names:
+    en: Kasımpaşa
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kas%C4%B1mpa%C5%9Fa_S.K.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.

@@ -1,0 +1,28 @@
+team: football/team/tur/genclerbirligi
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#E30613'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6969905056/genclerbirligi-sk-26-27-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Footy Headlines lists four 2026-27 shirts without saying which is home: red and
+    black stripes, white with grey accents, black with a red star graphic, and solid
+    red. The striped shirt, in the traditional red and black named in the Wikipedia
+    article, is shown as home; shorts and socks drawn black as in the older infobox.
+    Others left out. Footy Headlines: https://www.footyheadlines.com/6969905056/genclerbirligi-sk-26-27-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - home-shorts-socks

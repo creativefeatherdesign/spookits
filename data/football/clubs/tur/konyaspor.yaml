@@ -1,0 +1,27 @@
+id: football/club/tur/konyaspor
+country: football/country/tur
+names:
+  en: Konyaspor
+short: Konyaspor
+city: Konya
+colours:
+  primary: '#008250'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#008250'
+  initials: KON
+teams:
+- id: football/team/tur/konyaspor
+  category: men
+  names:
+    en: Konyaspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Konyaspor
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Süper Lig Wikipedia article; club colours follow
+    the home kit as sourced. Badge initials are generic, built from the name.
