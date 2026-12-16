@@ -1,0 +1,28 @@
+id: football/club/dnk/midtjylland
+country: football/country/dnk
+names:
+  en: Midtjylland
+short: Midtjylland
+city: Herning
+colours:
+  primary: '#000000'
+  secondary: '#E2001A'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: MID
+teams:
+- id: football/team/dnk/midtjylland
+  category: men
+  names:
+    en: Midtjylland
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Midtjylland
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

@@ -1,0 +1,28 @@
+id: football/club/dnk/nordsjaelland
+country: football/country/dnk
+names:
+  en: Nordsjælland
+short: Nordsjælland
+city: Farum
+colours:
+  primary: '#FF0000'
+  secondary: '#FFDD00'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: NOR
+teams:
+- id: football/team/dnk/nordsjaelland
+  category: men
+  names:
+    en: Nordsjælland
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Nordsj%C3%A6lland
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

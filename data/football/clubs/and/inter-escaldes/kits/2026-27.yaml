@@ -1,0 +1,30 @@
+team: football/team/and/inter-escaldes
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0033FF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FD6A00'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Inter_Club_d%27Escaldes
+  note: 'No 2026-27 kit article found on Footy Headlines; colours from the Wikipedia
+    infobox, which shows maker templates of no stated season: home blue with black
+    shorts and socks, away orange with white shorts and socks.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

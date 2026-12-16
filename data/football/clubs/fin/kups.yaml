@@ -1,0 +1,28 @@
+id: football/club/fin/kups
+country: football/country/fin
+names:
+  en: KuPS
+short: KuPS
+city: Kuopio
+colours:
+  primary: '#FFDD00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFDD00'
+  initials: KPS
+teams:
+- id: football/team/fin/kups
+  category: men
+  names:
+    en: KuPS
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kuopion_Palloseura
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

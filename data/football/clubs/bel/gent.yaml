@@ -1,0 +1,28 @@
+id: football/club/bel/gent
+country: football/country/bel
+names:
+  en: Gent
+short: Gent
+city: Ghent
+colours:
+  primary: '#0023DD'
+  secondary: '#F5F3EA'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0023DD'
+  initials: GEN
+teams:
+- id: football/team/bel/gent
+  category: men
+  names:
+    en: Gent
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/KAA_Gent
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

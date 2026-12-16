@@ -1,0 +1,6 @@
+id: football/country/rou
+iso: ro
+names:
+  en: Romania
+continent: europe
+confederation: football/confederation/uefa

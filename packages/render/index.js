@@ -62,6 +62,7 @@ function pattern(kind, w, h, c, scale = 1, c2) {
     case 'sash': return c2
       ? `<polygon points="${w * 0.06},0 ${w * 0.2},0 ${w * 0.75},${h} ${w * 0.61},${h}" fill="${c}"/><polygon points="${w * 0.2},0 ${w * 0.34},0 ${w * 0.89},${h} ${w * 0.75},${h}" fill="${c2}"/>`
       : `<polygon points="${w * 0.1},0 ${w * 0.35},0 ${w * 0.9},${h} ${w * 0.65},${h}" fill="${c}"/>`;
+    case 'band': return `<rect x="${w * 0.36}" y="0" width="${w * 0.28}" height="${h}" fill="${c}"/>`;
     case 'chevron': return `<polygon points="0,${h * 0.2} ${w / 2},${h * 0.47} ${w},${h * 0.2} ${w},${h * 0.35} ${w / 2},${h * 0.62} 0,${h * 0.35}" fill="${c}"/>`;
     default: return '';
   }

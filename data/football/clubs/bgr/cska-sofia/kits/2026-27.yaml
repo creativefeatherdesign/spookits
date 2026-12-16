@@ -1,0 +1,27 @@
+team: football/team/bgr/cska-sofia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#DD0000'
+      trim: '#C9A227'
+    shorts:
+      colour: '#DD0000'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/8307383075/cska-sofia-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home predominantly red with gold-edged cuffs (the infobox base shows white sleeves,
+    which the article does not mention; drawn red). Shade, shorts and socks from the
+    2026-27 infobox. Away and third articles give no shirt colour: left out. Footy
+    Headlines: https://www.footyheadlines.com/8307383075/cska-sofia-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/8900955823/cska-sofia-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0253634844/cska-sofia-2026-27-third-kit-released.html
+    ; https://www.footyheadlines.com/9405593080/cska-sofia-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades

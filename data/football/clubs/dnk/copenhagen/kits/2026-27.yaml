@@ -1,0 +1,42 @@
+team: football/team/dnk/copenhagen
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0033A0'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0033A0'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#0033A0'
+    socks:
+      colour: '#0000AA'
+  third:
+    shirt:
+      colour: '#C8102E'
+      trim: '#FFFFFF'
+    shorts:
+      colour: '#8B0000'
+    socks:
+      colour: '#8B0000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/04/adidas-fc-copenhagen-26-27-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home predominantly white with blue details (tonal city design not drawn); white
+    shorts and socks from the 2026-27 infobox. Away deep royal blue with white logos;
+    socks from the infobox, shorts not stated (drawn blue). Third red with a multi-shaded
+    red geometric pattern (not drawn) and deep red shorts and socks. Footy Headlines:
+    https://www.footyheadlines.com/2026/04/adidas-fc-copenhagen-26-27-home-kit.html
+    ; https://www.footyheadlines.com/2026/05/copenhagen-26-27-away-kit.html ; https://www.footyheadlines.com/2026/05/copenhagen-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

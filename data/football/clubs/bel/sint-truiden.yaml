@@ -1,0 +1,28 @@
+id: football/club/bel/sint-truiden
+country: football/country/bel
+names:
+  en: Sint-Truiden
+short: Sint-Truiden
+city: Sint-Truiden
+colours:
+  primary: '#FFE500'
+  secondary: '#0033A0'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFE500'
+  initials: STV
+teams:
+- id: football/team/bel/sint-truiden
+  category: men
+  names:
+    en: Sint-Truiden
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sint-Truidense_VV
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

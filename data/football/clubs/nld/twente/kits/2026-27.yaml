@@ -1,0 +1,42 @@
+team: football/team/nld/twente
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+      trim: '#FF0000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: band
+      patternColour: '#D0021B'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1775492434/fc-twente-2026-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home classic red with a subtle thin vertical line pattern (not drawn); away black
+    and red (layout not described, drawn black with red trim); third white with a
+    two-tone red centre stripe. Shorts and socks from the 2026-27 infobox. A navy
+    tartan fourth kit also exists (not included). Footy Headlines: https://www.footyheadlines.com/1775492434/fc-twente-2026-27-home-kit-released.html
+    ; https://www.footyheadlines.com/9727586253/fc-twente-26-27-fourth-kit-released-iconic-tartan-returns.html
+    ; https://www.footyheadlines.com/4646962732/fc-twente-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/7421570423/fc-twente-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

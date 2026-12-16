@@ -1,0 +1,30 @@
+team: football/team/geo/iberia-1999
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Iberia_1999
+  note: 'No 2026-27 kit article found on Footy Headlines; colours from the Wikipedia
+    infobox, which shows 2025 Macron templates (not this season): home all white,
+    away all red.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

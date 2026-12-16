@@ -1,0 +1,28 @@
+id: football/club/swe/mjallby
+country: football/country/swe
+names:
+  en: Mjällby AIF
+short: Mjällby
+city: Hällevik
+colours:
+  primary: '#FFEE00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFEE00'
+  initials: MAI
+teams:
+- id: football/team/swe/mjallby
+  category: men
+  names:
+    en: Mjällby AIF
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Mj%C3%A4llby_AIF
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

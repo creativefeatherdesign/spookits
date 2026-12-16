@@ -1,0 +1,6 @@
+id: football/country/che
+iso: ch
+names:
+  en: Switzerland
+continent: europe
+confederation: football/confederation/uefa

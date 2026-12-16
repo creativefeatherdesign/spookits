@@ -1,0 +1,37 @@
+team: football/team/rou/universitatea-craiova
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#0044FF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0044FF'
+    shorts:
+      colour: '#0044FF'
+    socks:
+      colour: '#0044FF'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#0044FF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5728967870/universitatea-craiova-26-27-home-away-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white and blue stripes. Away and third are not described: blue away and black
+    third from the 2026-27 infobox. Shorts and socks from the infobox. Footy Headlines:
+    https://www.footyheadlines.com/5728967870/universitatea-craiova-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

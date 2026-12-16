@@ -1,0 +1,28 @@
+id: football/club/and/inter-escaldes
+country: football/country/and
+names:
+  en: Inter Club d'Escaldes
+short: Inter d'Escaldes
+city: Escaldes-Engordany
+colours:
+  primary: '#0033FF'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0033FF'
+  initials: IE
+teams:
+- id: football/team/and/inter-escaldes
+  category: men
+  names:
+    en: Inter Club d'Escaldes
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Inter_Club_d%27Escaldes
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

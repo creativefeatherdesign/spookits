@@ -1,0 +1,43 @@
+team: football/team/che/lugano
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      pattern: chevron
+      patternColour: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#000000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#D9C7A7'
+    shorts:
+      colour: '#D9C7A7'
+    socks:
+      colour: '#D9C7A7'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0470225757/fc-lugano-26-27-home-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black with a white "V" across the chest; away all white with black piping,
+    collar and cuffs and white shorts and socks; third beige-brown with a city map
+    graphic (not drawn). Home and third shorts and socks from the 2026-27 infobox.
+    Footy Headlines: https://www.footyheadlines.com/0470225757/fc-lugano-26-27-home-third-kits-released.html
+    ; https://www.footyheadlines.com/3591197350/lugano-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0470225757/fc-lugano-26-27-third-kits-released.html
+    ; https://www.footyheadlines.com/0390519241/fc-lugano-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/9030513146/fc-lugano-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

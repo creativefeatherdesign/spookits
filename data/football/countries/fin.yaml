@@ -1,0 +1,6 @@
+id: football/country/fin
+iso: fi
+names:
+  en: Finland
+continent: europe
+confederation: football/confederation/uefa

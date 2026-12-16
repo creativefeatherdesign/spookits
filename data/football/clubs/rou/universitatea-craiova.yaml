@@ -1,0 +1,29 @@
+id: football/club/rou/universitatea-craiova
+country: football/country/rou
+names:
+  en: Universitatea Craiova
+short: Universitatea Craiova
+city: Craiova
+colours:
+  primary: '#0044FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0044FF'
+  - '#FFFFFF'
+  initials: UC
+teams:
+- id: football/team/rou/universitatea-craiova
+  category: men
+  names:
+    en: Universitatea Craiova
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/CS_Universitatea_Craiova
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

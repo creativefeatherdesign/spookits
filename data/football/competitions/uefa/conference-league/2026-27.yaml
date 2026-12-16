@@ -1,0 +1,49 @@
+id: football/season/uefa-conference-league-2026-27
+competition: football/competition/uefa/conference-league
+season: 2026-27
+start: '2026-10-15'
+end: '2026-12-17'
+teams:
+- football/team/ita/atalanta
+- football/team/prt/braga
+- football/team/nld/ajax
+- football/team/deu/freiburg
+- football/team/mco/monaco
+- football/team/dnk/copenhagen
+- football/team/dnk/midtjylland
+- football/team/srb/crvena-zvezda
+- football/team/bel/gent
+- football/team/grc/panathinaikos
+- football/team/cyp/pafos
+- football/team/eng/brighton
+- football/team/che/lugano
+- football/team/esp/getafe
+- football/team/fin/kups
+- football/team/nld/twente
+- football/team/gib/lincoln-red-imps
+- football/team/bih/borac-banja-luka
+- football/team/bel/sint-truiden
+- football/team/nor/brann
+- football/team/sco/hearts
+- football/team/kaz/kairat
+- football/team/tur/trabzonspor
+- football/team/rou/universitatea-craiova
+- football/team/lva/riga
+- football/team/hrv/hajduk-split
+- football/team/cze/jablonec
+- football/team/dnk/nordsjaelland
+- football/team/dnk/agf
+- football/team/and/inter-escaldes
+- football/team/che/thun
+- football/team/bgr/cska-sofia
+- football/team/ltu/kauno-zalgiris
+- football/team/swe/mjallby
+- football/team/geo/iberia-1999
+- football/team/alb/egnatia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: The 36 league-phase teams and its dates (15 October to 17 December 2026) from
+    the Wikipedia league-phase article; knockout rounds not included.

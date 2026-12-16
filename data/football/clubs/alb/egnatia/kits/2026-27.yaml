@@ -1,0 +1,30 @@
+team: football/team/alb/egnatia
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#00792B'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/KF_Egnatia
+  note: 'No 2026-27 kit article found on Footy Headlines; colours from the Wikipedia
+    infobox, which shows maker templates of no stated season: home green with black
+    shorts and socks, away white.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

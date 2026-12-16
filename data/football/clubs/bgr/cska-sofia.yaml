@@ -1,0 +1,28 @@
+id: football/club/bgr/cska-sofia
+country: football/country/bgr
+names:
+  en: CSKA Sofia
+short: CSKA Sofia
+city: Sofia
+colours:
+  primary: '#DD0000'
+  secondary: '#C9A227'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#DD0000'
+  initials: CSK
+teams:
+- id: football/team/bgr/cska-sofia
+  category: men
+  names:
+    en: CSKA Sofia
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/PFC_CSKA_Sofia
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

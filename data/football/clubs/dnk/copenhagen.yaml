@@ -1,0 +1,28 @@
+id: football/club/dnk/copenhagen
+country: football/country/dnk
+names:
+  en: Copenhagen
+short: Copenhagen
+city: Copenhagen
+colours:
+  primary: '#0033A0'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0033A0'
+  initials: COP
+teams:
+- id: football/team/dnk/copenhagen
+  category: men
+  names:
+    en: Copenhagen
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/F.C._Copenhagen
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

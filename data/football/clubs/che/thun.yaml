@@ -1,0 +1,29 @@
+id: football/club/che/thun
+country: football/country/che
+names:
+  en: Thun
+short: Thun
+city: Thun
+colours:
+  primary: '#FF0000'
+  secondary: '#B0001E'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#FF0000'
+  - '#B0001E'
+  initials: THU
+teams:
+- id: football/team/che/thun
+  category: men
+  names:
+    en: Thun
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Thun
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

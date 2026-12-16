@@ -1,0 +1,32 @@
+team: football/team/swe/mjallby
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFEE00'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFEE00'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6733567023/mjallby-aif-26-27-europa-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The league plays a calendar-year season, so there is no 2026-27 kit as such. The
+    European kits worn in this competition: traditional yellow first kit and black
+    alternate (Footy Headlines). Shorts and socks not stated: home from the infobox
+    (2024 kit), away drawn black. The club article gives yellow and black as the club
+    colours. Footy Headlines: https://www.footyheadlines.com/6733567023/mjallby-aif-26-27-europa-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

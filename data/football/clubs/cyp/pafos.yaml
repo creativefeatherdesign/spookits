@@ -1,0 +1,28 @@
+id: football/club/cyp/pafos
+country: football/country/cyp
+names:
+  en: Pafos
+short: Pafos
+city: Paphos
+colours:
+  primary: '#0042FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0042FF'
+  initials: PAF
+teams:
+- id: football/team/cyp/pafos
+  category: men
+  names:
+    en: Pafos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Pafos_FC
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

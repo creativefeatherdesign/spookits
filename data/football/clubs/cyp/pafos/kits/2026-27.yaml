@@ -1,0 +1,41 @@
+team: football/team/cyp/pafos
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0042FF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0042FF'
+  away:
+    shirt:
+      colour: '#1E50A0'
+    shorts:
+      colour: '#1E50A0'
+    socks:
+      colour: '#1E50A0'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6437971308/pafos-fc-26-27-away-third-kits-revealed.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The 2026-27 home kit is not described: home drawn from the infobox, which shows
+    2024 Puma templates (blue shirt, white shorts, blue socks; the club colours are
+    blue, white and gold). Away blue with an ocean-inspired pattern and third white
+    with a subtle diagonal design (Footy Headlines); shade, shorts and socks not stated.
+    A black and pink special kit also exists (not included). Footy Headlines: https://www.footyheadlines.com/6437971308/pafos-fc-26-27-away-third-kits-revealed.html
+    ; https://www.footyheadlines.com/5651835184/gta-inspired-pafos-fc-26-27-special-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-kit
+  - home-shorts-socks

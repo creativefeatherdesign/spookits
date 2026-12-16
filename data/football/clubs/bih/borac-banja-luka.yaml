@@ -1,0 +1,29 @@
+id: football/club/bih/borac-banja-luka
+country: football/country/bih
+names:
+  en: Borac Banja Luka
+short: Borac Banja Luka
+city: Banja Luka
+colours:
+  primary: '#FF0000'
+  secondary: '#0000AA'
+badge:
+  shape: shield-a
+  pattern: halves
+  colours:
+  - '#FF0000'
+  - '#0000AA'
+  initials: BBL
+teams:
+- id: football/team/bih/borac-banja-luka
+  category: men
+  names:
+    en: Borac Banja Luka
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Borac_Banja_Luka
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

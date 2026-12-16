@@ -1,0 +1,33 @@
+team: football/team/hrv/hajduk-split
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#0000DD'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FF0000'
+      pattern: hoops
+      patternColour: '#000080'
+    shorts:
+      colour: '#000080'
+    socks:
+      colour: '#000080'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/9460449390/hajduk-split-26-27-home-kit-released-perfectly-integrates-tommy-sponsor.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home traditional white with red detailing on the left shoulder and blue on the
+    right (not drawn); blue shorts and white socks from the 2026-27 infobox. Away
+    broad red and navy hoops with off-white details, navy shorts and socks. Third
+    left out: the infobox shows 2025-26. Footy Headlines: https://www.footyheadlines.com/9460449390/hajduk-split-26-27-home-kit-released-perfectly-integrates-tommy-sponsor.html
+    ; https://www.footyheadlines.com/8266107518/hajduk-split-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

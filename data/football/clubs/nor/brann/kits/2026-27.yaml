@@ -1,0 +1,40 @@
+team: football/team/nor/brann
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+      trim: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Brann
+  note: 'The league plays a calendar-year season, so there is no 2026-27 kit as such.
+    The 2026 home and away kits are not described: colours from the Wikipedia infobox,
+    which shows 2025 templates (not this season): home red, away black. The 2026 third
+    kit is white with red vertical striping on the right chest (Footy Headlines; striping
+    not drawn, shorts and socks not stated). Footy Headlines: https://www.footyheadlines.com/5455423248/sk-brann-2026-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,29 @@
+id: football/club/tur/trabzonspor
+country: football/country/tur
+names:
+  en: Trabzonspor
+short: Trabzonspor
+city: Trabzon
+colours:
+  primary: '#5A1129'
+  secondary: '#74B7E6'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#5A1129'
+  - '#74B7E6'
+  initials: TRA
+teams:
+- id: football/team/tur/trabzonspor
+  category: men
+  names:
+    en: Trabzonspor
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Trabzonspor
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

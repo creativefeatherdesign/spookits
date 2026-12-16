@@ -1,0 +1,28 @@
+team: football/team/bih/borac-banja-luka
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      pattern: halves
+      patternColour: '#0000AA'
+    shorts:
+      colour: '#0000AA'
+    socks:
+      colour: '#FF0000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Borac_Banja_Luka
+  note: No 2026-27 kit article found on Footy Headlines; the 2026-27 infobox gives
+    only red socks. The club article says the home shirt has always been red and blue
+    (layout not stated; drawn as halves). Shorts not stated, drawn blue; the article
+    says the traditional socks are white. Away (traditionally all blue or all red)
+    left out.
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - home-shorts-socks
+  - season-details

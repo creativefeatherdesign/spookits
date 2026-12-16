@@ -1,0 +1,6 @@
+id: football/country/dnk
+iso: dk
+names:
+  en: Denmark
+continent: europe
+confederation: football/confederation/uefa

@@ -1,0 +1,6 @@
+id: football/country/geo
+iso: ge
+names:
+  en: Georgia
+continent: asia
+confederation: football/confederation/uefa

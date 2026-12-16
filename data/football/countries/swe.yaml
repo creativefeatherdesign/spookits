@@ -1,0 +1,6 @@
+id: football/country/swe
+iso: se
+names:
+  en: Sweden
+continent: europe
+confederation: football/confederation/uefa

@@ -1,0 +1,28 @@
+id: football/club/grc/panathinaikos
+country: football/country/grc
+names:
+  en: Panathinaikos
+short: Panathinaikos
+city: Athens
+colours:
+  primary: '#1B6A64'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#1B6A64'
+  initials: PAN
+teams:
+- id: football/team/grc/panathinaikos
+  category: men
+  names:
+    en: Panathinaikos
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Panathinaikos_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

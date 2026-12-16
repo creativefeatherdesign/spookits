@@ -1,0 +1,6 @@
+id: football/country/gib
+iso: gi
+names:
+  en: Gibraltar
+continent: europe
+confederation: football/confederation/uefa

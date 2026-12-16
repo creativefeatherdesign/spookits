@@ -1,0 +1,28 @@
+id: football/club/che/lugano
+country: football/country/che
+names:
+  en: Lugano
+short: Lugano
+city: Lugano
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: LUG
+teams:
+- id: football/team/che/lugano
+  category: men
+  names:
+    en: Lugano
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Lugano
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

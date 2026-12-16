@@ -1,0 +1,39 @@
+team: football/team/dnk/agf
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#191C51'
+    socks:
+      colour: '#191C51'
+  away:
+    shirt:
+      colour: '#191C51'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#191C51'
+  third:
+    shirt:
+      colour: '#E3D5B8'
+      pattern: pinstripes
+      patternColour: '#D6C6A5'
+      collar: '#191C51'
+    shorts:
+      colour: '#F3EBD9'
+    socks:
+      colour: '#191C51'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening
+  note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
+    measured), so shades are approximate. Home white with navy shorts and socks and
+    away navy with white shorts, from the 2026-27 infobox only (no home or away article
+    found). Third (the European kit, Footy Headlines): sand and cream with tonal pinstripes,
+    a navy polo collar, cream shorts and navy socks. Footy Headlines: https://www.footyheadlines.com/3601757303/classy-aarhus-26-27-third-european-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

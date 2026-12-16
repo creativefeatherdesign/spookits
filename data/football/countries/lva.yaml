@@ -1,0 +1,6 @@
+id: football/country/lva
+iso: lv
+names:
+  en: Latvia
+continent: europe
+confederation: football/confederation/uefa

@@ -1,0 +1,28 @@
+id: football/club/nor/brann
+country: football/country/nor
+names:
+  en: Brann
+short: Brann
+city: Bergen
+colours:
+  primary: '#FF0000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: BRA
+teams:
+- id: football/team/nor/brann
+  category: men
+  names:
+    en: Brann
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SK_Brann
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

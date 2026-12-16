@@ -1,0 +1,28 @@
+id: football/club/ltu/kauno-zalgiris
+country: football/country/ltu
+names:
+  en: Kauno Žalgiris
+short: Kauno Žalgiris
+city: Kaunas
+colours:
+  primary: '#00924F'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#00924F'
+  initials: KZ
+teams:
+- id: football/team/ltu/kauno-zalgiris
+  category: men
+  names:
+    en: Kauno Žalgiris
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FK_Kauno_%C5%BDalgiris
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

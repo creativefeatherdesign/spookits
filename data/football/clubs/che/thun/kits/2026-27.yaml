@@ -1,0 +1,35 @@
+team: football/team/che/thun
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      pattern: halves
+      patternColour: '#B0001E'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+      pattern: halves
+      patternColour: '#3A3A3A'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3256777066/fc-thun-26-27-conference-league-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The European kits worn in this competition: home vibrant red and darker crimson
+    halves with white details; away the same layout in black and charcoal. Shorts
+    and socks not stated (home red from the infobox, away drawn black). The domestic
+    kits are not described. Footy Headlines: https://www.footyheadlines.com/3256777066/fc-thun-26-27-conference-league-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

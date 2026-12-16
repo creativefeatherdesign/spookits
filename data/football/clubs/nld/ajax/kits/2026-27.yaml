@@ -1,0 +1,43 @@
+team: football/team/nld/ajax
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: band
+      patternColour: '#E2001A'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+      trim: '#E8A25E'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#CBDEEF'
+      trim: '#000055'
+    shorts:
+      colour: '#CBDEEF'
+    socks:
+      colour: '#CBDEEF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/04/exclusive-ajax-26-27-home-kit-leaked.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with a thick red vertical band down the centre, white sleeves, white
+    shorts and socks. Away black with "hazy orange" details and black shorts and socks
+    (from a pre-release article; the 2026-27 infobox also shows black). Third sky
+    blue with navy details and sky blue shorts and socks; shade from the infobox.
+    Footy Headlines: https://www.footyheadlines.com/2026/04/exclusive-ajax-26-27-home-kit-leaked.html
+    ; https://www.footyheadlines.com/2025/09/ajax-26-27-away-kit-info-leaked.html
+    ; https://www.footyheadlines.com/2025/11/ajax-26-27-third-kit.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,48 @@
+team: football/team/bel/sint-truiden
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFE500'
+      pattern: pinstripes
+      patternColour: '#0033A0'
+    shorts:
+      colour: '#0033A0'
+    socks:
+      colour: '#FFE500'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#000000'
+      sleeves: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#800020'
+      pattern: pinstripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#800020'
+    socks:
+      colour: '#800020'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/9044135110/sint-truidense-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home yellow with thin blue pinstripes, blue shorts and yellow socks. Away white
+    with thin black pinstripes and black raglan sleeves; shorts and socks not stated,
+    drawn black. Third: the European away shirt, burgundy with black pinstripes; shorts
+    and socks not stated. A teal special kit also exists (not included). Footy Headlines:
+    https://www.footyheadlines.com/9044135110/sint-truidense-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/4340837010/sint-truiden-26-27-special-kit-released.html
+    ; https://www.footyheadlines.com/7092056381/sint-truidense-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/9612506972/sint-truidense-vv-26-27-european-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

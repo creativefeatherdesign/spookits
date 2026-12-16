@@ -1,0 +1,28 @@
+id: football/club/gib/lincoln-red-imps
+country: football/country/gib
+names:
+  en: Lincoln Red Imps
+short: Lincoln Red Imps
+city: Gibraltar
+colours:
+  primary: '#FF0000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: LRI
+teams:
+- id: football/team/gib/lincoln-red-imps
+  category: men
+  names:
+    en: Lincoln Red Imps
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Lincoln_Red_Imps_F.C.
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

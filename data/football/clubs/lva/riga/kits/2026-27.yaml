@@ -1,0 +1,31 @@
+team: football/team/lva/riga
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#87CEEB'
+  away:
+    shirt:
+      colour: '#353935'
+    shorts:
+      colour: '#353935'
+    socks:
+      colour: '#353935'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Riga_FC
+  note: 'The league plays a calendar-year season, so there is no 2026-27 kit as such.
+    No 2026-27 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows 2024-25 templates (not this season): home white (with a light blue
+    stripe template, not drawn) and sky blue socks, away dark grey.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

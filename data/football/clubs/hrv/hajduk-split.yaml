@@ -1,0 +1,28 @@
+id: football/club/hrv/hajduk-split
+country: football/country/hrv
+names:
+  en: Hajduk Split
+short: Hajduk Split
+city: Split
+colours:
+  primary: '#0000DD'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000DD'
+  initials: HS
+teams:
+- id: football/team/hrv/hajduk-split
+  category: men
+  names:
+    en: Hajduk Split
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/HNK_Hajduk_Split
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

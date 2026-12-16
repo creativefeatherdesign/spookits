@@ -1,0 +1,28 @@
+id: football/club/dnk/agf
+country: football/country/dnk
+names:
+  en: AGF
+short: AGF
+city: Aarhus
+colours:
+  primary: '#191C51'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#191C51'
+  initials: AGF
+teams:
+- id: football/team/dnk/agf
+  category: men
+  names:
+    en: AGF
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.

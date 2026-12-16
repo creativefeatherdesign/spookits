@@ -1,0 +1,39 @@
+team: football/team/tur/trabzonspor
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#5A1129'
+      pattern: stripes
+      patternColour: '#74B7E6'
+    shorts:
+      colour: '#5A1129'
+    socks:
+      colour: '#5A1129'
+  away:
+    shirt:
+      colour: '#74B7E6'
+    shorts:
+      colour: '#74B7E6'
+    socks:
+      colour: '#74B7E6'
+  third:
+    shirt:
+      colour: '#6B0F1A'
+    shorts:
+      colour: '#6B0F1A'
+    socks:
+      colour: '#6B0F1A'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/9137970154/trabzonspor-26-27-home-away-third-fourth-kits-released-available-now.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home claret and blue in thick stripes; away solid blue; third maroon (a black
+    fourth kit also exists; the infobox shows it as the third). Shades, home and away
+    shorts and socks from the 2026-27 infobox; third shorts and socks not stated.
+    Footy Headlines: https://www.footyheadlines.com/9137970154/trabzonspor-26-27-home-away-third-fourth-kits-released-available-now.html
+    ; https://www.footyheadlines.com/7927437751/trabzonspor-26-27-kit-features-hidden-glow-in-the-dark-crest.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

@@ -1,0 +1,42 @@
+team: football/team/dnk/midtjylland
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+      trim: '#E2001A'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#B0B0B0'
+      trim: '#E2001A'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#8B638F'
+      collar: '#8B0000'
+    shorts:
+      colour: '#8B638F'
+    socks:
+      colour: '#8B638F'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0835525914/fc-midtjylland-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black with red lines forming three tracks (not drawn); away white with thin
+    grey stripes and red and black collar and sleeve details; third purple with a
+    deep red V-neck and cuffs and a white chest band (band not drawn). Shorts, socks
+    and the purple shade from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/0835525914/fc-midtjylland-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/6191115389/fc-midtjylland-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

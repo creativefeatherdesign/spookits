@@ -51,8 +51,7 @@ Free: current-season home/away shirts in 2D, 2D badges, flags, men's teams. Pro:
 - Figma overlays for shorts and socks (currently drawn in code in `shortsBody` / `socksBody`).
 - Close gaps listed in `VERIFICATION.md` (shorts/socks, Serbian 2026-27 shirt details, Železničar away, Liverpool home).
 - Third and goalkeeper kits (schema, renderer and build handle them; no data yet); women's kits.
-- Required set (2026-27): Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Liga Portugal, Saudi Pro League, Champions League league phase, Europa League league phase (done), then:
-  5. Conference League season: 29 new clubs, 13 new countries (ALB AND BIH DEN FIN GEO GIB KAZ LAT LTU ROM SUI SWE).
+- Required set (2026-27): Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Liga Portugal, Saudi Pro League, Champions League, Europa League and Conference League league phases (all done).
   European entries add only the clubs that play in them, not their whole domestic leagues. Team lists come from the Wikipedia league-phase articles.
 - Later: other leagues by UEFA country ranking; all 55 UEFA national teams as their own batch.
 - Name: Sportikit (repo still `spookits`). Domain not yet registered or checked.

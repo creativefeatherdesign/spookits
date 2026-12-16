@@ -1,0 +1,31 @@
+team: football/team/kaz/kairat
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFDD00'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Kairat
+  note: 'The league plays a calendar-year season, so there is no 2026-27 kit as such.
+    No 2026-27 kit article found on Footy Headlines; colours from the Wikipedia infobox,
+    which shows 2025 templates (not this season): home yellow with black shorts and
+    socks, away white.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

@@ -1,0 +1,32 @@
+team: football/team/dnk/nordsjaelland
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      trim: '#FFDD00'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+      trim: '#FFDD00'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5164329949/fc-nordsjaelland-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home red with yellow accents; away black with yellow graphic lines (not drawn)
+    and black shorts and socks. Home shorts and socks from the infobox, which shows
+    2025-26. Footy Headlines: https://www.footyheadlines.com/5164329949/fc-nordsjaelland-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/8399596458/fc-nordsjaelland-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades
+  - home-shorts-socks

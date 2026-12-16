@@ -1,0 +1,28 @@
+id: football/club/nld/twente
+country: football/country/nld
+names:
+  en: Twente
+short: Twente
+city: Enschede
+colours:
+  primary: '#FF0000'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: TWE
+teams:
+- id: football/team/nld/twente
+  category: men
+  names:
+    en: Twente
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Twente
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name from the 2026-27 Conference League league-phase article, city from the
+    club article. Club colours follow the home kit as sourced. Badge initials are
+    generic, built from the name.
