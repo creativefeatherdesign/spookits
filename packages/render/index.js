@@ -96,6 +96,8 @@ function shirtBody(spec, style, id) {
 // ---------- elegant tee (460x454 template; shirts only) ----------
 // Panels carry fill="{body|sleeve|collar|cuff}" placeholders; the pattern goes in at <!--PATTERN-->,
 // clipped to the body panels (and the sleeves unless they have their own colour).
+// tee silhouette spans x 100.5–358.3, y 67.6–389.1; crop so it fills the frame like the 3D shirt (424 of 454 tall)
+const ELEGANT_VIEW = '55 56 349 344';
 const ELEGANT_BOX = { x: 104, y: 70, w: 252, h: 320 };
 function elegantShirt(spec, id) {
   const inner = SHIRT_ELEGANT.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
@@ -160,7 +162,7 @@ export function renderKit(kit, opts = {}) {
   const id = opts.uid || uidNext();
   if (opts.style === 'elegant' && SHIRT_ELEGANT && kit.shirt) {  // shirt only, in the template's own frame
     const size = opts.size ? ` height="${opts.size}" width="${opts.size}"` : '';
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 454"${size} role="img" aria-label="${esc(opts.label || 'Kit')}">${elegantShirt(kit.shirt, id)}</svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${ELEGANT_VIEW}"${size} role="img" aria-label="${esc(opts.label || 'Kit')}">${elegantShirt(kit.shirt, id)}</svg>`;
   }
   const style = opts.style === '3d' ? '3d' : 'flat';
   let y = 0, body = '';
