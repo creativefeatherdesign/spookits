@@ -1,0 +1,31 @@
+id: football/season/pol-ekstraklasa-2026-27
+competition: football/competition/pol/ekstraklasa
+season: 2026-27
+start: '2026-07-24'
+end: '2027-05-22'
+teams:
+- football/team/pol/cracovia
+- football/team/pol/gks-katowice
+- football/team/pol/gornik-zabrze
+- football/team/pol/jagiellonia
+- football/team/pol/korona-kielce
+- football/team/pol/lech-poznan
+- football/team/pol/legia-warsaw
+- football/team/pol/motor-lublin
+- football/team/pol/piast-gliwice
+- football/team/pol/pogon-szczecin
+- football/team/pol/radomiak-radom
+- football/team/pol/rakow-czestochowa
+- football/team/pol/slask-wroclaw
+- football/team/pol/widzew-lodz
+- football/team/pol/wieczysta-krakow
+- football/team/pol/wisla-krakow
+- football/team/pol/wisla-plock
+- football/team/pol/zaglebie-lubin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Ekstraklasa
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Ekstraklasa Wikipedia article (stadiums
+    table). The official ekstraklasa.org list was not checked.

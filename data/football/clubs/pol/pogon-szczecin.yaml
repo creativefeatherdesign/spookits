@@ -1,0 +1,27 @@
+id: football/club/pol/pogon-szczecin
+country: football/country/pol
+names:
+  en: Pogoń Szczecin
+short: Pogoń Szczecin
+city: Szczecin
+colours:
+  primary: '#000423'
+  secondary: '#88001B'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000423'
+  initials: PS
+teams:
+- id: football/team/pol/pogon-szczecin
+  category: men
+  names:
+    en: Pogoń Szczecin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

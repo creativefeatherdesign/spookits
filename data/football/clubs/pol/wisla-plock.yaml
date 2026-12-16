@@ -1,0 +1,27 @@
+id: football/club/pol/wisla-plock
+country: football/country/pol
+names:
+  en: Wisła Płock
+short: Wisła Płock
+city: Płock
+colours:
+  primary: '#0000FF'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000FF'
+  initials: WP
+teams:
+- id: football/team/pol/wisla-plock
+  category: men
+  names:
+    en: Wisła Płock
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Wis%C5%82a_P%C5%82ock
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

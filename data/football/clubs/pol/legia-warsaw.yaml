@@ -1,0 +1,27 @@
+id: football/club/pol/legia-warsaw
+country: football/country/pol
+names:
+  en: Legia Warsaw
+short: Legia Warsaw
+city: Warsaw
+colours:
+  primary: '#00842C'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#00842C'
+  initials: LW
+teams:
+- id: football/team/pol/legia-warsaw
+  category: men
+  names:
+    en: Legia Warsaw
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Legia_Warsaw
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

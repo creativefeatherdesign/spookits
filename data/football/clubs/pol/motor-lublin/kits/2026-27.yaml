@@ -1,0 +1,30 @@
+team: football/team/pol/motor-lublin
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#F8CB50'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Motor_Lublin
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Footy
+    Headlines confirms a home kit in the club colours (not named) and a primarily
+    white away. Home shown as in the 2025-26 infobox (gold-yellow with white shorts
+    and socks); away shorts and socks not given, drawn white. Footy Headlines: https://www.footyheadlines.com/7988534906/no-more-hummel-macron-motor-lublin-26-27-home-away-kits-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-kit

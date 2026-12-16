@@ -1,0 +1,27 @@
+id: football/club/pol/slask-wroclaw
+country: football/country/pol
+names:
+  en: Śląsk Wrocław
+short: Śląsk Wrocław
+city: Wrocław
+colours:
+  primary: '#004A34'
+  secondary: '#003423'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#004A34'
+  initials: ŚW
+teams:
+- id: football/team/pol/slask-wroclaw
+  category: men
+  names:
+    en: Śląsk Wrocław
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/%C5%9Al%C4%85sk_Wroc%C5%82aw
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

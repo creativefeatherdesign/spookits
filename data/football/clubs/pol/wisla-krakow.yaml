@@ -1,0 +1,27 @@
+id: football/club/pol/wisla-krakow
+country: football/country/pol
+names:
+  en: Wisła Kraków
+short: Wisła Kraków
+city: Kraków
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: WK
+teams:
+- id: football/team/pol/wisla-krakow
+  category: men
+  names:
+    en: Wisła Kraków
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Wis%C5%82a_Krak%C3%B3w
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

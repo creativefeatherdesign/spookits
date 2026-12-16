@@ -1,0 +1,38 @@
+team: football/team/pol/slask-wroclaw
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#004A34'
+    shorts:
+      colour: '#003423'
+    socks:
+      colour: '#004A34'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#D8BA92'
+    shorts:
+      colour: '#003423'
+    socks:
+      colour: '#004A34'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/1264592259/stunning-slask-wroclaw-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home traditional green with gold accents and a split pattern (not drawn); away
+    white with gold logos and red and green details; third satin gold with dark green
+    cuffs (Footy Headlines). Home and third shorts and socks from the 2026-27 infobox;
+    away shorts and socks not given, drawn white. Footy Headlines: https://www.footyheadlines.com/1264592259/stunning-slask-wroclaw-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/1967428789/slask-wroclaw-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

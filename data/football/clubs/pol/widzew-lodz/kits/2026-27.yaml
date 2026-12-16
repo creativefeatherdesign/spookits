@@ -1,0 +1,35 @@
+team: football/team/pol/widzew-lodz
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Widzew_%C5%81%C3%B3d%C5%BA
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: all red home; white away with red shorts and socks;
+    all black third. No Footy Headlines article. Shirt pattern images not checked
+    (Wikimedia rate limit), so any graphic is not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

@@ -1,0 +1,29 @@
+team: football/team/pol/radomiak-radom
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#008020'
+    shorts:
+      colour: '#008020'
+    socks:
+      colour: '#008020'
+  third:
+    shirt:
+      colour: '#6E00AA'
+    shorts:
+      colour: '#6E00AA'
+    socks:
+      colour: '#6E00AA'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Radomiak_Radom
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: all green home; purple third (confirmed by Footy Headlines).
+    The infobox shows no away kit. Shirt pattern images not checked (Wikimedia rate
+    limit), so any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/3172631599/radomiak-radom-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades

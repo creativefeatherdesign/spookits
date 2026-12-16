@@ -1,0 +1,37 @@
+team: football/team/pol/pogon-szczecin
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000423'
+    shorts:
+      colour: '#88001B'
+    socks:
+      colour: '#88001B'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#004F4D'
+    shorts:
+      colour: '#004F4D'
+    socks:
+      colour: '#004F4D'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: navy with burgundy shorts and socks; all white away
+    ("Royal Baltic"); emerald green third ("Vert Émeraude", confirmed by Footy Headlines).
+    Shirt pattern images not checked (Wikimedia rate limit), so any graphic is not
+    drawn. Footy Headlines: https://www.footyheadlines.com/2255626222/pogon-szczecin-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3902627956/pogon-szczecin-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

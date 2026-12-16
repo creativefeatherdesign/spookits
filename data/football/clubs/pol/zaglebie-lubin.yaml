@@ -1,0 +1,27 @@
+id: football/club/pol/zaglebie-lubin
+country: football/country/pol
+names:
+  en: Zagłębie Lubin
+short: Zagłębie Lubin
+city: Lubin
+colours:
+  primary: '#FF6600'
+  secondary: '#B0B0B0'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF6600'
+  initials: ZL
+teams:
+- id: football/team/pol/zaglebie-lubin
+  category: men
+  names:
+    en: Zagłębie Lubin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Zag%C5%82%C4%99bie_Lubin
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

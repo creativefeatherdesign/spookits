@@ -1,0 +1,27 @@
+id: football/club/pol/gks-katowice
+country: football/country/pol
+names:
+  en: GKS Katowice
+short: GKS Katowice
+city: Katowice
+colours:
+  primary: '#FFEE00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFEE00'
+  initials: GK
+teams:
+- id: football/team/pol/gks-katowice
+  category: men
+  names:
+    en: GKS Katowice
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/GKS_Katowice
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

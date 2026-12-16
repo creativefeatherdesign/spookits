@@ -1,0 +1,32 @@
+team: football/team/pol/gornik-zabrze
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/G%C3%B3rnik_Zabrze
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: all white home, all black away. Footy Headlines confirms
+    both kits (away black and high-vis red; the red is not drawn) but gives no home
+    colours. The Barbórka shirt is a one-match special: left out. Shirt pattern images
+    not checked (Wikimedia rate limit), so any graphic is not drawn. Footy Headlines:
+    https://www.footyheadlines.com/3167572404/gornik-zabrze-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/6935270723/gornik-zabrze-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/1583536015/gornik-zabrze-26-27-barborka-special-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

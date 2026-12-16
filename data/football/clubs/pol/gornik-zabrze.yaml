@@ -1,0 +1,27 @@
+id: football/club/pol/gornik-zabrze
+country: football/country/pol
+names:
+  en: Górnik Zabrze
+short: Górnik Zabrze
+city: Zabrze
+colours:
+  primary: '#000000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: GZ
+teams:
+- id: football/team/pol/gornik-zabrze
+  category: men
+  names:
+    en: Górnik Zabrze
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/G%C3%B3rnik_Zabrze
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

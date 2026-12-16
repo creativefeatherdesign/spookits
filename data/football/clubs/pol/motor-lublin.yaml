@@ -1,0 +1,27 @@
+id: football/club/pol/motor-lublin
+country: football/country/pol
+names:
+  en: Motor Lublin
+short: Motor Lublin
+city: Lublin
+colours:
+  primary: '#F8CB50'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#F8CB50'
+  initials: ML
+teams:
+- id: football/team/pol/motor-lublin
+  category: men
+  names:
+    en: Motor Lublin
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Motor_Lublin
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

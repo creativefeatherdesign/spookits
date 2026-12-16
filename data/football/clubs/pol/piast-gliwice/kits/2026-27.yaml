@@ -1,0 +1,27 @@
+team: football/team/pol/piast-gliwice
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Piast_Gliwice
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: blue with red shorts and socks; all black away. Shirt
+    pattern images not checked (Wikimedia rate limit), so any graphic is not drawn.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

@@ -1,0 +1,27 @@
+id: football/club/pol/korona-kielce
+country: football/country/pol
+names:
+  en: Korona Kielce
+short: Korona Kielce
+city: Kielce
+colours:
+  primary: '#FFEE00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFEE00'
+  initials: KK
+teams:
+- id: football/team/pol/korona-kielce
+  category: men
+  names:
+    en: Korona Kielce
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Korona_Kielce
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

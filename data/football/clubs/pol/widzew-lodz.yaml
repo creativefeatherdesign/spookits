@@ -1,0 +1,27 @@
+id: football/club/pol/widzew-lodz
+country: football/country/pol
+names:
+  en: Widzew Łódź
+short: Widzew Łódź
+city: Łódź
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: WŁ
+teams:
+- id: football/team/pol/widzew-lodz
+  category: men
+  names:
+    en: Widzew Łódź
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Widzew_%C5%81%C3%B3d%C5%BA
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

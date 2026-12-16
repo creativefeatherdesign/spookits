@@ -1,0 +1,42 @@
+team: football/team/pol/wisla-krakow
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#0047AB'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#0047AB'
+    socks:
+      colour: '#0047AB'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/4220343253/wisla-krakow-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home red with white details, a subtle diagonal sash of 1906 text (not drawn),
+    white shorts and red socks; away white with a tonal star pattern and gold trim
+    (not drawn); third blue ("Niebieska, Wiślacka") with a white polo collar (Footy
+    Headlines). Away shorts and socks from the 2026-27 infobox; third shorts and socks
+    not given, drawn blue. The 120th anniversary shirt is a special: left out. Footy
+    Headlines: https://www.footyheadlines.com/4220343253/wisla-krakow-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/2198648424/wisla-krakow-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/5701528533/wisla-krakow-26-27-third-kit-released.html
+    ; https://www.footyheadlines.com/9498603439/wisla-krakow-26-27-120th-anniversary-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - exact-shades

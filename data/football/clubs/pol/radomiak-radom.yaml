@@ -1,0 +1,27 @@
+id: football/club/pol/radomiak-radom
+country: football/country/pol
+names:
+  en: Radomiak Radom
+short: Radomiak Radom
+city: Radom
+colours:
+  primary: '#008020'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#008020'
+  initials: RR
+teams:
+- id: football/team/pol/radomiak-radom
+  category: men
+  names:
+    en: Radomiak Radom
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Radomiak_Radom
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Ekstraklasa Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

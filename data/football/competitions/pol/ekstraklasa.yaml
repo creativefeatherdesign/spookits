@@ -1,0 +1,9 @@
+id: football/competition/pol/ekstraklasa
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/pol
+names:
+  en: Ekstraklasa
+short: Ekstraklasa

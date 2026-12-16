@@ -1,0 +1,31 @@
+team: football/team/pol/korona-kielce
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFEE00'
+    shorts:
+      colour: '#FFEE00'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Korona_Kielce
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    kit colours found (Footy Headlines covers the away kit but names no colours).
+    Shown as in the 2025-26 infobox: yellow with yellow shorts and red socks; black
+    away.'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details
