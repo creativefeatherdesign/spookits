@@ -1,0 +1,35 @@
+team: football/team/nld/fortuna-sittard
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#008000'
+    socks:
+      colour: '#FFFF00'
+  away:
+    shirt:
+      colour: '#7A1F2B'
+      collar: '#FFFFFF'
+    shorts:
+      colour: '#7A1F2B'
+    socks:
+      colour: '#7A1F2B'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/4661327156/fortuna-sittard-26-27-away-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    No 2026-27 home description found (no Footy Headlines article; the English infobox
+    is empty). Home shown in club colours from the German Wikipedia infobox (yellow
+    shirt and socks, green shorts; season not stated: https://de.wikipedia.org/wiki/Fortuna_Sittard).
+    Away maroon with a subtle pattern and white collar and cuffs (Footy Headlines);
+    shorts and socks not stated, matched to the shirt. Cup and Oktoberfest specials
+    left out. Footy Headlines: https://www.footyheadlines.com/4661327156/fortuna-sittard-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-kit
+  - season-details

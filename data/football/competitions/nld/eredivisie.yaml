@@ -1,0 +1,10 @@
+id: football/competition/nld/eredivisie
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/nld
+names:
+  en: Eredivisie
+  nl: Eredivisie
+short: Eredivisie

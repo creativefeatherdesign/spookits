@@ -1,0 +1,27 @@
+id: football/club/nld/fortuna-sittard
+country: football/country/nld
+names:
+  en: Fortuna Sittard
+short: Fortuna Sittard
+city: Sittard
+colours:
+  primary: '#FFFF00'
+  secondary: '#008000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: FS
+teams:
+- id: football/team/nld/fortuna-sittard
+  category: men
+  names:
+    en: Fortuna Sittard
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Fortuna_Sittard
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

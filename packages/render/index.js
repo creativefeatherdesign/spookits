@@ -44,7 +44,8 @@ function pattern(kind, w, h, c, scale = 1, c2) {
     }
     case 'stripes': {
       const bw = 36 * s, step = 72 * s; let out = '';
-      for (let x = w / 2 - bw / 2 - step * Math.ceil(w / step); x < w; x += step) out += `<rect x="${x}" y="0" width="${bw}" height="${h}" fill="${c}"/>`;
+      // With a second colour the stripes alternate c, c2 (tricolour stripes such as red-white-blue).
+      for (let x = w / 2 - bw / 2 - step * Math.ceil(w / step), i = 0; x < w; x += step, i++) out += `<rect x="${x}" y="0" width="${bw}" height="${h}" fill="${c2 && i % 2 ? c2 : c}"/>`;
       return out;
     }
     case 'pinstripes': {

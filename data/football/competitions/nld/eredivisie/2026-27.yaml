@@ -1,0 +1,31 @@
+id: football/season/nld-eredivisie-2026-27
+competition: football/competition/nld/eredivisie
+season: 2026-27
+start: '2026-08-07'
+end: '2027-05-23'
+teams:
+- football/team/nld/ado-den-haag
+- football/team/nld/ajax
+- football/team/nld/az
+- football/team/nld/cambuur
+- football/team/nld/excelsior
+- football/team/nld/feyenoord
+- football/team/nld/fortuna-sittard
+- football/team/nld/go-ahead-eagles
+- football/team/nld/groningen
+- football/team/nld/heerenveen
+- football/team/nld/nec
+- football/team/nld/pec-zwolle
+- football/team/nld/psv
+- football/team/nld/sparta-rotterdam
+- football/team/nld/telstar
+- football/team/nld/twente
+- football/team/nld/utrecht
+- football/team/nld/willem-ii
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Eredivisie
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: 18 clubs and dates from the 2026-27 Eredivisie Wikipedia article (stadiums
+    table). The official eredivisie.nl list was not checked.

@@ -1,0 +1,33 @@
+team: football/team/nld/excelsior
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#E8DCB5'
+      collar: '#000000'
+    shorts:
+      colour: '#E8DCB5'
+    socks:
+      colour: '#E8DCB5'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/7343558180/excelsior-rotterdam-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home in the traditional black and red (Footy Headlines gives no layout); drawn
+    from the 2023-24 infobox: black shirt, red shorts and socks. Away champagne with
+    a subtle star pattern (not drawn) and black and red collar and cuffs; shorts and
+    socks not stated, matched to the shirt. Footy Headlines: https://www.footyheadlines.com/7343558180/excelsior-rotterdam-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/3352811398/excelsior-rotterdam-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-kit

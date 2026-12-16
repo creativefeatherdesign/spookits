@@ -1,0 +1,27 @@
+id: football/club/nld/go-ahead-eagles
+country: football/country/nld
+names:
+  en: Go Ahead Eagles
+short: Go Ahead Eagles
+city: Deventer
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: GAE
+teams:
+- id: football/team/nld/go-ahead-eagles
+  category: men
+  names:
+    en: Go Ahead Eagles
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Go_Ahead_Eagles
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

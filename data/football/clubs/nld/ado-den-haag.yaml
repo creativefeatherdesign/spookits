@@ -1,0 +1,27 @@
+id: football/club/nld/ado-den-haag
+country: football/country/nld
+names:
+  en: ADO Den Haag
+short: ADO Den Haag
+city: The Hague
+colours:
+  primary: '#FFFF00'
+  secondary: '#FFDD00'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFFF00'
+  initials: ADH
+teams:
+- id: football/team/nld/ado-den-haag
+  category: men
+  names:
+    en: ADO Den Haag
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/ADO_Den_Haag
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

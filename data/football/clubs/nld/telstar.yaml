@@ -1,0 +1,27 @@
+id: football/club/nld/telstar
+country: football/country/nld
+names:
+  en: Telstar
+short: Telstar
+city: Velsen
+colours:
+  primary: '#1B2A4A'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#1B2A4A'
+  initials: TEL
+teams:
+- id: football/team/nld/telstar
+  category: men
+  names:
+    en: Telstar
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Telstar
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

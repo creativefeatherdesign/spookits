@@ -1,0 +1,28 @@
+id: football/club/nld/willem-ii
+country: football/country/nld
+names:
+  en: Willem II
+short: Willem II
+city: Tilburg
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: WI
+teams:
+- id: football/team/nld/willem-ii
+  category: men
+  names:
+    en: Willem II
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Willem_II_%28football_club%29
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

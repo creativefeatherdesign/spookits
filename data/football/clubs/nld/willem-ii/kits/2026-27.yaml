@@ -1,0 +1,44 @@
+team: football/team/nld/willem-ii
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#E30613'
+      patternColour2: '#003DA5'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#C8102E'
+      collar: '#C9A227'
+    shorts:
+      colour: '#C8102E'
+    socks:
+      colour: '#C8102E'
+  third:
+    shirt:
+      colour: '#4A5058'
+    shorts:
+      colour: '#4A5058'
+    socks:
+      colour: '#4A5058'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/3461722858/meyba-willem-ii-26-27-130th-anniversary-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home the classic red, white and blue vertical stripes without a front sponsor
+    (Footy Headlines); stripe order not confirmed; white shorts and socks from the
+    2026-27 infobox. Away red with gold accents and a jacquard crest pattern (not
+    drawn). Third dark steel with a red, white and blue collar and cuffs. Away and
+    third shorts and socks not stated, matched to the shirt. Footy Headlines: https://www.footyheadlines.com/3461722858/meyba-willem-ii-26-27-130th-anniversary-home-kit-released.html
+    ; https://www.footyheadlines.com/0414057519/willem-ii-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/0368777506/willem-ii-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades

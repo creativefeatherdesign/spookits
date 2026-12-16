@@ -1,0 +1,27 @@
+id: football/club/nld/cambuur
+country: football/country/nld
+names:
+  en: Cambuur
+short: Cambuur
+city: Leeuwarden
+colours:
+  primary: '#FFEE00'
+  secondary: '#0000FF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFEE00'
+  initials: CAM
+teams:
+- id: football/team/nld/cambuur
+  category: men
+  names:
+    en: Cambuur
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Cambuur
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

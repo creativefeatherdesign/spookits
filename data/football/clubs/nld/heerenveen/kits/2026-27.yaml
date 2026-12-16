@@ -1,0 +1,34 @@
+team: football/team/nld/heerenveen
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#0055A4'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#8B1527'
+    shorts:
+      colour: '#FAE8C6'
+    socks:
+      colour: '#FAE8C6'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Heerenveen
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. Home blue and white vertical stripes
+    with red Frisian water-lily leaves (not drawn) on the white stripes (Footy Headlines);
+    white shorts from the 2026-27 infobox, socks not confirmed (drawn white). Away
+    from the 2026-27 infobox: burgundy shirt, cream shorts and socks; Footy Headlines
+    gives no colours. Footy Headlines: https://www.footyheadlines.com/6402562994/heerenveen-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0892400759/heerenveen-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-shorts-socks

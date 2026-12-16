@@ -1,0 +1,26 @@
+team: football/team/nld/telstar
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#D0D0D0'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5200807392/sc-telstar-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home white with vertical pinstripes, navy logos and grey details, white shorts
+    and socks (Footy Headlines; pinstripes drawn light grey). Away (water theme) left
+    out: no colours stated. The burgundy 63rd-anniversary special left out. Footy
+    Headlines: https://www.footyheadlines.com/5200807392/sc-telstar-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/6487479554/telstar-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades

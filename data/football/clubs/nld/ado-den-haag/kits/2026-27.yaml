@@ -1,0 +1,34 @@
+team: football/team/nld/ado-den-haag
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFF00'
+    shorts:
+      colour: '#FFDD00'
+    socks:
+      colour: '#FFDD00'
+  away:
+    shirt:
+      colour: '#000000'
+      pattern: pinstripes
+      patternColour: '#C9A227'
+      collar: '#C9A227'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/ADO_Den_Haag
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. Home in the traditional yellow and green
+    with matching shorts and socks (Footy Headlines); base colours from the 2026-27
+    infobox, green details not drawn. Away black with fine gold pinstripes, gold collar
+    and cuffs with red and green trim, black shorts and socks (Footy Headlines). Third
+    left out: the infobox still shows 2025-26. Footy Headlines: https://www.footyheadlines.com/4564716364/ado-den-haag-2026-27-home-kit-released.html
+    ; https://www.footyheadlines.com/0641546371/gucci-colors-ado-den-haag-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

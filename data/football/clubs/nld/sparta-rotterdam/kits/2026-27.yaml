@@ -1,0 +1,41 @@
+team: football/team/nld/sparta-rotterdam
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: stripes
+      patternColour: '#E30613'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0F2A1E'
+    shorts:
+      colour: '#0F2A1E'
+    socks:
+      colour: '#0F2A1E'
+  third:
+    shirt:
+      colour: '#D8C8A8'
+    shorts:
+      colour: '#D8C8A8'
+    socks:
+      colour: '#D8C8A8'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/9583392991/sparta-rotterdam-26-27-home-away-third-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home traditional red and white stripes; away very dark green with a black pattern
+    and off-white and red details; third beige with black and red details (Footy Headlines).
+    Home shorts and socks from the 2020-21 infobox; away and third shorts and socks
+    not stated, matched to the shirt. Special editions left out. Footy Headlines:
+    https://www.footyheadlines.com/9583392991/sparta-rotterdam-26-27-home-away-third-kits-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-shorts-socks
+  - exact-shades
+  - home-shorts-socks

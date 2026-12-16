@@ -1,0 +1,27 @@
+id: football/club/nld/excelsior
+country: football/country/nld
+names:
+  en: Excelsior
+short: Excelsior
+city: Rotterdam
+colours:
+  primary: '#000000'
+  secondary: '#FF0000'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000000'
+  initials: EXC
+teams:
+- id: football/team/nld/excelsior
+  category: men
+  names:
+    en: Excelsior
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Excelsior_Rotterdam
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

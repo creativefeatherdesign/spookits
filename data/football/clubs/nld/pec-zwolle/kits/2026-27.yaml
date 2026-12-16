@@ -1,0 +1,34 @@
+team: football/team/nld/pec-zwolle
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#104040'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#104040'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/PEC_Zwolle
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. The 2026-27 home article gives no colours
+    and the infobox still shows 2025-26; home shown in that older kit (blue body,
+    white sleeves, white shorts and socks; its pattern not drawn). Away dark green
+    with crown motifs and white logos (Footy Headlines), white shorts and green socks
+    from the 2026-27 infobox. Footy Headlines: https://www.footyheadlines.com/1261522369/zwolle-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/9980595419/zwolle-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - home-kit
+  - season-details

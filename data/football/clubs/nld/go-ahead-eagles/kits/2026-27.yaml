@@ -1,0 +1,36 @@
+team: football/team/nld/go-ahead-eagles
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#F4F1E6'
+      pattern: pinstripes
+      patternColour: '#1F4D2B'
+    shorts:
+      colour: '#F4F1E6'
+    socks:
+      colour: '#F4F1E6'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5474676631/go-ahead-eagles-26-27-home-away-kits-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    The 2026-27 home and away article gives no colours, and the infobox still shows
+    2025-26. Home shown in the base colours of that older infobox (red shirt, white
+    shorts, black socks; its pattern not drawn). Away left out. Third off-white with
+    fine forest green pinstripes and a cog ship illustration (not drawn), off-white
+    shorts (Footy Headlines; socks drawn off-white). Footy Headlines: https://www.footyheadlines.com/5474676631/go-ahead-eagles-26-27-home-away-kits-released.html
+    ; https://www.footyheadlines.com/1747341011/go-ahead-eagles-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

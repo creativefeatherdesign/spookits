@@ -1,0 +1,33 @@
+team: football/team/nld/cambuur
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFEE00'
+      sleeves: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFEE00'
+  away:
+    shirt:
+      colour: '#888888'
+      sleeves: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#888888'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Cambuur
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. Home yellow body with royal blue sleeves
+    (Footy Headlines); blue shorts and yellow socks from the 2026-27 infobox. Away
+    street-art graffiti design in anthracite, black and yellow (graffiti not drawn);
+    grey body, black sleeves and shorts from the 2026-27 infobox. Footy Headlines:
+    https://www.footyheadlines.com/1152165630/sc-cambuur-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/6285244041/sc-cambuur-26-27-away-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades

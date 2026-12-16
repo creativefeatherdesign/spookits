@@ -1,0 +1,28 @@
+id: football/club/nld/sparta-rotterdam
+country: football/country/nld
+names:
+  en: Sparta Rotterdam
+short: Sparta Rotterdam
+city: Rotterdam
+colours:
+  primary: '#E30613'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#E30613'
+  - '#FFFFFF'
+  initials: SR
+teams:
+- id: football/team/nld/sparta-rotterdam
+  category: men
+  names:
+    en: Sparta Rotterdam
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sparta_Rotterdam
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

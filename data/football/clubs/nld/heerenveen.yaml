@@ -1,0 +1,28 @@
+id: football/club/nld/heerenveen
+country: football/country/nld
+names:
+  en: Heerenveen
+short: Heerenveen
+city: Heerenveen
+colours:
+  primary: '#0055A4'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#0055A4'
+  - '#FFFFFF'
+  initials: HEE
+teams:
+- id: football/team/nld/heerenveen
+  category: men
+  names:
+    en: Heerenveen
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/SC_Heerenveen
+  checked: '2026-12-16'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Eredivisie Wikipedia article; club colours
+    follow the home kit as sourced. Badge initials are generic, built from the name.

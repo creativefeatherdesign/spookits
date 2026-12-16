@@ -1,0 +1,40 @@
+team: football/team/nld/utrecht
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#ED1A2F'
+    shorts:
+      colour: '#ED1A2F'
+    socks:
+      colour: '#ED1A2F'
+  away:
+    shirt:
+      colour: '#313C2C'
+    shorts:
+      colour: '#313C2C'
+    socks:
+      colour: '#313C2C'
+  third:
+    shirt:
+      colour: '#FFFFFF'
+      collar: '#0047AB'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/FC_Utrecht
+  note: 'Colours from the 2026-27 Wikipedia kit infobox base values (pattern images
+    not measured), so shades are approximate. Home red and away dark olive with subtle
+    tiger stripes (not drawn), shorts and socks matching, from the 2026-27 infobox
+    (Footy Headlines gives no colours for either). Third white with royal blue and
+    orange accents, white shorts and socks (Footy Headlines; the infobox base is blue,
+    the text was followed). Footy Headlines: https://www.footyheadlines.com/3255561661/fc-utrecht-2026-27-home-kit-revealed.html
+    ; https://www.footyheadlines.com/1370752511/fc-utrecht-26-27-away-kit-released.html
+    ; https://www.footyheadlines.com/5153772055/fc-utrecht-26-27-third-kit-released.html'
+  checked: '2026-12-16'
+  basis: wikipedia
+  gaps:
+  - exact-shades
