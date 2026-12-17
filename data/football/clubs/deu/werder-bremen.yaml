@@ -9,9 +9,10 @@ colours:
   secondary: '#FFFFFF'
 badge:
   shape: shield-a
-  pattern: solid
+  pattern: stripes
   colours:
   - '#009A59'
+  - '#FFFFFF'
   initials: WB
 teams:
 - id: football/team/deu/werder-bremen

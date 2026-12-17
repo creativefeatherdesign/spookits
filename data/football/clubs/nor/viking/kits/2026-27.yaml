@@ -20,10 +20,9 @@ source:
   url: https://en.wikipedia.org/wiki/Viking_FK
   note: 'Colours from the Wikipedia kit infobox (base hex values; pattern images not
     measured), so shades are approximate. Home dark navy with white shorts; away white
-    with navy shorts. Infobox only: no kit article found. Norway plays a calendar-year
-    season.'
+    with navy shorts. Infobox only (its kit patterns are now named for this season,
+    rechecked 2026-12-17): no kit article found. Norway plays a calendar-year season.'
   checked: '2026-12-16'
   basis: wikipedia
   gaps:
   - exact-shades
-  - season-details

@@ -9,9 +9,10 @@ colours:
   secondary: '#FFFFFF'
 badge:
   shape: shield-a
-  pattern: solid
+  pattern: stripes
   colours:
   - '#000000'
+  - '#FFFFFF'
   initials: HK
 teams:
 - id: football/team/cze/hradec-kralove

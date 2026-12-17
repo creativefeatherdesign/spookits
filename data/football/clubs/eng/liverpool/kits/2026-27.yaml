@@ -3,14 +3,12 @@ season: 2026-27
 kits:
   home:
     shirt:
-      colour: '#C8102E'
-      pattern: pinstripes
-      patternColour: '#A50E26'
+      colour: '#8F1E32'
       collar: '#FFFFFF'
     shorts:
-      colour: '#C8102E'
+      colour: '#8F1E32'
     socks:
-      colour: '#C8102E'
+      colour: '#8F1E32'
   away:
     shirt:
       colour: '#FFFFFF'
@@ -22,11 +20,12 @@ kits:
 source:
   verified: true
   url: https://www.liverpoolfc.com/news/photos-closer-look-liverpools-new-adidas-away-kit
-  note: Away kit confirmed by the club (white, red shorts, white socks). Home shirt colours were not stated in the sources read; red with a candy-stripe
-    is assumed from the club's tradition.
-  checked: '2026-12-03'
+  note: 'Away kit confirmed by the club (white, red shorts, white socks). Home "Active
+    Maroon", a darker take on the traditional red, with white details and a geometric
+    pattern inspired by the 1989-91 shirt (not drawn); maroon shorts and socks (Footy
+    Headlines: https://www.footyheadlines.com/2025/09/liverpool-26-27-home-kit.html).
+    Maroon shade from the 2026-27 Wikipedia infobox.'
+  checked: '2026-12-17'
   basis: official
   gaps:
-  - home-kit
-  - home-shorts-socks
   - exact-shades

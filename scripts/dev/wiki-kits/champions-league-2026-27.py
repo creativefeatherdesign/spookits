@@ -70,7 +70,7 @@ C = [
   'Shorts, socks and shades from the 2026-27 infobox.', []),
  ('nor', 'viking', 'Viking FK', 'Viking', 'Stavanger', None, WIKI,
   {'home': kit(S('#061528'), '#FFFFFF', '#061528'), 'away': kit(S('#FFFFFF'), '#061528', '#FFFFFF')},
-  'Home dark navy with white shorts; away white with navy shorts. Infobox only: no kit article found. Norway plays a calendar-year season.', ['season-details']),
+  'Home dark navy with white shorts; away white with navy shorts. Infobox only (its kit patterns are now named for this season, rechecked 2026-12-17): no kit article found. Norway plays a calendar-year season.', []),
  ('aze', 'sabah', 'Sabah FK (Azerbaijan)', 'Sabah', 'Mardakan', 'Sabah', PRESS,
   {'home': kit(S('#000000', trim='#FF69B4'), '#000000', '#000000'), 'away': same('#FFFFFF')},
   'Home black with pink accents, worn for a fourth season; away white, worn for a third season (Footy Headlines). Shorts and socks from the infobox. Third left out: infobox only, generic template.', []),

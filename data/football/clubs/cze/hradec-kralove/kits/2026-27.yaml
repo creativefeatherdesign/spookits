@@ -3,28 +3,31 @@ season: 2026-27
 kits:
   home:
     shirt:
-      colour: '#FFFFFF'
+      colour: '#000000'
+      pattern: stripes
+      patternColour: '#FFFFFF'
     shorts:
-      colour: '#FFFFFF'
+      colour: '#000000'
     socks:
-      colour: '#FFFFFF'
+      colour: '#000000'
   away:
     shirt:
-      colour: '#000000'
+      colour: '#FFD200'
     shorts:
       colour: '#000000'
     socks:
-      colour: '#000000'
+      colour: '#FFD200'
 source:
   verified: true
-  url: https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9
-  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
-    kit description found. Shown as in the 2024-25 infobox: all white home and all
-    black away, patterns not drawn.'
+  url: https://www.footyheadlines.com/5150919401/hradec-kralove-26-27-home-away-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home black and white stripes with subtle abstract graphics in each stripe and
+    a horizontal black sponsor band (not drawn); away plain yellow with a similar
+    graphic and black accents (Footy Headlines). Shorts and socks not stated: drawn
+    black for home, black shorts and yellow socks for away. Footy Headlines: https://www.footyheadlines.com/5150919401/hradec-kralove-26-27-home-away-kit-released.html'
   checked: '2026-12-16'
-  basis: wikipedia
+  basis: press
   gaps:
-  - away-kit
+  - away-shorts-socks
   - exact-shades
-  - home-kit
-  - season-details
+  - home-shorts-socks
