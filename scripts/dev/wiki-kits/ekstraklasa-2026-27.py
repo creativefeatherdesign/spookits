@@ -17,19 +17,20 @@ P = lambda c, p, k, **x: S(c, pattern=p, patternColour=k, **x)
 WIKI, PRESS = 'wikipedia', 'press'
 OLD = ['home-kit', 'away-kit', 'season-details']
 # slug, Wikipedia title, en name, city, FH key, basis, kits, note, extra gaps[, {'badge': [primary, secondary], 'url': ...}]
+H = " Home shirt checked against the Wikipedia kit image (2026-12-17); the away shirt image was not checked (Wikimedia rate limit), so any away graphic is not drawn."
 NP = " Shirt pattern images not checked (Wikimedia rate limit), so any graphic is not drawn."
 C = [
  ('cracovia', 'KS Cracovia', 'Cracovia', 'Kraków', 'Cracovia', PRESS,
   {'home': kit(P('#FFFFFF', 'stripes', '#E30613'), '#000000', '#000000'), 'away': same('#000000')},
   'Home in the traditional white and red stripes (Footy Headlines); shorts and socks, and the all black away, from the 2026-27 infobox. The light blue third is a one-match tribute shirt: left out.', ['away-kit']),
  ('gks-katowice', 'GKS Katowice', 'GKS Katowice', 'Katowice', 'Katowice', PRESS,
-  {'home': kit(S('#FFEE00'), '#000000', '#FFEE00'),
+  {'home': kit(P('#FFEE00', 'pinstripes', '#A89A00', collar='#000000'), '#000000', '#FFEE00'),
    'away': kit(S('#00502B', collar='#FFEE00'), '#000000', '#00502B'),
    'third': kit(S('#7A1F2B'), '#000000', '#7A1F2B')},
-  'Away dark green with yellow collar, cuffs and shoulder piping; third burgundy with an embossed rose pattern (not drawn) and yellow accents (Footy Headlines; the infobox shows the third as red). Home yellow, and all shorts and socks, from the 2026-27 infobox; third socks drawn to match the shirt.' + NP, ['home-kit']),
+  'Away dark green with yellow collar, cuffs and shoulder piping; third burgundy with an embossed rose pattern (not drawn) and yellow accents (Footy Headlines; the infobox shows the third as red). Home yellow with thin darker yellow pinstripes and a black collar (2026-27 infobox and its kit image), and all shorts and socks from the infobox; third socks drawn to match the shirt.' + H, ['home-kit']),
  ('gornik-zabrze', 'Górnik Zabrze', 'Górnik Zabrze', 'Zabrze', 'Górnik Zabrze', WIKI,
   {'home': same('#FFFFFF'), 'away': same('#000000')},
-  'Base colours from the 2026-27 infobox: all white home, all black away. Footy Headlines confirms both kits (away black and high-vis red; the red is not drawn) but gives no home colours. The Barbórka shirt is a one-match special: left out.' + NP, [], {'badge': ['#000000', '#FFFFFF']}),
+  'Base colours from the 2026-27 infobox: all white home, all black away. Footy Headlines confirms both kits (away black and high-vis red; the red is not drawn) but gives no home colours. The Barbórka shirt is a one-match special: left out. The home kit image shows plain white with small red and blue side trim (not drawn).' + H, [], {'badge': ['#000000', '#FFFFFF']}),
  ('korona-kielce', 'Korona Kielce', 'Korona Kielce', 'Kielce', None, WIKI,
   {'home': kit(S('#FFEE00'), '#FFEE00', '#FF0000'), 'away': same('#000000')},
   'No 2026-27 kit colours found (Footy Headlines covers the away kit but names no colours). Shown as in the 2025-26 infobox: yellow with yellow shorts and red socks; black away.', ['home-kit', 'away-kit', 'season-details']),
@@ -45,14 +46,14 @@ C = [
   {'home': kit(S('#0000FF'), '#FF0000', '#FF0000'), 'away': same('#000000')},
   'Base colours from the 2026-27 infobox: blue with red shorts and socks; all black away.' + NP, []),
  ('pogon-szczecin', 'Pogoń Szczecin', 'Pogoń Szczecin', 'Szczecin', 'Pogon Szczecin', WIKI,
-  {'home': kit(S('#000423'), '#88001B', '#88001B'), 'away': same('#FFFFFF'), 'third': same('#004F4D')},
-  'Base colours from the 2026-27 infobox: navy with burgundy shorts and socks; all white away ("Royal Baltic"); emerald green third ("Vert Émeraude", confirmed by Footy Headlines).' + NP, []),
+  {'home': kit(P('#000423', 'band', '#88001B'), '#88001B', '#88001B'), 'away': same('#FFFFFF'), 'third': same('#004F4D')},
+  'Base colours from the 2026-27 infobox: navy with a wide burgundy centre panel (kit image), burgundy shorts and socks; all white away ("Royal Baltic"); emerald green third ("Vert Émeraude", confirmed by Footy Headlines).' + H, []),
  ('radomiak-radom', 'Radomiak Radom', 'Radomiak Radom', 'Radom', 'Radomiak Radom', WIKI,
   {'home': same('#008020'), 'third': same('#6E00AA')},
-  'Base colours from the 2026-27 infobox: all green home; purple third (confirmed by Footy Headlines). The infobox shows no away kit.' + NP, ['away-kit'], {'badge': ['#008020', '#FFFFFF']}),
+  'Base colours from the 2026-27 infobox: all green home; purple third (confirmed by Footy Headlines). The infobox shows no away kit. The home kit image shows a tonal darker green pinstripe (not drawn).' + H, ['away-kit'], {'badge': ['#008020', '#FFFFFF']}),
  ('rakow-czestochowa', 'Raków Częstochowa', 'Raków Częstochowa', 'Częstochowa', 'Rakow Czestochowa', WIKI,
-  {'home': kit(S('#FF0000'), '#0000FF', '#FF0000'), 'away': same('#FFFFFF')},
-  'Base colours from the 2026-27 infobox: red with blue shorts and red socks; all white away. Footy Headlines confirms both kits but names no colours. The infobox third is still 2025-26: left out.' + NP, []),
+  {'home': kit(P('#FF0000', 'halves', '#0000FF'), '#0000FF', '#FF0000'), 'away': same('#FFFFFF')},
+  'Base colours from the 2026-27 infobox: red and blue halves (kit image) with blue shorts and red socks; all white away. Footy Headlines confirms both kits but names no colours. The infobox third is still 2025-26: left out.' + H, []),
  ('slask-wroclaw', 'Śląsk Wrocław', 'Śląsk Wrocław', 'Wrocław', 'Slask Wroclaw', PRESS,
   {'home': kit(S('#004A34'), '#003423', '#004A34'), 'away': same('#FFFFFF'),
    'third': kit(S('#D8BA92'), '#003423', '#004A34')},
@@ -71,7 +72,7 @@ C = [
   'Base colours from the 2026-27 infobox: all blue home; white away with sky blue socks. No Footy Headlines article.' + NP, []),
  ('zaglebie-lubin', 'Zagłębie Lubin', 'Zagłębie Lubin', 'Lubin', None, WIKI,
   {'home': same('#FF6600'), 'away': same('#B0B0B0'), 'third': same('#000000')},
-  'Base colours from the infobox, whose patterns are named for 2026-27: all orange home, all grey away, all black third. No Footy Headlines article.' + NP, []),
+  'Base colours from the infobox, whose patterns are named for 2026-27: all orange home, all grey away, all black third. No Footy Headlines article. The home kit image shows a tonal darker orange crackle print (not drawn).' + H, []),
 ]
 def dump(rel, obj):
     p = os.path.join(D, rel); os.makedirs(os.path.dirname(p), exist_ok=True)

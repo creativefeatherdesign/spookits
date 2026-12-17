@@ -37,7 +37,7 @@ C = [
   'No 2026-27 kit description found. Shown as in the 2025-26 infobox: all blue home and all yellow away, patterns not drawn.', OLD),
  ('sigma-olomouc', 'SK Sigma Olomouc', 'Sigma Olomouc', 'Olomouc', None, WIKI,
   {'home': same('#000066'), 'away': kit(S('#FFFFFF'), '#000066', '#FFFFFF')},
-  'Base colours from the 2026-27 infobox: navy home with navy shorts and socks; white away with navy shorts and white socks. The shirt pattern images could not be checked (Wikimedia rate limit), so any graphic is not drawn.', []),
+  'Base colours from the 2026-27 infobox: navy home with navy shorts and socks (the home kit image shows plain navy, checked 2026-12-17); white away with navy shorts and white socks. The away shirt image was not checked (Wikimedia rate limit), so any away graphic is not drawn.', []),
  ('banik-ostrava', 'FC Baník Ostrava', 'Baník Ostrava', 'Ostrava', 'Banik Ostrava', PRESS,
   {'home': same('#FFFFFF'), 'third': same('#C8A2C8')},
   'Home predominantly white with Braille text woven into the fabric (not drawn); third lilac and purple, drawn lilac (purple parts not drawn) (Footy Headlines). Shorts and socks not stated: drawn to match. Away not covered by any 2026-27 source.', ['home-shorts-socks', 'away-kit'], {'badge': ['#0000FF', '#FFFFFF']}),

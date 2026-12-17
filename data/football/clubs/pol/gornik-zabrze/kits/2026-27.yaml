@@ -21,9 +21,10 @@ source:
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
     from the 2026-27 infobox: all white home, all black away. Footy Headlines confirms
     both kits (away black and high-vis red; the red is not drawn) but gives no home
-    colours. The Barbórka shirt is a one-match special: left out. Shirt pattern images
-    not checked (Wikimedia rate limit), so any graphic is not drawn. Footy Headlines:
-    https://www.footyheadlines.com/3167572404/gornik-zabrze-26-27-home-kit-released.html
+    colours. The Barbórka shirt is a one-match special: left out. The home kit image
+    shows plain white with small red and blue side trim (not drawn). Home shirt checked
+    against the Wikipedia kit image (2026-12-17); the away shirt image was not checked
+    (Wikimedia rate limit), so any away graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/3167572404/gornik-zabrze-26-27-home-kit-released.html
     ; https://www.footyheadlines.com/6935270723/gornik-zabrze-26-27-away-kit-released.html
     ; https://www.footyheadlines.com/1583536015/gornik-zabrze-26-27-barborka-special-kit-released.html'
   checked: '2026-12-16'

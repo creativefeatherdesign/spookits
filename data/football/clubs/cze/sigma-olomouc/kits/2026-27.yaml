@@ -19,9 +19,10 @@ source:
   verified: true
   url: https://en.wikipedia.org/wiki/SK_Sigma_Olomouc
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
-    from the 2026-27 infobox: navy home with navy shorts and socks; white away with
-    navy shorts and white socks. The shirt pattern images could not be checked (Wikimedia
-    rate limit), so any graphic is not drawn.'
+    from the 2026-27 infobox: navy home with navy shorts and socks (the home kit image
+    shows plain navy, checked 2026-12-17); white away with navy shorts and white socks.
+    The away shirt image was not checked (Wikimedia rate limit), so any away graphic
+    is not drawn.'
   checked: '2026-12-16'
   basis: wikipedia
   gaps:

@@ -4,6 +4,8 @@ kits:
   home:
     shirt:
       colour: '#000423'
+      pattern: band
+      patternColour: '#88001B'
     shorts:
       colour: '#88001B'
     socks:
@@ -26,10 +28,11 @@ source:
   verified: true
   url: https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
-    from the 2026-27 infobox: navy with burgundy shorts and socks; all white away
-    ("Royal Baltic"); emerald green third ("Vert Émeraude", confirmed by Footy Headlines).
-    Shirt pattern images not checked (Wikimedia rate limit), so any graphic is not
-    drawn. Footy Headlines: https://www.footyheadlines.com/2255626222/pogon-szczecin-26-27-home-kit-released.html
+    from the 2026-27 infobox: navy with a wide burgundy centre panel (kit image),
+    burgundy shorts and socks; all white away ("Royal Baltic"); emerald green third
+    ("Vert Émeraude", confirmed by Footy Headlines). Home shirt checked against the
+    Wikipedia kit image (2026-12-17); the away shirt image was not checked (Wikimedia
+    rate limit), so any away graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/2255626222/pogon-szczecin-26-27-home-kit-released.html
     ; https://www.footyheadlines.com/3902627956/pogon-szczecin-26-27-third-kit-released.html'
   checked: '2026-12-16'
   basis: wikipedia

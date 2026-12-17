@@ -4,6 +4,8 @@ kits:
   home:
     shirt:
       colour: '#FF0000'
+      pattern: halves
+      patternColour: '#0000FF'
     shorts:
       colour: '#0000FF'
     socks:
@@ -19,10 +21,11 @@ source:
   verified: true
   url: https://en.wikipedia.org/wiki/Rak%C3%B3w_Cz%C4%99stochowa
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
-    from the 2026-27 infobox: red with blue shorts and red socks; all white away.
-    Footy Headlines confirms both kits but names no colours. The infobox third is
-    still 2025-26: left out. Shirt pattern images not checked (Wikimedia rate limit),
-    so any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/1804025611/rakow-czestochowa-26-27-home-away-kits-released.html'
+    from the 2026-27 infobox: red and blue halves (kit image) with blue shorts and
+    red socks; all white away. Footy Headlines confirms both kits but names no colours.
+    The infobox third is still 2025-26: left out. Home shirt checked against the Wikipedia
+    kit image (2026-12-17); the away shirt image was not checked (Wikimedia rate limit),
+    so any away graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/1804025611/rakow-czestochowa-26-27-home-away-kits-released.html'
   checked: '2026-12-16'
   basis: wikipedia
   gaps:

@@ -20,8 +20,10 @@ source:
   url: https://en.wikipedia.org/wiki/Radomiak_Radom
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
     from the 2026-27 infobox: all green home; purple third (confirmed by Footy Headlines).
-    The infobox shows no away kit. Shirt pattern images not checked (Wikimedia rate
-    limit), so any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/3172631599/radomiak-radom-26-27-third-kit-released.html'
+    The infobox shows no away kit. The home kit image shows a tonal darker green pinstripe
+    (not drawn). Home shirt checked against the Wikipedia kit image (2026-12-17);
+    the away shirt image was not checked (Wikimedia rate limit), so any away graphic
+    is not drawn. Footy Headlines: https://www.footyheadlines.com/3172631599/radomiak-radom-26-27-third-kit-released.html'
   checked: '2026-12-16'
   basis: wikipedia
   gaps:

@@ -4,6 +4,9 @@ kits:
   home:
     shirt:
       colour: '#FFEE00'
+      pattern: pinstripes
+      patternColour: '#A89A00'
+      collar: '#000000'
     shorts:
       colour: '#000000'
     socks:
@@ -29,10 +32,11 @@ source:
   note: 'Kit described by Footy Headlines; hex values approximate the named colours.
     Away dark green with yellow collar, cuffs and shoulder piping; third burgundy
     with an embossed rose pattern (not drawn) and yellow accents (Footy Headlines;
-    the infobox shows the third as red). Home yellow, and all shorts and socks, from
-    the 2026-27 infobox; third socks drawn to match the shirt. Shirt pattern images
-    not checked (Wikimedia rate limit), so any graphic is not drawn. Footy Headlines:
-    https://www.footyheadlines.com/5194268386/gks-katowice-26-27-away-kit-released.html
+    the infobox shows the third as red). Home yellow with thin darker yellow pinstripes
+    and a black collar (2026-27 infobox and its kit image), and all shorts and socks
+    from the infobox; third socks drawn to match the shirt. Home shirt checked against
+    the Wikipedia kit image (2026-12-17); the away shirt image was not checked (Wikimedia
+    rate limit), so any away graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/5194268386/gks-katowice-26-27-away-kit-released.html
     ; https://www.footyheadlines.com/4286846609/katowice-26-27-third-kit-released.html'
   checked: '2026-12-16'
   basis: press

@@ -27,8 +27,10 @@ source:
   url: https://en.wikipedia.org/wiki/Zag%C5%82%C4%99bie_Lubin
   note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
     from the infobox, whose patterns are named for 2026-27: all orange home, all grey
-    away, all black third. No Footy Headlines article. Shirt pattern images not checked
-    (Wikimedia rate limit), so any graphic is not drawn.'
+    away, all black third. No Footy Headlines article. The home kit image shows a
+    tonal darker orange crackle print (not drawn). Home shirt checked against the
+    Wikipedia kit image (2026-12-17); the away shirt image was not checked (Wikimedia
+    rate limit), so any away graphic is not drawn.'
   checked: '2026-12-16'
   basis: wikipedia
   gaps:
