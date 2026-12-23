@@ -1,0 +1,40 @@
+team: football/team/dnk/sonderjyske
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#A3D9F8'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#A3D9F8'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/S%C3%B8nderjyske_Fodbold
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2026-27
+    home or away description found. Shown as in the infobox, whose patterns are from
+    2020-21: sky blue with white shorts and sky blue socks; all black away. The 2026-27
+    third "Sort Sol" is all black with black shorts and a tonal starling graphic (not
+    drawn) (Footy Headlines); its socks are not given, drawn black. Footy Headlines:
+    https://www.footyheadlines.com/2230579028/sonderjyske-26-27-sort-sol-third-kit-released.html'
+  checked: '2026-12-23'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

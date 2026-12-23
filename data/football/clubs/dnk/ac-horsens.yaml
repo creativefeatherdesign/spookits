@@ -1,0 +1,28 @@
+id: football/club/dnk/ac-horsens
+country: football/country/dnk
+names:
+  en: AC Horsens
+short: AC Horsens
+city: Horsens
+colours:
+  primary: '#FFEF00'
+  secondary: '#000000'
+badge:
+  shape: shield-a
+  pattern: stripes
+  colours:
+  - '#FFEF00'
+  - '#000000'
+  initials: AH
+teams:
+- id: football/team/dnk/ac-horsens
+  category: men
+  names:
+    en: AC Horsens
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/AC_Horsens
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

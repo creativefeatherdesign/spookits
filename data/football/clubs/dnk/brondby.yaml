@@ -1,0 +1,27 @@
+id: football/club/dnk/brondby
+country: football/country/dnk
+names:
+  en: Brøndby
+short: Brøndby
+city: Brøndby
+colours:
+  primary: '#FFCE00'
+  secondary: '#23387E'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FFCE00'
+  initials: BRØ
+teams:
+- id: football/team/dnk/brondby
+  category: men
+  names:
+    en: Brøndby
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

@@ -1,0 +1,26 @@
+team: football/team/dnk/ac-horsens
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFEF00'
+      pattern: stripes
+      patternColour: '#000000'
+    shorts:
+      colour: '#FFEF00'
+    socks:
+      colour: '#FFEF00'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/5572515909/ac-horsens-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home vertical black and yellow stripes with thin white separators (white not drawn),
+    a new take on the 2015-16 shirt (Footy Headlines). Shorts and socks not given,
+    drawn yellow as in the older infobox. No 2026-27 away kit found. Footy Headlines:
+    https://www.footyheadlines.com/5572515909/ac-horsens-26-27-home-kit-released.html'
+  checked: '2026-12-23'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks

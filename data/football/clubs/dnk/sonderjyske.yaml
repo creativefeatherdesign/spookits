@@ -1,0 +1,27 @@
+id: football/club/dnk/sonderjyske
+country: football/country/dnk
+names:
+  en: Sønderjyske
+short: Sønderjyske
+city: Haderslev
+colours:
+  primary: '#A3D9F8'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#A3D9F8'
+  initials: SØN
+teams:
+- id: football/team/dnk/sonderjyske
+  category: men
+  names:
+    en: Sønderjyske
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/S%C3%B8nderjyske_Fodbold
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

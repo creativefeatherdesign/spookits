@@ -1,0 +1,33 @@
+team: football/team/dnk/lyngby
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#0000FF'
+  third:
+    shirt:
+      colour: '#1B2A5C'
+    shorts:
+      colour: '#1B2A5C'
+    socks:
+      colour: '#1B2A5C'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0203087298/lyngby-boldklub-2026-27-home-kit-revealed.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home in blue and white; third navy (Footy Headlines, no further detail). Home
+    drawn blue with white shorts and blue socks as in the older infobox; the shirt
+    image was not checked, so any pattern is not drawn. No 2026-27 away kit found.
+    Footy Headlines: https://www.footyheadlines.com/0203087298/lyngby-boldklub-2026-27-home-kit-revealed.html
+    ; https://www.footyheadlines.com/6642718447/lyngby-boldklub-26-27-home-third-kits-released.html'
+  checked: '2026-12-23'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-shorts-socks
+  - main-pattern

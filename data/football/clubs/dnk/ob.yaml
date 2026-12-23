@@ -1,0 +1,27 @@
+id: football/club/dnk/ob
+country: football/country/dnk
+names:
+  en: OB
+short: OB
+city: Odense
+colours:
+  primary: '#0057B8'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0057B8'
+  initials: OB
+teams:
+- id: football/team/dnk/ob
+  category: men
+  names:
+    en: OB
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Odense_Boldklub
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

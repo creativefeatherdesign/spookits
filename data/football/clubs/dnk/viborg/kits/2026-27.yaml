@@ -1,0 +1,33 @@
+team: football/team/dnk/viborg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#006450'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#006450'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+      pattern: pinstripes
+      patternColour: '#006450'
+      collar: '#006450'
+    shorts:
+      colour: '#006450'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/6259825656/viborg-ff-26-27-away-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Away white with thin green vertical pinstripes, a tonal geometric emboss (not
+    drawn), green polo collar and cuffs (Footy Headlines). Home green with thin white
+    side panels (not drawn), white shorts and green socks, and the away shorts and
+    socks, from the 2026-27 Viborg FF season article infobox: https://en.wikipedia.org/wiki/2026%E2%80%9327_Viborg_FF_season.
+    Footy Headlines: https://www.footyheadlines.com/6259825656/viborg-ff-26-27-away-kit-released.html'
+  checked: '2026-12-23'
+  basis: press
+  gaps:
+  - exact-shades

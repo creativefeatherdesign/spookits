@@ -1,0 +1,38 @@
+team: football/team/dnk/randers
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#80BFFF'
+    shorts:
+      colour: '#80BFFF'
+    socks:
+      colour: '#80BFFF'
+  away:
+    shirt:
+      colour: '#000060'
+    shorts:
+      colour: '#000060'
+    socks:
+      colour: '#000060'
+  third:
+    shirt:
+      colour: '#000060'
+      sleeves: '#FF6600'
+    shorts:
+      colour: '#000060'
+    socks:
+      colour: '#FF6600'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Randers_FC
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: all sky blue home, all navy away, navy third with orange
+    sleeves and socks. Footy Headlines confirms the home kit (no colours named) and
+    an orange and navy third. Shirt pattern images not checked (Wikimedia rate limit),
+    so any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/8071630813/randers-26-27-home-kit-released.html'
+  checked: '2026-12-23'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - main-pattern

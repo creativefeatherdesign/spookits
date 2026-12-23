@@ -1,0 +1,25 @@
+id: football/season/dnk-superliga-2026-27
+competition: football/competition/dnk/superliga
+season: 2026-27
+start: '2026-07-24'
+end: '2027-05-30'
+teams:
+- football/team/dnk/ac-horsens
+- football/team/dnk/agf
+- football/team/dnk/brondby
+- football/team/dnk/copenhagen
+- football/team/dnk/lyngby
+- football/team/dnk/midtjylland
+- football/team/dnk/nordsjaelland
+- football/team/dnk/ob
+- football/team/dnk/randers
+- football/team/dnk/silkeborg
+- football/team/dnk/sonderjyske
+- football/team/dnk/viborg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026%E2%80%9327_Danish_Superliga
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: 12 clubs and dates from the 2026-27 Danish Superliga Wikipedia article (stadiums
+    table). The official superliga.dk list was not checked.

@@ -1,0 +1,27 @@
+id: football/club/dnk/randers
+country: football/country/dnk
+names:
+  en: Randers
+short: Randers
+city: Randers
+colours:
+  primary: '#80BFFF'
+  secondary: '#000060'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#80BFFF'
+  initials: RAN
+teams:
+- id: football/team/dnk/randers
+  category: men
+  names:
+    en: Randers
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Randers_FC
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

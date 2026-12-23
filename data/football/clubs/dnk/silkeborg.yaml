@@ -1,0 +1,27 @@
+id: football/club/dnk/silkeborg
+country: football/country/dnk
+names:
+  en: Silkeborg
+short: Silkeborg
+city: Silkeborg
+colours:
+  primary: '#EF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#EF0000'
+  initials: SIL
+teams:
+- id: football/team/dnk/silkeborg
+  category: men
+  names:
+    en: Silkeborg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Silkeborg_IF
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

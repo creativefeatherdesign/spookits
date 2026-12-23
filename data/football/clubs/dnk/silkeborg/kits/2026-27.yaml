@@ -1,0 +1,30 @@
+team: football/team/dnk/silkeborg
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#EF0000'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#EF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#87CEEB'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Silkeborg_IF
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. Base colours
+    from the 2026-27 infobox: red with white shorts and red socks; white away with
+    blue shorts and sky blue socks. Footy Headlines confirms both kits on the Adidas
+    Tiro 26 template. Shirt pattern images not checked (Wikimedia rate limit), so
+    any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/0782882707/silkeborg-if-26-27-kits-released.html'
+  checked: '2026-12-23'
+  basis: wikipedia
+  gaps:
+  - exact-shades
+  - main-pattern

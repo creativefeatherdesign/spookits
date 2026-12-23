@@ -1,0 +1,27 @@
+id: football/club/dnk/viborg
+country: football/country/dnk
+names:
+  en: Viborg
+short: Viborg
+city: Viborg
+colours:
+  primary: '#006450'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#006450'
+  initials: VIB
+teams:
+- id: football/team/dnk/viborg
+  category: men
+  names:
+    en: Viborg
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Viborg_FF
+  checked: '2026-12-23'
+  basis: wikipedia
+  note: Name and city from the 2026-27 Danish Superliga Wikipedia article; club colours
+    follow the kits as sourced. Badge initials are generic, built from the name.

@@ -1,0 +1,9 @@
+id: football/competition/dnk/superliga
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/dnk
+names:
+  en: Danish Superliga
+short: Superliga

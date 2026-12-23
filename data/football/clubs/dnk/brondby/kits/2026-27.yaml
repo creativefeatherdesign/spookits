@@ -1,0 +1,33 @@
+team: football/team/dnk/brondby
+season: 2026-27
+kits:
+  home:
+    shirt:
+      colour: '#FFCE00'
+    shorts:
+      colour: '#23387E'
+    socks:
+      colour: '#23387E'
+  away:
+    shirt:
+      colour: '#1B2A5C'
+      collar: '#FFCE00'
+    shorts:
+      colour: '#1B2A5C'
+    socks:
+      colour: '#1B2A5C'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/0246948947/brondby-26-27-home-kit-released.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    Home classic yellow with Hummel chevrons (not drawn); away navy with a yellow
+    horizontal band across the chest (not drawn: no chest band in our pattern set),
+    striped yellow and navy V-neck and cuffs, navy shorts and socks (Footy Headlines).
+    Home navy shorts and socks from the 2026-27 Brøndby IF season article infobox:
+    https://en.wikipedia.org/wiki/2026%E2%80%9327_Br%C3%B8ndby_IF_season. The retro
+    and pre-match shirts are not match kits: left out. Footy Headlines: https://www.footyheadlines.com/0246948947/brondby-26-27-home-kit-released.html
+    ; https://www.footyheadlines.com/7971952717/brondby-if-26-27-away-kit-released.html'
+  checked: '2026-12-23'
+  basis: press
+  gaps:
+  - exact-shades
