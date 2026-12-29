@@ -130,12 +130,14 @@ try { Object.assign(S, JSON.parse(localStorage.getItem('sik-settings') || '{}'))
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const by = (arr) => Object.fromEntries(arr.map((x) => [x.id, x]));
 const C = by(D.countries), COMP = by(D.competitions), CLUB = by(D.clubs), ASSOC = by(D.associations), TEAM = by(D.teams), CONF = by(D.confederations);
-const SEASON = '2026-27';
+const SEASON = '2026-27', SEASONS = ['2026-27', '2027'];  // calendar-year leagues (Norway, Sweden) play 2027
+const tSeason = (t) => SEASONS.find((s) => D.kits[t.id]?.[s]) || SEASON;
+const cSeason = (c) => D.seasons.find((s) => s.competition === c.id && SEASONS.includes(s.season))?.season || SEASON;
 const slug = (id) => id.split('/').slice(2).join('-');
 const teamHash = (t) => 't-' + slug(t.id), compHash = (c) => 'l-' + slug(c.id), countryHash = (c) => 'c-' + c.id.split('/')[2];
 const owner = (t) => CLUB[t.owner] || ASSOC[t.owner];
-const kitOf = (t) => { const k = D.kits[t.id]?.[SEASON]?.kits; return k ? (k[S.kit] || k.home) : null; };
-const verified = (t) => !!(D.kits[t.id]?.[SEASON]?.source?.verified);
+const kitOf = (t) => { const k = D.kits[t.id]?.[tSeason(t)]?.kits; return k ? (k[S.kit] || k.home) : null; };
+const verified = (t) => !!(D.kits[t.id]?.[tSeason(t)]?.source?.verified);
 const flagImg = (c, cls = 'flag') => FLAGS[c.iso] ? `<img class="${cls}" alt="" src="${FLAGS[c.iso]}">` : '';
 const kitSvg = (t, extra = {}) => { const k = kitOf(t); return k ? renderKit(k, { parts: S.parts, style: S.style, label: t.names.en, ...extra }) : ''; };
 const badgeSvg = (t, style = S.style, size) => renderBadge(owner(t).badge, { style: style === 'elegant' ? '3d' : style, size, label: owner(t).names.en });
@@ -147,7 +149,7 @@ function tile(t) {
     <div class="n">${renderChip([owner(t).colours.primary, owner(t).colours.secondary], { size: 14 })}${esc(name(t))}</div></a>`;
 }
 const crumbs = (items) => `<nav class="crumbs wrap" aria-label="Breadcrumb">${items.map(([h, l], i) => i < items.length - 1 ? `<a href="#${h}">${esc(l)}</a> /` : `<span>${esc(l)}</span>`).join(' ')}</nav>`;
-const seasonTeams = (comp) => (D.seasons.find((s) => s.competition === comp.id && s.season === SEASON)?.teams || []).map((id) => TEAM[id]).filter(Boolean);
+const seasonTeams = (comp) => (D.seasons.find((s) => s.competition === comp.id && s.season === cSeason(comp))?.teams || []).map((id) => TEAM[id]).filter(Boolean);
 
 const F = { conf: 'football/confederation/uefa', country: '', comp: '' };
 try { Object.assign(F, JSON.parse(localStorage.getItem('sik-filter') || '{}')); } catch (e) {}
@@ -179,7 +181,7 @@ function home() {
   return crumbs([['', 'Football']]) + `
   <section class="stage"><div class="wrap">
     <h1>Every team's colours, kits and badges</h1>
-    <p class="sub">Season ${SEASON}, drawn live from open data. Pick a confederation, country and competition; switch style, parts and kit in the bar above.</p>
+    <p class="sub">Season ${SEASON} (calendar-year leagues: 2027), drawn live from open data. Pick a confederation, country and competition; switch style, parts and kit in the bar above.</p>
     <div class="steps">
       ${dd('conf', 'Confederation', confs.map((c) => { const n = D.countries.filter((x) => x.confederation === c.id).length; return { v: c.id, l: c.short, sub: c.names.en, n, off: !n }; }))}
       ${dd('country', 'Country', [{ v: '', l: 'All countries' }, ...countries.map((c) => ({ v: c.id, l: c.names.en, flag: flagImg(c, 'cf'), n: D.teams.filter((t) => t.country === c.id).length }))])}
@@ -191,7 +193,7 @@ function home() {
 function compCard(c) {
   const n = seasonTeams(c).length;
   const where = c.country ? C[c.country].names.en : CONF[c.confederation].short;
-  return `<a class="card" href="#${compHash(c)}">${c.country ? flagImg(C[c.country]) : '<span class="flag" style="background:#3b1585"></span>'}<div><h3>${esc(c.names.en)}</h3><p>${esc(where)} · ${n ? `${n} teams in ${SEASON}` : 'season data coming'}</p></div></a>`;
+  return `<a class="card" href="#${compHash(c)}">${c.country ? flagImg(C[c.country]) : '<span class="flag" style="background:#3b1585"></span>'}<div><h3>${esc(c.names.en)}</h3><p>${esc(where)} · ${n ? `${n} teams in ${cSeason(c)}` : 'season data coming'}</p></div></a>`;
 }
 function country(cc) {
   const c = C['football/country/' + cc]; if (!c) return notFound();
@@ -210,7 +212,7 @@ function competition(h) {
   const parent = c.country ? [countryHash(C[c.country]), C[c.country].names.en] : ['', CONF[c.confederation].short];
   return crumbs([['', 'Football'], parent, [compHash(c), c.names.en]]) + `
   <section class="stage"><div class="wrap"><div class="head">${c.country ? flagImg(C[c.country]) : ''}<h1>${esc(c.names.en)}</h1>
-    <label class="note" style="color:var(--soft)">Season <select aria-label="Season"><option>${SEASON}</option></select></label></div>
+    <label class="note" style="color:var(--soft)">Season <select aria-label="Season"><option>${cSeason(c)}</option></select></label></div>
     <p class="sub">${teams.length ? `${teams.length} teams. Membership is stored per season, so promoted and relegated clubs move automatically.` : 'No season data yet: this competition is in the hierarchy so clubs can link to it.'}</p>
     <div class="wall">${teams.map(tile).join('')}</div>
   </div></section>`;
@@ -220,12 +222,12 @@ function team(h) {
   const o = owner(t), c = C[t.country], k = kitOf(t);
   const [, kind, cc, sl] = o.id.split('/');
   const [, , , tsl] = t.id.split('/');
-  const EL = S.style === 'elegant', parts = EL ? 'shirt' : S.parts;  // Elegant is shirt only
-  const cdn = `img/football/team/${cc}/${tsl}/${SEASON}/${S.kit}-${parts}${S.style === '3d' ? '-3d' : EL ? '-elegant' : ''}.svg`;
-  const api = `GET /v1/football/teams/${cc}/${tsl}/kits?season=${SEASON}&parts=${parts}&style=${S.style}`;
+  const TS = tSeason(t), EL = S.style === 'elegant', parts = EL ? 'shirt' : S.parts;  // Elegant is shirt only
+  const cdn = `img/football/team/${cc}/${tsl}/${TS}/${S.kit}-${parts}${S.style === '3d' ? '-3d' : EL ? '-elegant' : ''}.svg`;
+  const api = `GET /v1/football/teams/${cc}/${tsl}/kits?season=${TS}&parts=${parts}&style=${S.style}`;
   const comps = t.competitions.map((m) => COMP[m.competition]).filter(Boolean);
   const cols = Object.entries(o.colours);
-  const src = D.kits[t.id]?.[SEASON]?.source || o.source || {};
+  const src = D.kits[t.id]?.[TS]?.source || o.source || {};
   return crumbs([['', 'Football'], [countryHash(c), c.names.en], ...(comps[0] ? [[compHash(comps[0]), comps[0].names.en]] : []), [teamHash(t), t.names.en]]) + `
   <section class="stage"><div class="wrap team">
     <div class="big"><div class="kit">${k ? kitSvg(t) : badgeSvg(t, S.style, 300)}</div></div>
@@ -234,7 +236,7 @@ function team(h) {
       <h1 style="margin-top:16px">${esc(t.names.en)}</h1>
       <p class="names">${esc([...[...new Set(Object.values(o.names))].filter((n) => n !== t.names.en), o.city].filter(Boolean).join(' · '))}</p>
       <div class="sw">${cols.map(([role, hex]) => `<button data-copy="${esc(hex)}" title="Copy ${esc(role)} colour"><i style="background:${esc(hex)}"></i>${esc(role)} ${esc(hex)}</button>`).join('')}</div>
-      <div class="status"><span class="dot ${src.verified ? 'ok' : ''}"></span>${src.verified ? 'Verified' : 'Colours not yet verified'} · ${esc(S.kit)} kit ${SEASON}</div>
+      <div class="status"><span class="dot ${src.verified ? 'ok' : ''}"></span>${src.verified ? 'Verified' : 'Colours not yet verified'} · ${esc(S.kit)} kit ${TS}</div>
     </div>
   </div></section>
   <section class="band"><div class="wrap cols">
@@ -247,12 +249,12 @@ function team(h) {
     <div class="use"><h3>Details</h3><dl>
       <dt>Type</dt><dd>${t.kind === 'club' ? 'Club' : 'National team'} · ${esc(t.category)}</dd>
       <dt>Country</dt><dd><a href="#${countryHash(c)}">${esc(c.names.en)}</a></dd>
-      <dt>${SEASON}</dt><dd>${comps.length ? comps.map((x) => `<a href="#${compHash(x)}">${esc(x.names.en)}</a>`).join(', ') : '—'}</dd>
+      <dt>${TS}</dt><dd>${comps.length ? comps.map((x) => `<a href="#${compHash(x)}">${esc(x.names.en)}</a>`).join(', ') : '—'}</dd>
       <dt>Badge</dt><dd>${esc(o.badge.shape)}, ${esc(o.badge.pattern)}</dd>
       <dt>Aliases</dt><dd>${esc((o.aliases || []).join(', ') || '—')}</dd>
       <dt>Source</dt><dd>${src.url ? `<a href="${esc(src.url)}">${esc(new URL(src.url).hostname.replace('www.', ''))}</a>` : '—'}${src.basis ? ` · ${esc(src.basis)}, checked ${esc(src.checked)}` : ''}${src.note ? `<br><span class="note">${esc(src.note)}</span>` : ''}</dd>
       <dt>Not confirmed</dt><dd>${src.gaps?.length ? esc(src.gaps.join(', ')) : 'nothing — fully confirmed'}</dd></dl>
-      ${k ? `<details><summary>Kit spec (JSON)</summary><pre>${esc(JSON.stringify(D.kits[t.id][SEASON].kits, null, 2))}</pre></details>` : ''}
+      ${k ? `<details><summary>Kit spec (JSON)</summary><pre>${esc(JSON.stringify(D.kits[t.id][TS].kits, null, 2))}</pre></details>` : ''}
     </div>
   </div></section>`;
 }

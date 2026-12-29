@@ -1,0 +1,28 @@
+id: football/club/nor/valerenga
+country: football/country/nor
+names:
+  en: Vålerenga
+short: Vålerenga
+city: Oslo
+colours:
+  primary: '#0000DD'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000DD'
+  initials: VÅL
+teams:
+- id: football/team/nor/valerenga
+  category: men
+  names:
+    en: Vålerenga
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: Name and city from the 2026 Eliteserien Wikipedia article (or the 2026 First
+    Division article for promoted clubs); club colours follow the kits as sourced.
+    Badge initials are generic, built from the name.

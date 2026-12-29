@@ -1,0 +1,33 @@
+team: football/team/nor/viking
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#061528'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#061528'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#061528'
+    socks:
+      colour: '#FFFFFF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Viking_FK
+  note: 'No 2027 kits released yet (checked 2026-12-29). Shown with the kits from
+    the 2026-27 file (the 2026 kits). Earlier note: Colours from the Wikipedia kit
+    infobox (base hex values; pattern images not measured), so shades are approximate.
+    Home dark navy with white shorts; away white with navy shorts. Infobox only (its
+    kit patterns are now named for this season, rechecked 2026-12-17): no kit article
+    found. Norway plays a calendar-year season.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

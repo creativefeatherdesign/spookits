@@ -1,0 +1,40 @@
+team: football/team/nor/sandefjord
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  third:
+    shirt:
+      colour: '#000066'
+    shorts:
+      colour: '#000066'
+    socks:
+      colour: '#000066'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sandefjord_Fotball
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the infobox, which uses generic
+    Macron templates from 2023-25: all blue home; all white away; all navy third.
+    Shirt pattern images not checked (Wikimedia rate limit), so any graphic is not
+    drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

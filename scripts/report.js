@@ -34,7 +34,11 @@ const shirt = (k) => {
 };
 const host = (u) => new URL(u).hostname.replace('www.', '');
 
-const kits = docs('kits').sort((a, b) => league(a.team).localeCompare(league(b.team)) || teamName(a.team).localeCompare(teamName(b.team)));
+// One kit set per team: its current season (2026-27, or 2027 for calendar-year leagues), 2026-27 first, as in the demo.
+const SEASONS = ['2026-27', '2027'];
+const current = {};
+for (const k of docs('kits')) if (SEASONS.includes(k.season) && (!current[k.team] || SEASONS.indexOf(k.season) < SEASONS.indexOf(current[k.team].season))) current[k.team] = k;
+const kits = Object.values(current).sort((a, b) => league(a.team).localeCompare(league(b.team)) || teamName(a.team).localeCompare(teamName(b.team)));
 const byBasis = {}, byGap = {};
 for (const k of kits) {
   byBasis[k.source.basis] = (byBasis[k.source.basis] || 0) + 1;
@@ -54,7 +58,7 @@ const iconCheck = kits.filter(needsCheck);
 const names = (list) => list.map((k) => teamName(k.team)).join(', ');
 
 let md = `# Verification report\n\nGenerated from the data on ${new Date().toISOString().slice(0, 10)}. Every entry below has a source link and passed strict validation.\n\n`;
-md += `## Summary\n\n- Teams with kits: **${kits.length}** (season ${kits[0]?.season})\n`;
+md += `## Summary\n\n- Teams with kits: **${kits.length}** (season 2026-27; calendar-year leagues 2027)\n`;
 for (const [b, n] of Object.entries(byBasis)) md += `- ${BASIS[b]}: ${n}\n`;
 md += `- Fully confirmed (shirts, shorts and socks, home and away): **${clean.length}**${clean.length ? ` — ${clean.map((k) => teamName(k.team)).join(', ')}` : ''}\n`;
 md += `- Complete in the Wikipedia infobox only (shirts, shorts and socks for this season, not confirmed by a club or press source): **${wikiComplete.length}**${wikiComplete.length ? ` — ${wikiComplete.map((k) => teamName(k.team)).join(', ')}` : ''}\n`;

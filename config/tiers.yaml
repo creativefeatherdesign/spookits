@@ -2,7 +2,7 @@
 #   dist/free/  public: CDN + free API (this subset only)
 #   dist/pro/   everything: served only behind an API key
 # Never ship dist/pro or the paid data to a public place.
-currentSeason: '2026-27'
+currentSeasons: ['2026-27', '2027']   # autumn-spring leagues; calendar-year leagues (Norway, Sweden) play 2027
 free:
   kits: [home, away]        # third and goalkeeper kits are Pro
   parts: [shirt]            # shorts and socks are Pro

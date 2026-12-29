@@ -1,0 +1,28 @@
+id: football/club/nor/sarpsborg-08
+country: football/country/nor
+names:
+  en: Sarpsborg 08
+short: Sarpsborg 08
+city: Sarpsborg
+colours:
+  primary: '#0000CC'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#0000CC'
+  initials: SAR
+teams:
+- id: football/team/nor/sarpsborg-08
+  category: men
+  names:
+    en: Sarpsborg 08
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sarpsborg_08_FF
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: Name and city from the 2026 Eliteserien Wikipedia article (or the 2026 First
+    Division article for promoted clubs); club colours follow the kits as sourced.
+    Badge initials are generic, built from the name.

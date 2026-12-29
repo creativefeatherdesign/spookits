@@ -1,0 +1,40 @@
+team: football/team/nor/fredrikstad
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FF0000'
+    shorts:
+      colour: '#FF0000'
+    socks:
+      colour: '#FF0000'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Fredrikstad_FK
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the infobox, whose patterns
+    are from 2024: white with red shorts and white socks; all red away; all black
+    third. Shirt pattern images not checked (Wikimedia rate limit), so any graphic
+    is not drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

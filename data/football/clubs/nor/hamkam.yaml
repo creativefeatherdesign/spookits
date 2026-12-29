@@ -1,0 +1,28 @@
+id: football/club/nor/hamkam
+country: football/country/nor
+names:
+  en: HamKam
+short: HamKam
+city: Hamar
+colours:
+  primary: '#009150'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#009150'
+  initials: HAM
+teams:
+- id: football/team/nor/hamkam
+  category: men
+  names:
+    en: HamKam
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Hamarkameratene
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: Name and city from the 2026 Eliteserien Wikipedia article (or the 2026 First
+    Division article for promoted clubs); club colours follow the kits as sourced.
+    Badge initials are generic, built from the name.

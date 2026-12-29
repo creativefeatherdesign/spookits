@@ -61,7 +61,7 @@ write('pro/football.json', JSON.stringify({ ...json, tier: 'pro' }, null, 2));
 // ---- free subset of the data
 const teamById = Object.fromEntries(teams.map((t) => [t.id, t]));
 const isFree = { kit: (k) => FREE.kits.includes(k), parts: (p) => FREE.parts.includes(p), style: (s) => FREE.styles.includes(s),
-  team: (id) => FREE.categories.includes(teamById[id]?.category || 'men'), season: (s) => FREE.seasons !== 'current' || s === TIERS.currentSeason };
+  team: (id) => FREE.categories.includes(teamById[id]?.category || 'men'), season: (s) => FREE.seasons !== 'current' || TIERS.currentSeasons.includes(s) };
 const freeKits = {};
 for (const [team, bySeason] of Object.entries(kits)) {
   if (!isFree.team(team)) continue;

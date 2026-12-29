@@ -1,0 +1,28 @@
+id: football/club/nor/fredrikstad
+country: football/country/nor
+names:
+  en: Fredrikstad
+short: Fredrikstad
+city: Fredrikstad
+colours:
+  primary: '#FF0000'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#FF0000'
+  initials: FRE
+teams:
+- id: football/team/nor/fredrikstad
+  category: men
+  names:
+    en: Fredrikstad
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Fredrikstad_FK
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: Name and city from the 2026 Eliteserien Wikipedia article (or the 2026 First
+    Division article for promoted clubs); club colours follow the kits as sourced.
+    Badge initials are generic, built from the name.

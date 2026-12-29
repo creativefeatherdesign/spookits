@@ -1,0 +1,33 @@
+team: football/team/nor/sarpsborg-08
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#0000CC'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#AA0000'
+    shorts:
+      colour: '#AA0000'
+    socks:
+      colour: '#0E1CE1'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Sarpsborg_08_FF
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the infobox, whose patterns
+    are from 2023: blue with white shorts and socks; dark red away with dark red shorts
+    and blue socks. Shirt pattern images not checked (Wikimedia rate limit), so any
+    graphic is not drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

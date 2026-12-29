@@ -1,0 +1,30 @@
+id: football/season/nor-eliteserien-2027
+competition: football/competition/nor/eliteserien
+season: '2027'
+teams:
+- football/team/nor/bodo-glimt
+- football/team/nor/brann
+- football/team/nor/fredrikstad
+- football/team/nor/hamkam
+- football/team/nor/haugesund
+- football/team/nor/kfum-oslo
+- football/team/nor/kristiansund
+- football/team/nor/lillestrom
+- football/team/nor/molde
+- football/team/nor/rosenborg
+- football/team/nor/sandefjord
+- football/team/nor/sarpsborg-08
+- football/team/nor/stromsgodset
+- football/team/nor/tromso
+- football/team/nor/valerenga
+- football/team/nor/viking
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/2026_Eliteserien
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: 'No 2027 Eliteserien article yet. 14 clubs stay up per the 2026 Eliteserien
+    article (Aalesund and Start relegated; HamKam beat Kongsvinger 2-1 in the play-off);
+    Strømsgodset and Haugesund promoted per the 2026 Norwegian First Division infobox:
+    https://en.wikipedia.org/wiki/2026_Norwegian_First_Division. Dates not yet published.
+    The official eliteserien.no list was not checked.'

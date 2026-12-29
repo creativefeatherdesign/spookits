@@ -1,0 +1,41 @@
+team: football/team/nor/valerenga
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FF0000'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#0000DD'
+    socks:
+      colour: '#0000DD'
+  third:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the 2026 infobox: blue with
+    white shorts and red socks; white away with blue shorts and socks. The 2026 third
+    is black with royal blue and red accents (Footy Headlines); its shorts and socks
+    are not given, drawn black. Shirt pattern images not checked (Wikimedia rate limit),
+    so any graphic is not drawn. Footy Headlines: https://www.footyheadlines.com/9254530314/valerenga-2026-third-kit-released.html'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

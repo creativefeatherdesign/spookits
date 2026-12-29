@@ -1,0 +1,42 @@
+team: football/team/nor/rosenborg
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#000000'
+    shorts:
+      colour: '#000000'
+    socks:
+      colour: '#000000'
+  third:
+    shirt:
+      colour: '#FFB0C0'
+      sleeves: '#134A29'
+    shorts:
+      colour: '#134A29'
+    socks:
+      colour: '#134A29'
+source:
+  verified: true
+  url: https://www.footyheadlines.com/2026/03/adidas-rosenborg-2026-home-kit.html
+  note: 'Kit described by Footy Headlines; hex values approximate the named colours.
+    No 2027 kits released yet (checked 2026-12-29). Shown with the 2026 kits (Footy
+    Headlines): home a simple white and black design; away black with green graphic
+    accents (not drawn); third bright pink with dark green sleeves and dark green
+    shorts. Home and away shorts and socks, and third socks, from the 2026 infobox.
+    Footy Headlines: https://www.footyheadlines.com/2026/03/adidas-rosenborg-2026-home-kit.html
+    ; https://www.footyheadlines.com/2026/03/new-rosenborg-26-27-away-kit.html ; https://www.footyheadlines.com/2026/05/new-rosenborg-26-27-third-kit.html'
+  checked: '2026-12-29'
+  basis: press
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - season-details

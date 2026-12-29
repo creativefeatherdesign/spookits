@@ -1,0 +1,9 @@
+id: football/competition/nor/eliteserien
+sport: football
+type: league
+tier: 1
+gender: men
+country: football/country/nor
+names:
+  en: Eliteserien
+short: Eliteserien

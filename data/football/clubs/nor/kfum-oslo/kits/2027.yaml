@@ -1,0 +1,34 @@
+team: football/team/nor/kfum-oslo
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#FF0000'
+      sleeves: '#FFFFFF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#0000FF'
+    shorts:
+      colour: '#0000FF'
+    socks:
+      colour: '#0000FF'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/KFUM-Kameratene_Oslo
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the infobox, whose patterns
+    are from 2017-19: red with white sleeves, blue shorts and white socks; all blue
+    away. Shirt pattern images not checked (Wikimedia rate limit), so any graphic
+    is not drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

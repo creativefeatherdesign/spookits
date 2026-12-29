@@ -1,0 +1,28 @@
+id: football/club/nor/kristiansund
+country: football/country/nor
+names:
+  en: Kristiansund
+short: Kristiansund
+city: Kristiansund
+colours:
+  primary: '#000060'
+  secondary: '#FFFFFF'
+badge:
+  shape: shield-a
+  pattern: solid
+  colours:
+  - '#000060'
+  initials: KRI
+teams:
+- id: football/team/nor/kristiansund
+  category: men
+  names:
+    en: Kristiansund
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Kristiansund_BK
+  checked: '2026-12-29'
+  basis: wikipedia
+  note: Name and city from the 2026 Eliteserien Wikipedia article (or the 2026 First
+    Division article for promoted clubs); club colours follow the kits as sourced.
+    Badge initials are generic, built from the name.

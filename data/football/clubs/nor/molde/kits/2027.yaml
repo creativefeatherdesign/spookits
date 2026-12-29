@@ -1,0 +1,32 @@
+team: football/team/nor/molde
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#0000DD'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#87CEEB'
+    socks:
+      colour: '#87CEEB'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Molde_FK
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the 2026 infobox: blue with
+    white shorts and socks; white away with sky blue shorts and socks. Shirt pattern
+    images not checked (Wikimedia rate limit), so any graphic is not drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details

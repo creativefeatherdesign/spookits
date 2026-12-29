@@ -1,0 +1,33 @@
+team: football/team/nor/hamkam
+season: '2027'
+kits:
+  home:
+    shirt:
+      colour: '#FFFFFF'
+    shorts:
+      colour: '#00924F'
+    socks:
+      colour: '#FFFFFF'
+  away:
+    shirt:
+      colour: '#009150'
+    shorts:
+      colour: '#FFFFFF'
+    socks:
+      colour: '#009150'
+source:
+  verified: true
+  url: https://en.wikipedia.org/wiki/Hamarkameratene
+  note: 'Colours from the Wikipedia kit infobox, so shades are approximate. No 2027
+    kits released yet (checked 2026-12-29). Shown as in the 2026 infobox, which uses
+    generic Puma templates: white with green shorts and white socks; green away with
+    white shorts. Shirt pattern images not checked (Wikimedia rate limit), so any
+    graphic is not drawn.'
+  checked: '2026-12-29'
+  basis: wikipedia
+  gaps:
+  - away-kit
+  - exact-shades
+  - home-kit
+  - main-pattern
+  - season-details
